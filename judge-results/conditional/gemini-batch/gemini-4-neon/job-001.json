@@ -1,0 +1,2494 @@
+{
+  "name": "batches/i6rgm40i5fdebkfmye240dhrc6x5mdxgtoyq",
+  "source_hash": "2cbfc52a4b9ca72332cf023276f24009bacfc0d7aa2ecc985fce52bd9ce4f58e",
+  "display_name": "survey-gemini-4-neon-2cbfc52a4b-1",
+  "candidates": [
+    "3-dc157ca064c6a5c0",
+    "3-eeff6b3a4a38277a",
+    "3-77647464a0a0aa81",
+    "4-0d6fd56497f65a50",
+    "4-5e0ba4b04e137ee7",
+    "4-29bd025f86491d13",
+    "4-d1dedc79c2b64ed2",
+    "4-602d133e91ab1e51",
+    "5-5eb36550b4cd74af",
+    "5-a1d6af756f6557e5",
+    "5-74bc74ff2c09aef6",
+    "6-9029df22e8c25d4a",
+    "6-169166768029e0ff",
+    "6-2948b78b7e4276f9",
+    "6-286d43f0f3cf915e",
+    "7-b5d87b0a7b5d6b82",
+    "7-0fa1ddd018f195b1",
+    "7-fd816c3fdbbceb09",
+    "7-f34a912837302476",
+    "8-66c785ce1f5d42b6",
+    "8-4cf7027a18893d8b",
+    "9-cec2f73bed1b865b",
+    "9-c899f136787978a6",
+    "9-b95cf8f15e48763a",
+    "10-63e45de15f675f1b",
+    "10-c7fad57f39a95b35",
+    "11-faa9671fe4a52a72",
+    "11-8407ff465223c37c",
+    "11-2fa46a9387e27679",
+    "11-f9905a19ec1a2125",
+    "12-7a85e45b947c44a9",
+    "12-5eef46afa943ba7b",
+    "12-5b782d7065502ffc",
+    "13-a67eff49634fccb3",
+    "13-cb837e10d5540dd9",
+    "13-69e9cd5544929cfc",
+    "15-738d1ad0d3166533",
+    "15-3041048a568bc297",
+    "15-37adf8d540c4a25c",
+    "15-f75116fd763c3824",
+    "16-d7468dbee478985d",
+    "16-97472eb0fd0d8070",
+    "16-7580dd4de50ebb63",
+    "17-bfdd0cb13d385596",
+    "17-c1ccf498b9d46c70",
+    "18-c2d73633aa284147",
+    "18-83dfe1ad4c7394c2",
+    "18-94d9c1bcfdff58b5",
+    "18-61d3dbeaff0be4fa",
+    "18-7aa726a1f3f8f663",
+    "19-ae067aa21fbc1fb6",
+    "19-969b1617b7e44917",
+    "19-d910a3ddaa4f0b08",
+    "19-e0903e66b3f00f24",
+    "20-6af1ccd930b1764e",
+    "20-cec59f764c7e8893",
+    "20-6bc024ba613a01b5",
+    "22-3cc1f372d2086037",
+    "22-dfc76879e2f5c3ea",
+    "22-b4ec4274b7799f1f",
+    "25-f325d935b0c23372",
+    "25-36363f5f367cf102",
+    "25-239050c383fb3df4",
+    "26-770eb9e292c17199",
+    "26-0e9a97ab6072e395",
+    "26-b8020e963ddfc1f1",
+    "26-610c65d84510bef5",
+    "27-c9ad11c380d55f4e",
+    "27-c4a2235f7f6d7c5e",
+    "27-7d5800749d47cecf",
+    "27-17f5ec701dd35b98",
+    "28-96a04cab07aa226e",
+    "28-7bb5dafed33fe787",
+    "29-53bf9898bc47c0e1",
+    "29-532d774d27219271",
+    "29-febaa823fff876dc",
+    "30-622796b8610fe30e",
+    "30-8cddfe6840ce9931",
+    "30-1bcffde46ecba03a",
+    "31-605b9178b6748898",
+    "31-ac2a58826d92e6ae",
+    "32-019addc731638169",
+    "32-091b9ef7bbe399ee",
+    "33-255a5cc2f95dea06",
+    "33-df3d04b99b92afc8",
+    "34-d0ab4116e9831f86",
+    "34-99639e469007f578",
+    "34-3906aa577b062703",
+    "35-d2caaddcac4e4c22",
+    "35-7dc34d3b33f3aec6",
+    "36-6ca8363c8567d414",
+    "36-30fac5b70bfa1c2f"
+  ],
+  "state": "BATCH_STATE_SUCCEEDED",
+  "answers": {
+    "3-dc157ca064c6a5c0": {
+      "score": 2,
+      "raw": "In the pre-click Gitea repository UI alongside Issues, Pull Requests, and Labels, clicking \"Milestones\" navigates to `/milestones` to manage project tracking targets rather than listing past achievements. Translating it as \"주요 성과\" (major achievements) conveys an incorrect meaning for this issue-tracking feature, where \"마일스톤\" is the appropriate term.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 836,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 1487,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 836
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 81
+          }
+        ],
+        "thoughtsTokenCount": 570,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "3-eeff6b3a4a38277a": {
+      "score": 5,
+      "raw": "The target string \"Milestones\" is a navigation tab/link in a Gitea repository UI (alongside \"Labels\") that navigates from the issues page to the `/milestones` page. \"마일스톤\" accurately conveys this software development concept and is the standard, natural Korean UI term used in Git/repository web interfaces.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 838,
+        "candidatesTokenCount": 74,
+        "totalTokenCount": 1067,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 838
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 74
+          }
+        ],
+        "thoughtsTokenCount": 155,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "3-77647464a0a0aa81": {
+      "score": 4,
+      "raw": "In this Gitea repository navigation context, clicking the link navigates from the issues list to the `/milestones` view, where \"Milestones\" refers to project milestone tracking. \"주요 이정표\" conveys the general meaning, but adding the unprompted modifier \"주요\" and not using the standard, concise Korean software UI term (\"마일스톤\" or \"이정표\") makes the expression awkward for a web navigation tab.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 838,
+        "candidatesTokenCount": 95,
+        "totalTokenCount": 1507,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 838
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 95
+          }
+        ],
+        "thoughtsTokenCount": 574,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-0d6fd56497f65a50": {
+      "score": 4,
+      "raw": "Clicking \"Slim\" (located alongside \"Delete Now\" and \"Raw\") navigates to `/7oYc/slim` and strips away all navigation and controls to display only the snippet inside `<main>`. While the transliteration \"슬림\" preserves the lightweight/minimal sense of the feature, using the bare loanword alone is awkward in a Korean web UI compared to a more natural label like \"간략 보기\" or \"간단 보기\".\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 1391,
+        "candidatesTokenCount": 95,
+        "totalTokenCount": 2885,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1391
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 95
+          }
+        ],
+        "thoughtsTokenCount": 1399,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-5e0ba4b04e137ee7": {
+      "score": 5,
+      "raw": "Clicking \"Slim\" navigates to `/7oYc/slim` and strips away all navigation, metadata, and action buttons, displaying only the snippet content in a minimal view. The Korean translation \"간략 보기\" accurately reflects this simplified viewing mode and sounds completely natural in a Korean web UI context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 1392,
+        "candidatesTokenCount": 66,
+        "totalTokenCount": 1792,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1392
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 66
+          }
+        ],
+        "thoughtsTokenCount": 334,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-29bd025f86491d13": {
+      "score": 5,
+      "raw": "Clicking \"Slim\" navigates to `/7oYc/slim` and strips away all navigation, metadata, and controls, leaving only the snippet content (`<main><ol><li>Example</li></ol></main>`). The translation \"간소화 보기\" accurately captures this minimal-view functionality and uses a natural, standard Korean web UI expression.\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 1393,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 2238,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1393
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "thoughtsTokenCount": 769,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-d1dedc79c2b64ed2": {
+      "score": 2,
+      "raw": "Clicking \"Slim\" (next to \"Raw\") navigates to `/7oYc/slim` and strips away all navigation, metadata, and controls to display only the minimal code snippet view (`<main><ol><li>Example</li></ol></main>`). The translation \"아주 적은\" (meaning \"very little/few\" in quantity) completely misinterprets this UI view-mode sense of \"Slim\" (which should be something like \"간략 보기\" or \"슬림\").\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 1391,
+        "candidatesTokenCount": 105,
+        "totalTokenCount": 2014,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1391
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 105
+          }
+        ],
+        "thoughtsTokenCount": 518,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-602d133e91ab1e51": {
+      "score": 5,
+      "raw": "Clicking \"Slim\" navigates to the `/slim` view and strips away the navigation bar, metadata, and action controls, leaving only the snippet itself in `<main>`. \"간략히 보기\" accurately conveys this simplified/minimal view function and is a natural Korean web UI expression.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 1393,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 2439,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1393
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 62
+          }
+        ],
+        "thoughtsTokenCount": 984,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "5-5eb36550b4cd74af": {
+      "score": 2,
+      "raw": "In the context of Umami (a web analytics platform) alongside terms like \"Overview\", \"Events\", \"Sessions\", and \"UTM\", \"Traffic\" refers to website traffic (\"트래픽\"). Translating it as \"교통\" (road/vehicle traffic) is incorrect in this context, though the cause of the error (selecting the wrong dictionary sense of the word) is clear.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 474,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 968,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 474
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 84
+          }
+        ],
+        "thoughtsTokenCount": 410,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "5-a1d6af756f6557e5": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 476,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 790,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 476
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "thoughtsTokenCount": 309,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "5-74bc74ff2c09aef6": {
+      "score": 5,
+      "raw": "The translation \"방문 트래픽\" accurately conveys the meaning of \"Traffic\" in the context of a web analytics dashboard (Umami) and sounds natural in Korean web usage.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 478,
+        "candidatesTokenCount": 43,
+        "totalTokenCount": 2605,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 478
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 43
+          }
+        ],
+        "thoughtsTokenCount": 2084,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-9029df22e8c25d4a": {
+      "score": 2,
+      "raw": "In the Umami analytics sidebar under \"Growth\" (alongside UTM and Revenue), clicking \"Attribution\" opens a conversion attribution screen with options for \"Model\" (\"First click\"), \"Type\", and \"Conversion step\". The Korean translation \"출처 표시\" refers to citing a source or copyright credit rather than marketing/conversion attribution (e.g., 기여도 or 어트리뷰션), making the meaning incorrect in this context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3196,
+        "candidatesTokenCount": 91,
+        "totalTokenCount": 3773,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3196
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 91
+          }
+        ],
+        "thoughtsTokenCount": 486,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-169166768029e0ff": {
+      "score": 5,
+      "raw": "In the Umami analytics dashboard, clicking \"Attribution\" under the Growth menu opens the conversion attribution page with controls for \"Model\" (e.g., First click), \"Type\", and \"Conversion step\". \"기여도\" accurately captures this marketing/conversion attribution concept and is the standard, natural Korean UI term used in web analytics platforms.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3197,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 3627,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3197
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "thoughtsTokenCount": 354,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-2948b78b7e4276f9": {
+      "score": 5,
+      "raw": "In the Umami analytics sidebar under \"Growth\" (next to UTM and Revenue), clicking \"Attribution\" navigates to `/attribution` and opens conversion attribution settings (Model: First click, Type: Viewed page, Conversion step). \"기여도 분석\" accurately conveys marketing/conversion attribution rather than copyright attribution and sounds completely natural in a Korean web analytics UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3198,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 3596,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3198
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 78
+          }
+        ],
+        "thoughtsTokenCount": 320,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-286d43f0f3cf915e": {
+      "score": 2,
+      "raw": "In the Umami analytics navigation under \"Growth\" (alongside UTM and Revenue), clicking \"Attribution\" opens a conversion attribution screen featuring \"Model\" (e.g., First click), \"Type\", and \"Conversion step\". The Korean translation \"속성\" (meaning \"attribute/property\") is a mistranslation that misses the marketing attribution context (e.g., \"기여도\" or \"어트리뷰션\").\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3196,
+        "candidatesTokenCount": 94,
+        "totalTokenCount": 3718,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3196
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 94
+          }
+        ],
+        "thoughtsTokenCount": 428,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-b5d87b0a7b5d6b82": {
+      "score": 2,
+      "raw": "In the Umami web analytics navigation menu (under \"Behavior\" alongside \"Goals\", \"Funnels\", and \"Retention\", linking to `/journeys`), \"Journeys\" refers to user journeys or navigation paths (\"여정\"). Translating it as \"여행\" (travel/trip) is a domain mistranslation that conveys the wrong meaning in this web analytics context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 12520,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 13233,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 12520
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 81
+          }
+        ],
+        "thoughtsTokenCount": 632,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-0fa1ddd018f195b1": {
+      "score": 5,
+      "raw": "In the Umami web analytics sidebar under the \"Behavior\" section (alongside \"Goals\", \"Funnels\", and \"Retention\"), \"Journeys\" (`href=\".../journeys\"`) refers to user navigation journeys across the site. The Korean translation \"여정\" accurately conveys this analytics concept and is a concise, natural term commonly used in Korean web analytics UIs.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 12521,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 13019,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 12521
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 82
+          }
+        ],
+        "thoughtsTokenCount": 416,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-fd816c3fdbbceb09": {
+      "score": 5,
+      "raw": "In the Umami web analytics navigation menu (pre-click HTML and post-click DOM), \"Journeys\" (`href=\".../journeys\"`) is a Behavior analytics feature listed alongside Goals, Funnels, and Retention. Translating it as \"사용자 여정\" accurately conveys the user-path analytics meaning and sounds completely natural in a Korean web analytics UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 12522,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 13142,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 12522
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 80
+          }
+        ],
+        "thoughtsTokenCount": 540,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-f34a912837302476": {
+      "score": 5,
+      "raw": "In the pre-click HTML and post-click DOM, \"Journeys\" is a sidebar navigation link (`href=\".../journeys\"`) under the \"Behavior\" section alongside \"Goals\", \"Funnels\", and \"Retention\" within the Umami web analytics dashboard (which tracks visitors, visits, and page paths). Translating it as \"방문 경로\" accurately conveys the concept of visitors' navigation paths through the site and sounds natural and idiomatic in a Korean web analytics UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 12522,
+        "candidatesTokenCount": 105,
+        "totalTokenCount": 14611,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 12522
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 105
+          }
+        ],
+        "thoughtsTokenCount": 1984,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "8-66c785ce1f5d42b6": {
+      "score": 2,
+      "raw": "In the context of a Git repository webpage (alongside terms like \"Commits\", \"Tags\", and \"Default Branch\"), \"Branches\" refers to software version control branches, which should be translated as \"브랜치\" in Korean. Translating it as \"지점\" (which refers to a physical branch office or store location) is incorrect in this context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 685,
+        "candidatesTokenCount": 79,
+        "totalTokenCount": 1174,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 685
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 79
+          }
+        ],
+        "thoughtsTokenCount": 410,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "8-4cf7027a18893d8b": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 686,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 945,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 686
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "thoughtsTokenCount": 254,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "9-cec2f73bed1b865b": {
+      "score": 2,
+      "raw": "In this Gitea repository sidebar (`76 Watchers` alongside `Stars` and `Forks`), clicking the link navigates to `/gitea/tea/watchers` showing users who follow/subscribe to repository updates. Translating \"Watchers\" as \"감시자들\" selects the wrong word sense (\"surveillants/monitors\") rather than repository subscribers/followers (e.g., \"주시자\" or \"구독자\"), making the meaning incorrect in this UI context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 10074,
+        "candidatesTokenCount": 105,
+        "totalTokenCount": 10995,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10074
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 105
+          }
+        ],
+        "thoughtsTokenCount": 816,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "9-c899f136787978a6": {
+      "score": 5,
+      "raw": "In Gitea's repository sidebar and the resulting `/watchers` page displaying the list of users following the repository's updates, \"Watchers\" refers to users who subscribe to repository notifications rather than viewers or observers. Translating it as \"구독자\" accurately conveys this interactive function and sounds completely natural in Korean web UI localization.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 10073,
+        "candidatesTokenCount": 74,
+        "totalTokenCount": 10969,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10073
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 74
+          }
+        ],
+        "thoughtsTokenCount": 822,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "9-b95cf8f15e48763a": {
+      "score": 5,
+      "raw": "The pre-click sidebar shows \"76 Watchers\" alongside repository stats like \"Stars\" and \"Forks,\" and clicking it navigates to `/gitea/tea/watchers`, listing the users watching the repository for updates. \"알림 구독자\" accurately captures the role of repository watchers in a Git platform and sounds natural and clear in a Korean web UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 10074,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 10963,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10074
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 80
+          }
+        ],
+        "thoughtsTokenCount": 809,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "10-63e45de15f675f1b": {
+      "score": 4,
+      "raw": "In the pre-click Gitea repository navigation bar (alongside Code, Actions, Releases, and Wiki) and the post-click redirect URL (`/gitea/tea/issues`), \"Issues\" clearly refers to the repository's issue tracker. While \"문제점\" captures the general problem-related sense of the word rather than an unrelated meaning, it sounds awkward and overly narrow in a Korean developer web UI, where \"이슈\" is the natural standard term.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 2739,
+        "candidatesTokenCount": 101,
+        "totalTokenCount": 5248,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2739
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 101
+          }
+        ],
+        "thoughtsTokenCount": 2408,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "10-c7fad57f39a95b35": {
+      "score": 5,
+      "raw": "In this Gitea repository navigation bar, \"Issues\" is the link to the repository's issue tracker (as confirmed by the navigation siblings like Code, Actions, Releases, Wiki and the post-click redirect URL `/gitea/tea/issues`). \"이슈\" is the standard, accurate, and completely natural Korean localization for this Git UI tab.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 2739,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 3089,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2739
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 78
+          }
+        ],
+        "thoughtsTokenCount": 272,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-faa9671fe4a52a72": {
+      "score": 2,
+      "raw": "In the pre-click HTML (`Font · Outfit`) and post-click DOM (a `Font` dialog listing `Outfit` alongside `IBM Plex Sans`, `Source Serif`, and `IBM Plex Mono`), \"Outfit\" is the proper name of a typeface. Translating it as \"의상\" (clothing) misinterprets a font name as a common noun, conveying an incorrect meaning in this UI context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3309,
+        "candidatesTokenCount": 90,
+        "totalTokenCount": 3905,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3309
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 90
+          }
+        ],
+        "thoughtsTokenCount": 506,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-8407ff465223c37c": {
+      "score": 4,
+      "raw": "Both the pre-click button (`Font · Outfit`) and the post-click font dialog (`Outfit`, `IBM Plex Sans`, `Source Serif`, `IBM Plex Mono`) confirm that \"Outfit\" is the proper name of a typeface. Transliterating it as \"아웃핏\" avoids mistranslating it as clothing, so the reference is correct, but transliterating an English font name into Hangul (especially one commonly used for fashion in Korean) is awkward in a web UI where Latin typeface names are typically kept in English.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3309,
+        "candidatesTokenCount": 115,
+        "totalTokenCount": 4486,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3309
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 115
+          }
+        ],
+        "thoughtsTokenCount": 1062,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-2fa46a9387e27679": {
+      "score": 5,
+      "raw": "The pre-click HTML (`Font · Outfit`) and the post-click dialog listing font options (`Outfit`, `IBM Plex Sans`, `Source Serif`, `IBM Plex Mono`) confirm that \"Outfit\" is the proper name of a typeface. Keeping the font name untranslated as \"Outfit\" is accurate and completely natural in a Korean web UI context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3308,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 3633,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3308
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 77
+          }
+        ],
+        "thoughtsTokenCount": 248,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-f9905a19ec1a2125": {
+      "score": 2,
+      "raw": "In both the pre-click button (`Font · Outfit`) and the post-click Font selection dialog (listing `Outfit` alongside `IBM Plex Sans`, `Source Serif`, and `IBM Plex Mono`), \"Outfit\" is clearly the proper name of a font. Translating it literally as \"차림새\" (clothing/attire) is a context-insensitive mistranslation that conveys the wrong meaning.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3310,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 3938,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3310
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 89
+          }
+        ],
+        "thoughtsTokenCount": 539,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "12-7a85e45b947c44a9": {
+      "score": 2,
+      "raw": "In the pre-click appearance bar (alongside `Template`, `Font`, and `Density`) and the post-click dialog (which displays color swatches such as `Indigo`, `Slate`, `Teal`, and an `<input type=\"color\">` picker for the invoice's accent color), `Accent` specifically means accent color (`강조색` / `강조 색상` / `포인트 색상`). Translating it literally as `악센트` is incorrect in Korean UI localization because `악센트` primarily denotes vocal stress/pronunciation or diacritical marks rather than a color setting.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3727,
+        "candidatesTokenCount": 129,
+        "totalTokenCount": 9936,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3727
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 129
+          }
+        ],
+        "thoughtsTokenCount": 6080,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "12-5eef46afa943ba7b": {
+      "score": 5,
+      "raw": "In the pre-click appearance toolbar (alongside Template, Font, and Density) and the post-click dialog showing preset color swatches (Indigo, Slate, Teal, etc.) and a custom color picker (`<input type=\"color\">`), \"Accent\" clearly refers to the invoice's accent color. \"강조 색상\" accurately conveys this meaning and is a standard, natural Korean web UI term.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3727,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 4306,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3727
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 89
+          }
+        ],
+        "thoughtsTokenCount": 490,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "12-5b782d7065502ffc": {
+      "score": 3,
+      "raw": "In the pre-click appearance toolbar (`Template`, `Accent`, `Font`, `Density`) and the post-click color picker dialog (`Indigo`, `Slate`, `Teal`, ..., `Custom colour`), \"Accent\" specifically refers to the invoice's accent color. Translating it simply as \"강조\" omits the color meaning and can sound like text emphasis, so it is only loosely understood in context where a more accurate and natural Korean UI label would be \"강조색\" or \"강조 색상\".\n\nscore: 3",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3726,
+        "candidatesTokenCount": 112,
+        "totalTokenCount": 8129,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3726
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 112
+          }
+        ],
+        "thoughtsTokenCount": 4291,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "13-a67eff49634fccb3": {
+      "score": 2,
+      "raw": "The target string \"Crypto\" appears as a category header on a developer tools website, grouping tools such as \"Hash text\", \"Bcrypt\", \"Encrypt / decrypt text\", \"Hmac generator\", and \"RSA key pair generator\". In this context, \"Crypto\" is short for \"Cryptography\" (암호화 / 암호학). \n\nTranslating it as \"암호화폐\" (cryptocurrency) conveys the wrong meaning due to misinterpreting the abbreviation out of context. Because the meaning is incorrect and the cause of the error is identifiable, it corresponds to a score of 2.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 486,
+        "candidatesTokenCount": 128,
+        "totalTokenCount": 1126,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 486
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 128
+          }
+        ],
+        "thoughtsTokenCount": 512,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "13-cb837e10d5540dd9": {
+      "score": 5,
+      "raw": "In this context, \"Crypto\" is a category header for cryptography-related developer tools (such as hashing, encryption/decryption, RSA key generation, etc.), rather than cryptocurrency. Translating it as \"암호화\" accurately conveys the meaning in context and is the most natural and widely used term for such a category in Korean web UIs.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 485,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 1130,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 485
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 77
+          }
+        ],
+        "thoughtsTokenCount": 568,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "13-69e9cd5544929cfc": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 485,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 1994,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 485
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "thoughtsTokenCount": 1504,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-738d1ad0d3166533": {
+      "score": 2,
+      "raw": "The header link \"Sponsor\" navigates to `/sponsor` (\"Sponsor Lucide\"), whose primary purpose is inviting users to financially support the project via donation amounts and tiers (\"Choose your support\", \"Become a sponsor\"), rather than merely listing corporate sponsors. Translating this action-oriented UI label as \"후원사\" (sponsoring company) conveys the wrong meaning; it should be translated as \"후원\" or \"후원하기\".\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5844,
+        "candidatesTokenCount": 94,
+        "totalTokenCount": 6722,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5844
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 94
+          }
+        ],
+        "thoughtsTokenCount": 784,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-3041048a568bc297": {
+      "score": 5,
+      "raw": "The header link \"Sponsor\" navigates to the Lucide sponsorship page (`lucide.dev/sponsor`), which primarily invites users to financially support the open-source project via monthly or one-time tiers (\"Sponsor Lucide\", \"Choose your support\"). Translating this header CTA link as \"후원하기\" accurately reflects the action-oriented meaning and sounds completely natural in Korean web UI localization.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5844,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 6296,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5844
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 84
+          }
+        ],
+        "thoughtsTokenCount": 368,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-37adf8d540c4a25c": {
+      "score": 2,
+      "raw": "In the pre-click header and post-click `/sponsor` page (`<h1>Sponsor Lucide</h1>`, \"Choose your support\", and donation tier options), \"Sponsor\" functions as an action/call-to-support meaning \"후원\" or \"후원하기\" rather than an agent noun. Translating it as \"스폰서\" incorrectly renders the verb/action as the noun referring to a sponsoring person or organization (\"후원자/후원사\").\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5844,
+        "candidatesTokenCount": 101,
+        "totalTokenCount": 10513,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5844
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 101
+          }
+        ],
+        "thoughtsTokenCount": 4568,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-f75116fd763c3824": {
+      "score": 2,
+      "raw": "In the header, \"Sponsor\" functions as an action link leading to the `/sponsor` page (\"Sponsor Lucide\") where users choose donation amounts and sponsorship tiers to support the project, rather than referring to a person or entity who sponsors. Translating it as the noun \"후원자\" (a sponsor) misrepresents the intended UI function, which should be translated as \"후원\" or \"후원하기\".\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5844,
+        "candidatesTokenCount": 91,
+        "totalTokenCount": 6731,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5844
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 91
+          }
+        ],
+        "thoughtsTokenCount": 796,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "16-d7468dbee478985d": {
+      "score": 2,
+      "raw": "The target string `chart-column` is the kebab-case identifier of an icon representing a column chart (세로 막대 차트) on an icon library webpage. Translating it literally as \"차트 열\" conveys the wrong meaning (\"a column of a chart\") instead of keeping the icon name or accurately conveying \"column chart\". Since the meaning is incorrect due to literal translation, the score is 2.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 642,
+        "candidatesTokenCount": 91,
+        "totalTokenCount": 1601,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 642
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 91
+          }
+        ],
+        "thoughtsTokenCount": 868,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "16-97472eb0fd0d8070": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 646,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 2195,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 646
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "thoughtsTokenCount": 1544,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "16-7580dd4de50ebb63": {
+      "score": 5,
+      "raw": "The target string `chart-column` is the title of an icon representing a column chart (following the icon library's `category-type` naming convention, alongside related tags like `diagram`, `graph`, `visualization`, and `charts`).\n\nThe Korean translation `세로 막대 차트` accurately captures the meaning of a column chart (vertical bar chart) rather than translating it literally as \"차트-열\", and it uses standard, natural Korean terminology appropriate for the web context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 645,
+        "candidatesTokenCount": 107,
+        "totalTokenCount": 2171,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 645
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 107
+          }
+        ],
+        "thoughtsTokenCount": 1419,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "17-bfdd0cb13d385596": {
+      "score": 2,
+      "raw": "In the context of this icon library webpage (Lucide icons), `list-checks` is the kebab-case identifier for an icon depicting a list with checkmarks (as indicated by the keywords `checkmark`, `done`, `completed`, etc.). Translating it as \"목록 확인\" (\"checking/verifying a list\") misinterprets \"checks\" as the action of checking rather than checkmarks, and fails to reflect the icon name in context. Since the meaning is incorrect and the cause of the mistranslation is identifiable, it receives a score of 2.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 641,
+        "candidatesTokenCount": 123,
+        "totalTokenCount": 1509,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 641
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 123
+          }
+        ],
+        "thoughtsTokenCount": 745,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "17-c1ccf498b9d46c70": {
+      "score": 5,
+      "raw": "In this webpage context (an icon library page with related tags such as \"checkmark\", \"done\", \"completed\", \"finished\", and \"successful\"), `list-checks` refers to a checklist icon. Translating it as `체크리스트` accurately conveys the meaning and sounds completely natural in a Korean web context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 641,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 3752,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 641
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 70
+          }
+        ],
+        "thoughtsTokenCount": 3041,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-c2d73633aa284147": {
+      "score": 2,
+      "raw": "The target string `notebook-pen` is the name of an icon related to `notepad`, `notes`, `stationery`, `sketchbook`, and `moleskine`, meaning a paper notebook with a pen. In Korean, \"노트북\" refers to a laptop computer rather than a paper notebook (\"노트\" or \"공책\"). Thus, translating `notebook-pen` as \"노트북-펜\" conveys an incorrect meaning due to misunderstanding the word in context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 659,
+        "candidatesTokenCount": 106,
+        "totalTokenCount": 1405,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 659
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 106
+          }
+        ],
+        "thoughtsTokenCount": 640,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-83dfe1ad4c7394c2": {
+      "score": 5,
+      "raw": "The target string `notebook-pen` is an icon name in an icon library, with surrounding context (`notepad`, `notes`, `stationery`, `sketchbook`, `moleskine`) confirming that \"notebook\" refers to a paper notebook rather than a laptop. The Korean translation `펜이 있는 공책` accurately conveys this meaning and uses natural, idiomatic Korean phrasing appropriate for the webpage heading.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 659,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 3669,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 659
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 89
+          }
+        ],
+        "thoughtsTokenCount": 2921,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-94d9c1bcfdff58b5": {
+      "score": 5,
+      "raw": "In the given web context (an icon library page with related tags such as `notepad`, `notes`, `stationery`, and `sketchbook`), `notebook` refers to a paper notebook rather than a laptop. Translating `notebook-pen` as \"노트와 펜\" accurately reflects this contextual meaning and reads naturally in Korean.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 658,
+        "candidatesTokenCount": 74,
+        "totalTokenCount": 2690,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 658
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 74
+          }
+        ],
+        "thoughtsTokenCount": 1958,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-61d3dbeaff0be4fa": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 658,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 1200,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 658
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "thoughtsTokenCount": 537,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-7aa726a1f3f8f663": {
+      "score": 5,
+      "raw": "In the given webpage context (an icon library page with related tags such as \"notepad\", \"notes\", \"stationery\", \"sketchbook\", and \"moleskine\"), \"notebook-pen\" refers to an icon of a physical notebook and a pen rather than a laptop stylus. The Korean translation \"수첩과 펜\" accurately captures this context-dependent meaning and renders it in a natural Korean expression appropriate for a webpage heading.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 658,
+        "candidatesTokenCount": 94,
+        "totalTokenCount": 3357,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 658
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 94
+          }
+        ],
+        "thoughtsTokenCount": 2605,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-ae067aa21fbc1fb6": {
+      "score": 2,
+      "raw": "The target string `text-align-start` is a kebab-case icon name representing aligning text to the start edge (as confirmed by tags like `position`, `left`, `left edge`, and `leftmost`). Translating it literally word-for-word as \"텍스트 정렬 시작\" changes the meaning to \"start aligning text\" (an action) rather than \"align text to the start\", and fails to handle the technical identifier appropriately in context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 644,
+        "candidatesTokenCount": 99,
+        "totalTokenCount": 1970,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 644
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 99
+          }
+        ],
+        "thoughtsTokenCount": 1227,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-969b1617b7e44917": {
+      "score": 4,
+      "raw": "score: 4",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 644,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 2534,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 644
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "thoughtsTokenCount": 1885,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-d910a3ddaa4f0b08": {
+      "score": 5,
+      "raw": "The target string `text-align-start` is the name of a text-formatting icon indicating alignment of text toward the start edge (e.g., left in LTR scripts, as supported by the surrounding tags like `left`, `left edge`, and `leftmost`). The Korean translation \"텍스트 시작 방향 정렬\" accurately captures the intended meaning (avoiding a literal mistranslation like \"텍스트 정렬 시작\") and reads naturally as a Korean heading in this web context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 645,
+        "candidatesTokenCount": 101,
+        "totalTokenCount": 3488,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 645
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 101
+          }
+        ],
+        "thoughtsTokenCount": 2742,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-e0903e66b3f00f24": {
+      "score": 5,
+      "raw": "The target string `text-align-start` is the title of an icon representing text alignment to the start edge (e.g., left in LTR languages, as indicated by the surrounding tags `position`, `placement`, `left`, `left edge`, `leftmost`). The Korean translation \"텍스트 시작점 정렬\" accurately captures the intended meaning—avoiding the common mistranslation of interpreting `start` as a verb (\"텍스트 정렬 시작\")—and reads clearly and naturally as a heading/label in a Korean web UI context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 645,
+        "candidatesTokenCount": 115,
+        "totalTokenCount": 4327,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 645
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 115
+          }
+        ],
+        "thoughtsTokenCount": 3567,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "20-6af1ccd930b1764e": {
+      "score": 2,
+      "raw": "The target string \"volume-2\" is the identifier/name of an audio volume icon on an icon library webpage (as indicated by surrounding tags such as \"music\", \"sound\", \"mute\", \"speaker\", \"Copy SVG\"). Translating it as \"2권\" (meaning \"Book Volume 2\") is a mistranslation due to misunderstanding the context of the word \"volume\". Since the meaning is incorrect and the cause of the error is clear (sense ambiguity), a score of 2 is appropriate.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 649,
+        "candidatesTokenCount": 110,
+        "totalTokenCount": 1199,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 649
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 110
+          }
+        ],
+        "thoughtsTokenCount": 440,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "20-cec59f764c7e8893": {
+      "score": 5,
+      "raw": "In this web context (an icon library with related tags like music, sound, mute, and speaker), \"volume-2\" refers to the second variant of the audio volume icon. The Korean translation \"볼륨 2\" accurately conveys the meaning of audio volume and uses a natural, standard Korean UI expression for the web context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 651,
+        "candidatesTokenCount": 73,
+        "totalTokenCount": 2603,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 651
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 73
+          }
+        ],
+        "thoughtsTokenCount": 1879,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "20-6bc024ba613a01b5": {
+      "score": 5,
+      "raw": "In the given HTML context (an icon library page with related tags such as `music`, `sound`, `mute`, and `speaker`), `volume-2` refers to an audio volume icon rather than a book volume or physical capacity. The translation `볼륨-2` accurately conveys this meaning in Korean and preserves the icon's naming format naturally for a web context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 651,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 3285,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 651
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 82
+          }
+        ],
+        "thoughtsTokenCount": 2552,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "22-3cc1f372d2086037": {
+      "score": 2,
+      "raw": "In the given calendar HTML context, `<TRAN_0>Sun</TRAN_0>` is an abbreviation for \"Sunday\" (which should be translated as \"일\" in Korean). Translating it as \"태양\" (the astronomical sun) is a clear context/homonym error, meaning the translation is incorrect, though the cause of the error is identifiable.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 677,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 1145,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 677
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 80
+          }
+        ],
+        "thoughtsTokenCount": 388,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "22-dfc76879e2f5c3ea": {
+      "score": 5,
+      "raw": "In the given calendar HTML context, \"Sun\" is the short abbreviation for \"Sunday\". The Korean translation \"일\" is the standard and completely natural abbreviation for Sunday (일요일) in Korean calendars and web interfaces.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 676,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 1159,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 676
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 433,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "22-b4ec4274b7799f1f": {
+      "score": 2,
+      "raw": "The target string \"Sun\" appears in a calendar interface alongside \"Sunday\", \"Monday\", \"Mon\", etc., meaning it is the abbreviation for Sunday (\"일\" in Korean). The translation \"해\" means the celestial body (the sun), which is a mistranslation caused by ignoring the webpage context. Because the meaning is incorrect and the cause of the error (word-sense ambiguity out of context) is clearly identifiable, it corresponds to a score of 2.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 676,
+        "candidatesTokenCount": 101,
+        "totalTokenCount": 1200,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 676
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 101
+          }
+        ],
+        "thoughtsTokenCount": 423,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "25-f325d935b0c23372": {
+      "score": 2,
+      "raw": "In the given calendar HTML context, \"1p\" next to the event \"Investor update\" on April 14 (similar to \"4p\" for \"Retro\" on April 28) means \"1:00 PM\" (오후 1시). Translating it as \"1페이지\" (1 page) is a mistranslation caused by ignoring the surrounding calendar context, so the meaning is incorrect.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 741,
+        "candidatesTokenCount": 93,
+        "totalTokenCount": 1498,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 741
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 93
+          }
+        ],
+        "thoughtsTokenCount": 664,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "25-36363f5f367cf102": {
+      "score": 5,
+      "raw": "The target string \"1p\" in the context of a calendar event (\"1p Investor update\") is an abbreviation for \"1:00 PM\". The Korean translation \"오후 1시\" accurately conveys this meaning and is the standard, natural expression used in Korean calendar web interfaces.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 744,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 1251,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 744
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 65
+          }
+        ],
+        "thoughtsTokenCount": 442,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "25-239050c383fb3df4": {
+      "score": 2,
+      "raw": "In the given HTML fragment, the context is a calendar displaying dates and scheduled events (e.g., \"14\", \"1p\", \"Investor update\" and \"28\", \"4p\", \"Retro\"). In this context, \"1p\" is an abbreviation for \"1:00 PM\" (오후 1시). \n\nThe translation \"1펜스\" (1 pence) misinterprets \"1p\" as British currency rather than a time of day. Because the meaning is clearly incorrect due to a context-based mistranslation (word sense disambiguation error), it receives a score of 2.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 742,
+        "candidatesTokenCount": 137,
+        "totalTokenCount": 1388,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 742
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 137
+          }
+        ],
+        "thoughtsTokenCount": 509,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-770eb9e292c17199": {
+      "score": 2,
+      "raw": "In the context of the `wavesurfer.js` audio waveform player and the post-click `RegionsPlugin` code (`addRegion` for specific start/end time ranges on a waveform), \"Regions\" refers to audio segments or areas (`구간` or `영역`), not geographical areas. Translating it as `지역` conveys the wrong meaning.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5015,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 5554,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5015
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 80
+          }
+        ],
+        "thoughtsTokenCount": 459,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-0e9a97ab6072e395": {
+      "score": 5,
+      "raw": "In the pre-click Plugins menu and the post-click code example (`RegionsPlugin` creating colored, resizable/draggable time-range overlays on the audio waveform), \"Regions\" refers to selectable sections/areas on the waveform rather than geographic regions. \"영역\" accurately conveys this meaning and is a natural Korean UI label in this web/audio player context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5016,
+        "candidatesTokenCount": 79,
+        "totalTokenCount": 5865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5016
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 79
+          }
+        ],
+        "thoughtsTokenCount": 770,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-b8020e963ddfc1f1": {
+      "score": 5,
+      "raw": "In the pre-click sidebar under \"Plugins\" and the post-click code example (`Create some regions at specific time ranges` with `start` and `end` times on an audio waveform), \"Regions\" refers to selectable time segments on an audio waveform rather than geographical areas. Translating this as \"구간\" accurately conveys the audio time-range meaning and sounds concise and natural in a Korean web UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5016,
+        "candidatesTokenCount": 90,
+        "totalTokenCount": 5499,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5016
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 90
+          }
+        ],
+        "thoughtsTokenCount": 393,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-610c65d84510bef5": {
+      "score": 4,
+      "raw": "In the pre-click `Plugins` navigation menu and post-click code editor (`RegionsPlugin` creating audio time-range regions), \"Regions\" refers to the specific plugin name, so keeping `Regions` in English preserves the exact technical meaning without mistranslation. However, leaving it untranslated rather than localizing it into Korean (e.g., `영역` or `구간`) feels unlocalized and less natural in a Korean web UI.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 5015,
+        "candidatesTokenCount": 99,
+        "totalTokenCount": 8048,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5015
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 99
+          }
+        ],
+        "thoughtsTokenCount": 2934,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-c9ad11c380d55f4e": {
+      "score": 2,
+      "raw": "\"Game of Choice\" in this data grid context is an idiom meaning \"the game that the participant chose/prefers\" (e.g., 선택한 게임 / 선호 게임). Translating it literally as \"선택의 게임\" changes the meaning to \"a game about choices,\" which is incorrect in this context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 527,
+        "candidatesTokenCount": 68,
+        "totalTokenCount": 1211,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 527
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 68
+          }
+        ],
+        "thoughtsTokenCount": 616,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-c4a2235f7f6d7c5e": {
+      "score": 5,
+      "raw": "The target string \"Game of Choice\" is a column group header in a data grid (containing sub-columns like \"Game Name\" and \"Bought\"). The idiom \"of choice\" refers to a person's preferred or chosen option. Translating it as \"선호하는 게임\" accurately conveys the meaning and sounds very natural as a Korean UI/table header.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 528,
+        "candidatesTokenCount": 80,
+        "totalTokenCount": 1141,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 528
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 80
+          }
+        ],
+        "thoughtsTokenCount": 533,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-7d5800749d47cecf": {
+      "score": 5,
+      "raw": "The English phrase \"Game of Choice\" is used as a column group header in a data grid (covering sub-columns such as Game Name, Bought, and Bank Balance) referring to the game chosen by each participant. The Korean translation \"선택한 게임\" accurately conveys this meaning and sounds completely natural as a table header in a web UI context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 527,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 1271,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 527
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "thoughtsTokenCount": 668,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-17f5ec701dd35b98": {
+      "score": 5,
+      "raw": "In the context of a data table column group header (alongside \"Participant\" and \"Performance\", grouping \"Game Name\" and \"Bought\"), \"선택 게임\" accurately conveys the meaning of \"Game of Choice\" in a concise and natural noun-phrase format suitable for a Korean web UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 526,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 1430,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 526
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 65
+          }
+        ],
+        "thoughtsTokenCount": 839,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "28-96a04cab07aa226e": {
+      "score": 2,
+      "raw": "In the OpenResume resume builder, clicking \"Add Job\" within the \"WORK EXPERIENCE\" section appends a new work experience entry (Company, Job Title, Date, Description) to the user's resume rather than creating a job posting. Translating it as \"채용 공고 추가\" (Add job posting) misinterprets the word \"Job\" and conveys an incorrect meaning in this context (something like \"경력 추가\" would be appropriate).\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4193,
+        "candidatesTokenCount": 98,
+        "totalTokenCount": 4690,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4193
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 98
+          }
+        ],
+        "thoughtsTokenCount": 399,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "28-7bb5dafed33fe787": {
+      "score": 5,
+      "raw": "In the \"WORK EXPERIENCE\" section of the resume builder, clicking \"Add Job\" appends a new entry containing Company, Job Title, Date, and Description fields. Translating it as \"경력 추가\" accurately conveys this function and is the standard, most natural Korean UI expression for adding a work experience entry to a resume.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4191,
+        "candidatesTokenCount": 72,
+        "totalTokenCount": 4619,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4191
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "thoughtsTokenCount": 356,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "29-53bf9898bc47c0e1": {
+      "score": 2,
+      "raw": "In the pre-click HTML under \"Document Size\" alongside \"A4 (other countries)\", \"Letter\" refers to the US/Canada standard paper size, and clicking it selects that document size and adjusts the preview scale from 76% to 80%. Translating it as \"편지\" (mail/correspondence) instead of \"레터\" or \"레터지\" is a mistranslation of the word's intended meaning in this UI context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4657,
+        "candidatesTokenCount": 103,
+        "totalTokenCount": 5207,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4657
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 103
+          }
+        ],
+        "thoughtsTokenCount": 447,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "29-532d774d27219271": {
+      "score": 5,
+      "raw": "Under the \"Document Size\" setting (alongside \"A4 (other countries)\"), clicking \"Letter\" selects the US/Canada paper size and updates the resume preview scale from 76% to 80%. The Korean translation \"레터 용지\" accurately conveys the paper-size meaning without ambiguity and sounds natural in a Korean web UI context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4659,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 5425,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4659
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 78
+          }
+        ],
+        "thoughtsTokenCount": 688,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "29-febaa823fff876dc": {
+      "score": 5,
+      "raw": "In the \"Resume Setting\" section under \"Document Size\", clicking `<TRAN_0>Letter</TRAN_0>` selects the US/Canada paper size option (highlighting it over \"A4\" and adjusting the autoscaled preview from 76% to 80%). \"레터\" accurately conveys the standard paper size rather than a written letter or character, and it is the standard, natural term used in Korean web and software UIs.\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4657,
+        "candidatesTokenCount": 97,
+        "totalTokenCount": 5331,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4657
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 97
+          }
+        ],
+        "thoughtsTokenCount": 577,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "30-622796b8610fe30e": {
+      "score": 2,
+      "raw": "In the resume preview bar, \"Autoscale\" is a checkbox next to the zoom percentage slider (`67%` pre-click, changing to `80%` when unchecked post-click) that automatically adjusts the preview display scale to fit the screen. Translating it as \"자동 확장\" (auto-expand / cloud auto-scaling) conveys the wrong meaning in this UI context, where terms like \"자동 배율\" or \"자동 크기 조절\" are appropriate.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3445,
+        "candidatesTokenCount": 103,
+        "totalTokenCount": 4338,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3445
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 103
+          }
+        ],
+        "thoughtsTokenCount": 790,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "30-8cddfe6840ce9931": {
+      "score": 5,
+      "raw": "In the pre-click HTML and post-click DOM, \"Autoscale\" is a checkbox toggle (`checked` true to false) positioned next to the zoom/scale slider (`67%`/`80%`) for automatically adjusting the resume preview scale. The translation \"자동 크기 조정\" accurately conveys this function and is a standard, natural expression in Korean web UIs.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3446,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 3938,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3446
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 82
+          }
+        ],
+        "thoughtsTokenCount": 410,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "30-1bcffde46ecba03a": {
+      "score": 5,
+      "raw": "In the pre-click HTML and post-click DOM, `Autoscale` is a checkbox next to the resume preview zoom slider (`67%` when checked, changing to manual `80%` when unchecked) that automatically adjusts the preview scale to fit the viewport. The Korean translation `화면에 맞춤` accurately conveys this UI function in context and sounds natural for a document preview zoom control.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3446,
+        "candidatesTokenCount": 87,
+        "totalTokenCount": 4504,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3446
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 87
+          }
+        ],
+        "thoughtsTokenCount": 971,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "31-605b9178b6748898": {
+      "score": 2,
+      "raw": "In the Vega Editor pre-click toolbar and post-click DOM (where clicking \"Run\" executes the Vega-Lite JSON specification to render the \"Monthly sales\" chart), \"Run\" functions as an action to execute code (\"실행\"). Translating it as \"달리다\" (to physically run) uses the wrong word sense and conveys an incorrect meaning in this UI context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 1721,
+        "candidatesTokenCount": 84,
+        "totalTokenCount": 2356,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1721
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 84
+          }
+        ],
+        "thoughtsTokenCount": 551,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "31-ac2a58826d92e6ae": {
+      "score": 5,
+      "raw": "In Vega Editor, clicking \"Run\" executes the Vega-Lite code specification in the editor to render/update the chart (\"Monthly sales\") in the visualization pane. The Korean translation \"실행\" accurately conveys this action and is the standard, natural term used in Korean code editors and web UIs.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 1720,
+        "candidatesTokenCount": 67,
+        "totalTokenCount": 2049,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1720
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 67
+          }
+        ],
+        "thoughtsTokenCount": 262,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "32-019addc731638169": {
+      "score": 2,
+      "raw": "In the miniPaint image editor's Effects menu, clicking \"Borders\" opens a dialog to configure a border's color and size around an image (\"테두리\"). Translating it as \"국경\" (national border) is a clear word-sense error that conveys the wrong meaning in this UI context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4242,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 4726,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4242
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 70
+          }
+        ],
+        "thoughtsTokenCount": 414,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "32-091b9ef7bbe399ee": {
+      "score": 5,
+      "raw": "In the miniPaint image editor, clicking \"Borders\" under the Effects menu opens a dialog allowing the user to set the color and size of a border applied to the image. \"테두리\" accurately conveys this function and is the standard, most natural Korean UI term in image editing software.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4243,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 4525,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4243
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 65
+          }
+        ],
+        "thoughtsTokenCount": 217,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "33-255a5cc2f95dea06": {
+      "score": 2,
+      "raw": "In the pre-click HTML, `Capitalize` appears alongside `UPPERCASE` and `lowercase`, and the post-click DOM confirms it converts only the first letter of each cell value to uppercase (e.g., `item` → `Item`, `apple` → `Apple`). Translating it as a literal dictionary verb `대문자로 쓰다` fails to convey first-letter capitalization (making it confusable with `UPPERCASE`) and is awkward as a UI button label for transforming existing text (a natural label would be `첫 글자 대문자`).\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 11083,
+        "candidatesTokenCount": 122,
+        "totalTokenCount": 12231,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 11083
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 122
+          }
+        ],
+        "thoughtsTokenCount": 1026,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "33-df3d04b99b92afc8": {
+      "score": 5,
+      "raw": "The button is located in the Online Table Editor toolbar alongside `UPPERCASE` and `lowercase`, and clicking it converts the first letter of each cell's text to uppercase (e.g., `item`, `apple`, `peach` → `Item`, `Apple`, `Peach`). The translation \"첫 글자를 대문자로\" accurately reflects this observed functionality and sounds natural and idiomatic in a Korean web UI context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 11084,
+        "candidatesTokenCount": 92,
+        "totalTokenCount": 11628,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 11084
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 92
+          }
+        ],
+        "thoughtsTokenCount": 452,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "34-d0ab4116e9831f86": {
+      "score": 2,
+      "raw": "In the navigation bar and post-click page (\"Training Battle\", where users practice battles against a CPU opponent), \"Train\" clearly refers to battle training/practice (e.g., \"훈련\" or \"트레이닝\"). Translating it as \"기차\" (railroad train) selects the wrong homonym and completely misrepresents the UI function.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4357,
+        "candidatesTokenCount": 78,
+        "totalTokenCount": 4833,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4357
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 78
+          }
+        ],
+        "thoughtsTokenCount": 398,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "34-99639e469007f578": {
+      "score": 5,
+      "raw": "The navigation link \"Train\" leads to the \"Training Battle\" page (`/train/`), where users practice battles against a CPU opponent. The Korean translation \"훈련\" accurately reflects this training/practice function (avoiding the \"railway train\" mistranslation) and sounds concise and natural as a top-level web navigation item.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4356,
+        "candidatesTokenCount": 72,
+        "totalTokenCount": 4995,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4356
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "thoughtsTokenCount": 567,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "34-3906aa577b062703": {
+      "score": 5,
+      "raw": "Clicking the \"Train\" navigation link opens the \"Training Battle\" page (`/train/`), where users practice real-time simulated battles against a CPU opponent. The translation \"연습\" accurately captures this practice/training function (avoiding the \"train/기차\" homonym error) and sounds completely natural as a concise Korean web navigation label.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 4357,
+        "candidatesTokenCount": 76,
+        "totalTokenCount": 4763,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4357
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "thoughtsTokenCount": 330,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "35-d2caaddcac4e4c22": {
+      "score": 2,
+      "raw": "The pre-click menu context and post-click DOM (`?action=flag-generator`, \"Make Your Own Flag\") show that \"Flag Maker\" is a web tool/generator for creating custom flags. Translating \"Maker\" as \"제작자\" incorrectly refers to a person (creator) rather than a tool or feature (e.g., \"깃발 만들기\" or \"깃발 생성기\").\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3934,
+        "candidatesTokenCount": 89,
+        "totalTokenCount": 4808,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3934
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 89
+          }
+        ],
+        "thoughtsTokenCount": 785,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "35-7dc34d3b33f3aec6": {
+      "score": 5,
+      "raw": "The post-click DOM confirms that \"Flag Maker\" navigates to a custom flag generator (\"Make Your Own Flag\") where users choose colors and stripe styles to create a flag image. The translation \"깃발 만들기\" accurately conveys this function and uses a natural, idiomatic expression commonly seen in Korean web UI menus.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 3933,
+        "candidatesTokenCount": 69,
+        "totalTokenCount": 4480,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3933
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 69
+          }
+        ],
+        "thoughtsTokenCount": 478,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "36-6ca8363c8567d414": {
+      "score": 2,
+      "raw": "The target string \"Strings\" appears under the \"Instruments\" menu, directly above Guitar, Bass guitar, Ukulele, and Violin. In this context, it refers to stringed musical instruments (\"현악기\"). Translating it as \"문자열\" (character string in computer science) is a clear context-based mistranslation. Since the meaning is incorrect and the cause of the error (homonym confusion) can be easily identified, it receives a score of 2.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 690,
+        "candidatesTokenCount": 102,
+        "totalTokenCount": 1166,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 690
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 102
+          }
+        ],
+        "thoughtsTokenCount": 374,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "36-30fac5b70bfa1c2f": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-4-neon",
+      "usage": {
+        "promptTokenCount": 691,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 891,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 691
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5
+          }
+        ],
+        "thoughtsTokenCount": 195,
+        "serviceTier": "standard"
+      },
+      "error": null
+    }
+  }
+}

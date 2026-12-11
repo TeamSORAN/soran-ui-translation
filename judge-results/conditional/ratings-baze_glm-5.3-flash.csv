@@ -1,0 +1,573 @@
+﻿question,site,source,candidate,translation,methods,method_count,context,n,human_mean,score,absolute_error,returned_model,endpoint,parameters,response,fingerprint
+3,Gitea,Milestones,3-dc157ca064c6a5c0,주요 성과,6 Sol,1,before_after,11,3.3636363636363638,2,1.3636363636363638,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target is a nav link that navigates to the repository's milestones page (`/research/ui-research/milestones`), where ""Milestones"" refers to project checkpoints that group issues — conventionally rendered in Korean UI as ""마일스톤"". The candidate ""주요 성과"" means ""major achievements/results,"" which misrepresents the function as accomplished outcomes rather than planned project targets, so the meaning is incorrect (though the cause — mistranslating the project-management term — is identifiable).
+
+score: 2",f5d8454ed0e78f221c93f24f9b55f324b9447484183970fc585d7bbe56d05a56
+3,Gitea,Milestones,3-eeff6b3a4a38277a,마일스톤,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_after,11,4,5,1,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Clicking the ""Milestones"" link navigates to the `/research/ui-research/milestones` page (removing the issue-related elements like ""New Issue"", ""opened"", ""by""), confirming it is the milestone-list navigation tab. ""마일스톤"" is the standard, concise Korean term used for milestone trackers in Gitea/GitHub-style UIs and reads naturally as a nav label.
+
+score: 5",b8f35ec41e3ac6c137860623f594091096e893299461ee9f4f5a3b6ee5ca305e
+3,Gitea,Milestones,3-77647464a0a0aa81,주요 이정표,Chrome 번역,1,before_after,11,3.909090909090909,3,0.9090909090909092,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The pre-click context shows ""Milestones"" is a repo navigation link (alongside Code, Issues, Labels), and clicking it navigates to `/research/ui-research/milestones`, confirming it is the issue-milestone feature link. The candidate ""주요 이정표"" conveys the core concept of a milestone (이정표), so a user would roughly understand the destination, but ""주요"" (""major"") is an unwarranted addition — the page lists all milestones — and ""마일스톤"" is the standard, natural term for this feature in Korean web UIs, making the translation partially distorted rather than cleanly correct or natural.
+
+score: 3",7a83ca7493390d9f961b398573d52a1043f2d46c4fb23c05c2b9c2d678cebc3c
+4,dpaste,Slim,4-0d6fd56497f65a50,슬림,6 Sol,1,before_after,11,2.090909090909091,5,2.909090909090909,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The pre-click ""Slim"" link sits next to ""Raw"" as a display-mode toggle, and the post-click evidence (URL → `/7oYc/slim`, body reduced to only the snippet content with all nav/buttons removed) confirms it switches to a minimal ""slim"" view. The candidate ""슬림"" is the standard Korean loanword for ""slim"" and works naturally as a terse mode-name UI label, matching the source's own terseness.
+
+score: 5",c64320da3a08c83d6ce5d47f1687a2453e87d6d4d4a2cbbb6cfe788edeaeb604
+4,dpaste,Slim,4-5e0ba4b04e137ee7,간략 보기,6 Sol+선행연구,1,before_after,11,3.6363636363636362,5,1.3636363636363638,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The ""Slim"" link navigates to `/7oYc/slim`, which strips the page down to only the snippet content (`<ol><li>Example</li></ol>`), removing all surrounding UI. ""간략 보기"" (concise/brief view) accurately conveys this minimal viewing mode and is natural, commonly used Korean web UI terminology.
+
+score: 5",4bfaeb5ef8124755f9a9af9ce92f18182753e9c527327430f416f54e07767d08
+4,dpaste,Slim,4-29bd025f86491d13,간소화 보기,6.2sol+그래프 에이전트,1,before_after,11,4.090909090909091,4,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** Clicking ""Slim"" navigates to `/7oYc/slim` and strips the page down to only the snippet content (`<ol><li>Example</li></ol>`), confirming that ""Slim"" denotes a minimal/simplified view of the snippet. The translation ""간소화 보기"" correctly conveys this function, but the phrasing is slightly awkward as a UI label; more idiomatic Korean options would be ""간략 보기"" or ""간단히 보기"".
+
+score: 4",64ff98241a03f55a3c97d015a96b2a10e04bccb9718781b6cf808a22a78d8300
+4,dpaste,Slim,4-d1dedc79c2b64ed2,아주 적은,Chrome 번역,1,before_after,11,1.3636363636363635,2,0.6363636363636365,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** Clicking ""Slim"" navigates to `/7oYc/slim`, where the page is stripped down to only the snippet content (`<ol><li>Example</li></ol>`), i.e., it is a ""slim/minimal view"" mode toggle. The candidate ""아주 적은"" (""very little/few"") mistranslates ""Slim"" as a quantity adjective and fails to convey the minimal-view function; the error is identifiable as a literal reading of ""slim"" without UI context, so the meaning is simply incorrect rather than inexplicable.
+
+score: 2",52321c75e17706e92369a5f925d279f294820de502eefdf8cbf0344813f848b9
+4,dpaste,Slim,4-602d133e91ab1e51,간략히 보기,사람 번역,1,before_after,11,4.818181818181818,5,0.18181818181818166,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** Clicking ""Slim"" navigates to `/7oYc/slim` and strips the page down to only the snippet content (`<main><ol><li>Example</li></ol></main>`), removing all navigation, buttons, and metadata — i.e., a simplified/compact view of the snippet. ""간략히 보기"" (brief/compact view) accurately conveys this function and is a natural, conventional Korean web UI expression for such a mode, even though the source is a single word, since a literal ""슬림"" would be ambiguous in Korean.
+
+score: 5",90646f1a32efedb0031f21c6b3c371620dccd94bfff75581f95eb32fe42c2dfe
+5,Umami,Traffic,5-5eb36550b4cd74af,교통,6 Sol / Chrome 번역,2,before_only,11,1.4545454545454546,2,0.5454545454545454,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this webpage, it's the Umami web analytics tool, and the target string ""Traffic"" appears in the navigation menu alongside items like Overview, Events, Sessions, Funnels, etc. In this context, ""Traffic"" refers to website traffic (visitors/visits to a site).
+
+The Korean translation ""교통"" literally means ""traffic"" in the sense of vehicular/transportation traffic (cars, roads). In the web analytics context, the correct term would be ""트래픽"" (the standard loanword used in Korean tech/web contexts) or ""웹 트래픽"".
+
+The translation picks the wrong sense of ""Traffic,"" making the meaning incorrect in this context, though the cause of the error is clearly identifiable (a literal dictionary translation without considering the domain context).
+
+score: 2",aa496727e18a1312e88b9720da84e7b2170fb367491eee80694aa79b4e81cad5
+5,Umami,Traffic,5-a1d6af756f6557e5,트래픽,6 Sol+선행연구 / 6.2sol+그래프 에이전트,2,before_only,11,4.2727272727272725,5,0.7272727272727275,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+- **Context**: This is from Umami, a web analytics platform. The ""Traffic"" label appears as a navigation menu item alongside other analytics terms like Overview, Events, Sessions, Compare, etc.
+- **Translation**: ""트래픽"" is the Korean transliteration of ""Traffic""
+- **Evaluation**: In Korean web analytics contexts, ""트래픽"" is the standard and widely-used term for website traffic. It's commonly seen in analytics dashboards (Google Analytics Korean UI, etc.) and is the natural choice for this menu item. The meaning is accurate and the expression is natural for a web UI context.
+
+score: 5",db7957f95a3f0df8069e51002df3551031c37b8f32422f8b9eb415a249c2eeb9
+5,Umami,Traffic,5-74bc74ff2c09aef6,방문 트래픽,사람 번역,1,before_only,11,4.636363636363637,5,0.3636363636363633,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context:** This is from Umami, a web analytics platform. The ""Traffic"" string appears as a navigation menu item alongside other analytics-related terms (Overview, Events, Sessions, Breakdown, etc.).
+
+**Translation Analysis:**
+- Original: ""Traffic""
+- Translation: ""방문 트래픽"" (visit/visitor traffic)
+
+**Evaluation:**
+- **Meaning:** In web analytics context, ""Traffic"" refers to website visitor traffic. ""방문 트래픽"" accurately conveys this meaning — ""트래픽"" is the standard Korean loanword used for web traffic, and ""방문"" (visit) appropriately clarifies it relates to site visits.
+- **Naturalness:** ""방문 트래픽"" is a commonly used collocation in Korean web analytics and marketing contexts (e.g., ""방문 트래픽 분석""). While ""트래픽"" alone would also work, the added ""방문"" does not create awkwardness and fits naturally in the analytics UI context, especially since adjacent items distinguish between visits and sessions.
+
+The meaning is correct and the expression sounds natural in the web analytics context.
+
+score: 5",de69b0b216d518c7c1a352a64f329d74680d9e78308379c9fcd4527302921007
+6,Umami,Attribution,6-9029df22e8c25d4a,출처 표시,6 Sol,1,before_after,11,2,3,1,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target is a side-nav item that, per the post-click DOM, routes to `/attribution` and renders a conversion-attribution report (Model = ""First click"", Type = ""Viewed page"", ""Conversion step"" combobox), i.e., marketing attribution of conversions to traffic sources. The candidate ""출처 표시"" (source indication/citation) only loosely captures this concept — it is the Korean term for crediting content sources, whereas the standard analytics term would be ""기여"" or ""어트리뷰션""; the gist (showing sources) is contextually graspable but the specialized meaning is not accurately rendered.
+
+score: 3",ccf890fec7fd47d51884b86954c372e5a91f44a7a9de3889cb49ff9b355fdc4f
+6,Umami,Attribution,6-169166768029e0ff,기여도,6 Sol+선행연구,1,before_after,11,3.6363636363636362,5,1.3636363636363638,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The element is a sidebar navigation item; clicking it navigates to the attribution report route (`/attribution`), where the post-click DOM shows attribution-specific controls (Model: ""First click"", Type: ""Viewed page"", ""Conversion step""). ""기여도"" is the standard Korean term used in marketing/analytics for attribution, correctly conveying this meaning and reading naturally as a menu label.
+
+score: 5",da996d8c2fd74dcc682928688090a076faf77e4ad7d86420b9a1c1d12e204e88
+6,Umami,Attribution,6-2948b78b7e4276f9,기여도 분석,6.2sol+그래프 에이전트 / 사람 번역,2,before_after,11,3.6363636363636362,5,1.3636363636363638,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target string ""Attribution"" is a sidebar navigation item that, when clicked, navigates to an attribution page (URL: `/attribution`) containing attribution-model settings (Model: First click, Type: Viewed page, Conversion step), confirming it refers to marketing/attribution analysis. The Korean rendering ""기여도 분석"" accurately conveys this concept of analyzing channel/touchpoint contribution to conversions, and it reads naturally as a menu label in a Korean analytics dashboard context (alternatives like ""어트리뷰션"" exist, but ""기여도 분석"" is fully understandable and idiomatic here).
+
+score: 5",64025d385bdb3706d6774f37e392e43d945dafa0bbbbaef89b7c89c8af27fa4b
+6,Umami,Attribution,6-286d43f0f3cf915e,속성,Chrome 번역,1,before_after,11,2.090909090909091,2,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The nav item ""Attribution"" navigates to an attribution analysis page (URL → `/attribution`) showing attribution settings like ""Model: First click"", ""Type: Viewed page"", and ""Conversion step"", i.e., marketing/conversion attribution. The candidate ""속성"" is the standard Korean for ""attribute"" (a property), not ""attribution""; the correct term would be ""기여"" or ""어트리뷰션"". The error cause is identifiable (attribute/attribution confusion), so this is a clear mistranslation.
+
+score: 2",087b144683d043a0ebb92c051cf55440e4f45633c286cb11c55af7ceedc5f213
+7,Umami,Journeys,7-b5d87b0a7b5d6b82,여행,6 Sol / Chrome 번역,2,before_after,11,1.9090909090909092,2,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The target ""Journeys"" is a Behavior-section navigation item (between Funnels and Retention, linking to `/journeys`) that in Umami shows users' navigation paths through the site — the ""user journey"" analytics concept. The candidate ""여행"" means physical travel/trip, whereas the correct analytics term in Korean would be ""여정"" (as in 사용자 여정), so the meaning is wrong in this UI context; the error cause (literal translation of the term) is identifiable.
+
+score: 2",b05c006fe50db5ffe35bc7d44abd79e8fcfaee866d06d1f7efc81ee8ed58ac46
+7,Umami,Journeys,7-0fa1ddd018f195b1,여정,6 Sol+선행연구,1,before_after,11,2.5454545454545454,5,2.4545454545454546,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the evidence: the target string ""Journeys"" is a navigation menu item (rendered as `<a role=""button"">` linking to `/journeys`) in the Umami analytics dashboard, positioned under the ""Behavior"" section alongside Goals, Funnels, and Retention. It represents a feature that visualizes user navigation paths through a site.
+
+The candidate translation ""여정"" is the standard Korean term for ""journey"" in analytics/UX contexts (e.g., ""user journey"" = ""사용자 여정"", ""customer journey"" = ""고객 여정""). As a concise single-word navigation label, it correctly conveys the feature's meaning and reads naturally alongside sibling nav items, fitting the compact button format confirmed by the post-click DOM.
+
+score: 5",dcca3ac17d999dbd0f57c3462662ca10ff042268b7d6bc1773c358697fa3625f
+7,Umami,Journeys,7-fd816c3fdbbceb09,사용자 여정,6.2sol+그래프 에이전트,1,before_after,11,3.6363636363636362,5,1.3636363636363638,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The target string ""Journeys"" is a navigation menu button linking to `/journeys` in the Umami analytics dashboard, a feature that visualizes user navigation paths through the site. ""사용자 여정"" (user journey) accurately conveys this meaning and is the standard, natural Korean UX/analytics term, fitting well in a concise nav-menu context.
+
+score: 5",5c31b0c96647ed0280ccf1c112a5f282e279107cf5d7a51efd22ed4d0738c969
+7,Umami,Journeys,7-f34a912837302476,방문 경로,사람 번역,1,before_after,11,4.545454545454546,5,0.45454545454545414,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the evidence: the target ""Journeys"" is a sidebar navigation button under the ""Behavior"" group (alongside Goals, Funnels, Retention) that navigates to Umami's Journeys report at `/journeys` — a report showing the multi-step paths visitors take while navigating the site (user flow).
+
+The candidate ""방문 경로"" (visit path/route) accurately describes this function: the routes visitors follow through the site during a visit. It sits naturally under a ""Behavior"" section and won't be confused with the separate ""Sources/Referrers"" (유입 소스) area, since this label is in the behavior group. As a short menu label, ""방문 경로"" is a concise, natural Sino-Korean compound typical of Korean web UI navigation items, and it conveys the report's meaning clearly in context.
+
+score: 5",2e73ff80d599054a1ab7035094d8e383a6d80f6c5b5fac8cf7d6b377bc98205b
+8,Gitea,Branches,8-66c785ce1f5d42b6,지점,6 Sol / Chrome 번역,2,before_only,11,2.727272727272727,4,1.272727272727273,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context:** This is a Git repository webpage (similar to GitHub/Gitea interface) showing repository navigation elements. ""Branches"" here refers to Git branches - code branches in version control.
+
+**Translation analysis:**
+- ""지점"" is a literal Korean translation of ""branch"" (tree branch, bank branch, store branch)
+- In Korean software/Git localization, the universally standard term is ""브랬치"" (transliteration). All major platforms (GitHub Korean docs, GitLab, Gitea) use ""브랜치"" for Git branches
+- ""지점"" would most naturally evoke a bank branch or retail store branch to Korean users, making it confusing/awkward in a Git repository UI context
+
+**Assessment:** The core meaning (a branch of the repository) is still technically conveyed, but the terminology is not natural for a web/software UI context. This fits criterion 4: meaning is correct, but the Korean expression is awkward.
+
+score: 4",b309907da51425da0e17276127e2cbe33aa07f82142e7fee284c863d69333a95
+8,Gitea,Branches,8-4cf7027a18893d8b,브랜치,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_only,11,4.2727272727272725,5,0.7272727272727275,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}",score: 5,d8529faeacdd9a876e445c7bffe8e593f353ee1db485ef1bb7ef241d3542e162
+9,Gitea,Watchers,9-cec2f73bed1b865b,감시자들,6 Sol / Chrome 번역,2,before_after,11,2,4,2,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target element is the repository stat link ""76 Watchers,"" which navigates to `/gitea/tea/watchers` — a page headed ""Watchers"" that lists users who watch/subscribe to the repository. ""감시자들"" does convey ""people who watch,"" so the core meaning matches the observed function, but it carries an unnatural surveillance/monitoring nuance (감시 = surveillance); natural web Korean for this feature would be ""지켜보는 사람들,"" ""워처,"" or ""구독자.""
+
+score: 4",dfea8e1b95f02ac919dbacaf16d1de6124e1575b37279207b8f75be5d7442b30
+9,Gitea,Watchers,9-c899f136787978a6,구독자,6 Sol+선행연구 / 6.2sol+그래프 에이전트,2,before_after,11,4.363636363636363,5,0.6363636363636367,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The pre-click ""Watchers"" (76) is a stat link that navigates to `/gitea/tea/watchers`, whose post-click page shows an h2 ""Watchers"" and a list of users watching the repository (Lauris BH, techknowlogick, etc.). ""구독자"" (subscribers) correctly conveys the notion of users subscribed to/watching the repo, and it is a concise, natural Korean web UI term for such a list.
+
+score: 5",f59244bc9b1f7d404a8871393c4f842ccc4b9de66141df052e4e85e17144b9d6
+9,Gitea,Watchers,9-b95cf8f15e48763a,알림 구독자,사람 번역,1,before_after,11,4.090909090909091,5,0.9090909090909092,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The pre-click element ""Watchers"" (count 76) is a repository stat link, and clicking it navigates to `/gitea/tea/watchers`, which lists the users watching/subscribed to the repository. ""알림 구독자"" (notification subscribers) accurately conveys that these are users who watch the repo to receive its notifications, and it reads naturally as Korean web UI terminology.
+
+score: 5",b85383c814bb782fa3e2aa2773d3f2d56803840e6a938d3df4877cfd38458007
+10,Gitea,Issues,10-63e45de15f675f1b,문제점,6 Sol / Chrome 번역,2,before_after,11,4,4,0,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The pre-click HTML shows ""Issues"" as a repository tab alongside Code/Actions/Releases, and clicking it navigates to the issues page (redirected to login with `redirect_to=/gitea/tea/issues`), confirming it is the issue-tracker tab label. ""문제점"" (deficiencies/problems) roughly conveys the idea of ""issues"" but is not the conventional Korean web/developer term for an issue tracker tab, where ""이슈"" is standard; as a tab label it reads awkwardly and could suggest only ""flaws"" rather than the tracked issue system.
+
+score: 4",a21e91e51dd413c4e958e2bd0061e84bcb91d4a4463b99211215ac3f72770dfb
+10,Gitea,Issues,10-c7fad57f39a95b35,이슈,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_after,11,4.7272727272727275,5,0.2727272727272725,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Clicking the ""Issues"" link (a repository tab in the Gitea repo nav) redirects to the sign-in page for `/gitea/tea/issues`, confirming it is the standard repository ""Issues"" tab. ""이슈"" is the established Korean web/localization term for GitHub/Gitea-style issue trackers, so the meaning is conveyed correctly and it reads naturally as a tab label.
+
+score: 5",5e0f12107b5deeaa1ae98b27396a9afcc549e134b2164cb3cffecc762b302af1
+11,Invoify,Outfit,11-faa9671fe4a52a72,의상,6 Sol,1,before_after,11,1.2727272727272727,2,0.7272727272727273,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target string ""Outfit"" is the name of a typeface shown in the ""Font · Outfit"" button, and the post-click dialog confirms it opens a font picker listing options like ""Outfit,"" ""IBM Plex Sans,"" ""Source Serif,"" and ""IBM Plex Mono."" Translating it as ""의상"" (clothing/attire) is a clear mistranslation of a proper noun—font names must remain untranslated—so the meaning is incorrect, with the cause being a misreading of the font name as the common noun ""outfit.""
+
+score: 2",5a04b9a6f2a422c7979fca757257979b1a56a983bfda6981e57de2ce5d079c04
+11,Invoify,Outfit,11-8407ff465223c37c,아웃핏,6 Sol+선행연구,1,before_after,11,3.1818181818181817,4,0.8181818181818183,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","""Outfit""은 클릭 후 열리는 글꼴 선택 대화 상자(Outfit, IBM Plex Sans, Source Serif, IBM Plex Mono)에서 현재 선택된 글꼴을 식별하는 글꼴 이름(고유 명사)입니다. 음역된 ""아웃핏""은 동일한 글꼴을 지칭하여 의미는 유지되지만, 한국어 웹 UI에서는 글꼴 이름을 영어로 유지하는 것이 표준 관례이므로 이 번역은 어색하며 실제 글꼴 이름에 대한 사용자의 인지를 저해할 수 있습니다.
+
+score: 4",e024090b42b7a5c9cc36744a67ceb7ec767038685a6dde47d84651806f07cee6
+11,Invoify,Outfit,11-2fa46a9387e27679,Outfit,6.2sol+그래프 에이전트 / 사람 번역,2,before_after,11,4.545454545454546,5,0.45454545454545414,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target string ""Outfit"" is the name of the currently selected typeface, shown as ""Font · Outfit"" and confirmed by the post-click DOM where clicking opens a font picker dialog listing ""Outfit,"" ""IBM Plex Sans,"" ""Source Serif,"" and ""IBM Plex Mono."" Since ""Outfit"" is a proper font/product name, leaving it untranslated is the correct and standard localization practice in Korean web UIs (font names remain in their original Latin form), so the meaning is preserved and the rendering is natural.
+
+score: 5",a0d5e681ec1fac569fbb5faff731fe8bb79f481826259e02332bfe716ffa7ac0
+11,Invoify,Outfit,11-f9905a19ec1a2125,차림새,Chrome 번역,1,before_after,11,1.3636363636363635,2,0.6363636363636365,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The target string ""Outfit"" is a font (typeface) name — the post-click DOM shows it opens a ""Font"" dialog listing options ""Outfit"", ""IBM Plex Sans"", ""Source Serif"", and ""IBM Plex Mono"", confirming it is a proper font name, not the common noun meaning clothing/attire. Translating it as ""차림새"" (attire/getup) misconstrues the word's meaning; the cause is clearly identifiable (treating a proper font name as a common noun), and font names should remain untranslated.
+
+score: 2",5c4ed255b06fead1b8b0da55c7d1c88a9ed82645a8a9d4274bc73131b2b6142b
+12,Invoify,Accent,12-7a85e45b947c44a9,악센트,6 Sol / Chrome 번역,2,before_after,11,2.8181818181818183,5,2.1818181818181817,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The ""Accent"" button sits among appearance controls (Template, Font, Density) and, when clicked, toggles open a color-picker dialog (aria-expanded false→true) offering Indigo, Slate, Teal, etc., i.e., it sets the invoice's accent color. ""악센트"" is a commonly used loanword in Korean design/UI contexts for accent (color) settings, so the meaning is conveyed correctly and reads naturally alongside the other compact control labels.
+
+score: 5",1027b1c493960924e264f8820f84da482eef1665ef789a4ab7fa4710646994d2
+12,Invoify,Accent,12-5eef46afa943ba7b,강조 색상,6 Sol+선행연구 / 6.2sol+그래프 에이전트,2,before_after,11,4.7272727272727275,5,0.2727272727272725,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The pre-click context shows ""Accent"" as an appearance button (title: ""Change the invoice's appearance"") next to Template/Font/Density, and clicking it opens a dialog containing ""Accent"" with color swatches (Indigo, Slate, Teal, etc.) and a custom color input — confirming it refers to the invoice's accent color. ""강조 색상"" is the standard, natural Korean UI term for ""accent color,"" so the meaning is correctly and naturally conveyed.
+
+score: 5",3df77eb4e5b3acf5948c0b66ae4b9c07d7bbc563489191e062b65881945b8486
+12,Invoify,Accent,12-5b782d7065502ffc,강조,사람 번역,1,before_after,11,3.5454545454545454,4,0.4545454545454546,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target ""Accent"" is an appearance-control button (alongside Template, Font, Density) whose click opens a dialog of accent-color swatches (Indigo, Slate, Teal, etc.), i.e., it refers to the invoice's accent color. The candidate ""강조"" preserves the core sense of ""accent"" but reads as the bare noun ""emphasis"" and omits the color aspect, so the natural Korean UI term would be ""강조 색상/강조색""; the meaning is understandable but the expression is awkward/incomplete.
+
+score: 4",4dc1f39b64529e7996534b42a91eecfa214510f34e76699bc24ad00ad0f427ce
+13,IT-Tools,Crypto,13-a67eff49634fccb3,암호화폐,6 Sol / Chrome 번역,2,before_only,11,1.3636363636363635,2,0.6363636363636365,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, the target string ""Crypto"" is a category name in the IT Tools sidebar, containing tools like ""Token generator"", ""Hash text"", ""Encrypt / decrypt text"", ""BIP39 passphrase generator"", etc. These are all cryptography-related tools, so ""Crypto"" here refers to cryptography (암호/암호화), not cryptocurrency.
+
+The Korean translation ""암호화폐"" means ""cryptocurrency"" (e.g., Bitcoin), which is a different concept from cryptography. The correct translation should be something like ""암호화"" or ""암호 기술"".
+
+Since the meaning is incorrect in this context (though the cause of the error is identifiable — confusion between ""crypto"" as cryptography vs. cryptocurrency), the score is 2.
+
+score: 2",1fd62c9eef8477732f0dabd1a0bf2140000d9f3585f9d2066f71ac18b8375a2b
+13,IT-Tools,Crypto,13-cb837e10d5540dd9,암호화,6 Sol+선행연구 / 6.2sol+그래프 에이전트,2,before_only,11,3.3636363636363638,5,1.6363636363636362,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context:** ""Crypto"" is a category label in the navigation menu of a developer tools website (IT Tools). The category contains cryptography-related tools: Token generator, Hash text, Bcrypt, UUID generators, Encrypt/decrypt text, BIP39 passphrase generator, Hmac generator, RSA key pair generator, etc.
+
+**Analysis of the translation ""암호화"":**
+- ""Crypto"" here clearly means cryptography (not cryptocurrency), given the surrounding tools.
+- ""암호화"" (encryption) is the standard and widely-used label for such categories on Korean websites and software UIs. Korean users would immediately recognize this menu category as containing crypto/security tools.
+- While ""암호학"" (cryptology) could be argued as more literal, ""암호화"" matches the loose, practical usage of ""Crypto"" in the original and is the natural convention in web UI contexts.
+- As a short menu label, it reads naturally and conveys the correct meaning in context.
+
+The meaning is correctly conveyed and the expression sounds natural as a web navigation category label.
+
+score: 5",d660334fe2223584f10ddcd6fa8ff4d93bbb7c470e2ff3e290938c6ab1ebabf7
+13,IT-Tools,Crypto,13-69e9cd5544929cfc,암호 도구,사람 번역,1,before_only,11,4.181818181818182,5,0.8181818181818183,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context**: ""Crypto"" is a category name in the navigation menu of a developer tools website (IT Tools). The category contains cryptographic tools: Token generator, Hash text, Bcrypt, UUIDs generator, Encrypt/decrypt text, BIP39 passphrase generator, Hmac generator, RSA key pair generator, etc.
+
+**Translation**: ""암호 도구"" (crypto/encryption tools)
+
+**Analysis**:
+1. **Meaning accuracy**: The category indeed contains cryptography-related tools (hashing, encryption, key generation). ""암호 도구"" correctly conveys that this category groups cryptographic/encryption tools. The meaning is accurately conveyed in context.
+2. **Naturalness**: Adding ""도구"" (tools) makes the category name clear and natural for Korean users browsing a menu, similar to how other categories would be labeled. It reads naturally as a navigation label in a Korean web interface.
+3. The term ""암호"" is the standard Korean term used for cryptography-related concepts (암호화, 암호학), so it fits well here.
+
+The translation is both accurate in meaning and natural for the web UI context.
+
+score: 5",da471b788df17b2050b4e8b6db28adcad0fd73825a6af725eea909e49520bd62
+15,Lucide,Sponsor,15-738d1ad0d3166533,후원사,6 Sol,1,before_after,11,3.090909090909091,2,1.0909090909090908,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The header ""Sponsor"" link is a call-to-action that navigates to a page whose h1 is ""Sponsor Lucide"" with ""Become a sponsor"" as the primary content — i.e., inviting the user to sponsor the project. The Korean ""후원사"" means ""sponsoring company/sponsors"" (entities), shifting the semantics from the act of sponsoring to a list of sponsor companies; the natural rendering would be ""후원"" or ""후원하기"".
+
+score: 2",548459c37633a7119a3a4e4f09288f1bb0430f7b494f8690b277acf547c8c6cb
+15,Lucide,Sponsor,15-3041048a568bc297,후원하기,6 Sol+선행연구 / 6.2sol+그래프 에이전트,2,before_after,11,4,5,1,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target ""Sponsor"" is a header navigation link that navigates to the dedicated sponsorship page (/sponsor), where users can choose tiers and financially support Lucide. ""후원하기"" accurately conveys this sponsorship/donation action and is a very common, natural Korean UI label for such links (also matching page content like ""Become a sponsor"" → 후원하기 flows).
+
+score: 5",aaf7848daa4afb8c5d1b80e6961569a26c022924dc38aa2db662b99db34d1648
+15,Lucide,Sponsor,15-37adf8d540c4a25c,스폰서,Chrome 번역,1,before_after,11,3.909090909090909,5,1.0909090909090908,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target element is a header navigation link labeled ""Sponsor"" that navigates to the /sponsor page (where it becomes `aria-current=""page""`), i.e., the site's sponsorship/donation entry point. The Korean rendering ""스폰서"" is the standard loanword used in Korean web UIs for sponsor links (consistent with terms like ""GitHub 스폰서"" that appear on the resulting page), and it conveys the meaning accurately and naturally in this navigation context.
+
+score: 5",e807dec1e7b208d9606bc14fbdaff24acc5756059f359144e053244b34fc45c9
+15,Lucide,Sponsor,15-f75116fd763c3824,후원자,사람 번역,1,before_after,11,3.909090909090909,2,1.9090909090909092,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target ""Sponsor"" is a header navigation link that navigates to `/sponsor`, a page about the act of sponsoring (h1 ""Sponsor Lucide"", CTA ""Become a sponsor"", ""Choose your support"" donation tiers). The natural Korean for this function would be ""후원"" or ""후원하기"", whereas ""후원자"" means ""a sponsor (person)"" and would misleadingly suggest a list of sponsors rather than the sponsorship action, so the meaning is off in this interactive context.
+
+score: 2",476c433914b248f9315bd0d22ffe3f18abdfd8aaed7d1237e9713c1fa36a972a
+16,Lucide,chart-column,16-d7468dbee478985d,차트 열,6 Sol / Chrome 번역,2,before_only,11,3.4545454545454546,2,1.4545454545454546,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context Analysis:**
+- The target string ""chart-column"" appears in an `<h1>` tag on what appears to be an icon library webpage (evidenced by ""Copy SVG"", ""Copy JSX"", version numbers, and related tags like ""diagram"", ""graph"", ""visualization"").
+- ""chart-column"" is an icon name following the naming convention where the type comes first (like ""chart-bar"", ""chart-line"", ""chart-pie""), meaning it refers to a **column chart** (세로 막대 차트/그래프) — a chart type with vertical bars.
+
+**Translation Analysis:**
+- The Korean translation ""차트 열"" literally reads as ""chart column"" (a column belonging to a chart).
+- The correct Korean rendering of ""column chart"" would be ""열 차트"" or more naturally ""세로 막대 차트/그래프"".
+- Due to Korean word order, ""차트 열"" reverses the modifier relationship, so a reader would interpret it as ""a column of a chart"" rather than the intended chart type.
+
+**Evaluation:**
+The translation fails to convey the correct meaning because the word order inverts the semantic relationship. The icon represents a column chart (chart type), but ""차트 열"" suggests a data column within a chart, which is a different concept.
+
+score: 2",727cb84f18402519d3e2be1ccab96aeae69659d893a5c23adfc1f3dbe9305628
+16,Lucide,chart-column,16-97472eb0fd0d8070,세로 막대형 차트,6 Sol+선행연구,1,before_only,11,4.818181818181818,5,0.18181818181818166,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+- The target string ""chart-column"" refers to a column chart, which is a vertical bar chart.
+- The Korean translation ""세로 막대형 차트"" accurately conveys this meaning (세로 = vertical, 막대형 = bar-type, 차트 = chart).
+- This is the standard, commonly used Korean term for column charts in web/software contexts.
+- The expression is natural and appropriate for a web page (appears to be an icon library page).
+
+score: 5",100e2d186388dc724e36298393cb6cf9b8d6b49d5c6a5b285c71132e121b06ef
+16,Lucide,chart-column,16-7580dd4de50ebb63,세로 막대 차트,6.2sol+그래프 에이전트 / 사람 번역,2,before_only,11,4.545454545454546,5,0.45454545454545414,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context:** This is an icon library webpage (appears to be Lucide icons based on ""Copy SVG"", ""Copy JSX"" buttons). The target string ""chart-column"" is the icon name displayed as the page title (h1).
+
+**Translation analysis:**
+- ""chart-column"" refers to a column chart (vertical bar chart) icon
+- ""세로 막대 차트"" translates to ""vertical bar chart"" / ""column chart""
+  - 세로 = vertical
+  - 막대 = bar
+  - 차트 = chart
+
+**Evaluation:**
+- The meaning is accurately conveyed — ""chart-column"" is indeed a column chart, and ""세로 막대 차트"" correctly describes this
+- The Korean expression ""세로 막대 차트"" is the standard, widely-used term for column charts in Korean (similar to Microsoft Excel's Korean localization ""세로 막대형 차트"")
+- It sounds natural in a web/icon context where Korean users need to understand what the icon represents
+
+The translation correctly conveys the meaning and uses natural Korean terminology appropriate for a web context.
+
+score: 5",e11771add810ca336717d2df232c0ed51c2329777d9e5798c889fc452d43b555
+17,Lucide,list-checks,17-bfdd0cb13d385596,목록 확인,6 Sol / Chrome 번역,2,before_only,11,3.3636363636363638,3,0.36363636363636376,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Target string:** ""list-checks"" - This is an icon name from an icon library webpage (appears to be Lucide or similar), with related tags like ""checkmark"", ""done"", ""completed"", ""finished"", ""successful"".
+
+**Korean translation:** ""목록 확인"" (list check/verify list)
+
+**Analysis:**
+- The icon ""list-checks"" depicts a list with checkmarks, representing a checklist or completed list items.
+- ""목록 확인"" translates to ""list check"" or ""verifying the list,"" which conveys the general concept of checking items in a list.
+- In the context of an icon name on this webpage, the meaning is understandable — users searching for a list-with-checkmarks icon would likely recognize this term.
+- However, ""목록 확인"" leans slightly toward ""confirming/reviewing a list"" rather than depicting ""a checklist with checkmarks"" (which might be better expressed as ""체크 목록"" or ""목록 체크""). Still, the core meaning is conveyed acceptably in the web context.
+
+The translation is functional and its meaning is grasped in context, though it is not the most precise or natural phrasing for this icon concept.
+
+score: 3",7420b091c6b70dcbd3f09ef796523ce959f94ca3071eb7a84d9cf19a3d6a2bcd
+17,Lucide,list-checks,17-c1ccf498b9d46c70,체크리스트,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_only,11,4.636363636363637,5,0.3636363636363633,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context:** This appears to be an icon library webpage (likely Lucide icons based on the structure) showing details about an icon named ""list-checks"". The icon name serves as the page title (h1), and the related keywords below it (checkmark, done, completed, finished, successful) confirm the icon depicts a list with checkmarks.
+
+**Translation analysis:** ""list-checks"" → ""체크리스트""
+
+- The icon ""list-checks"" visually represents a list with checkmarks/checkboxes, which is exactly what a ""체크리스트"" (checklist) is.
+- ""체크리스트"" is a widely established loanword in Korean, commonly used in web and app interfaces.
+- In the context of an icon name/title, Korean users would immediately understand what the icon depicts.
+- The expression is natural and concise, fitting the web UI context well.
+- Alternative literal translations like ""목록 확인"" or ""체크 목록"" would actually sound less natural than the established term ""체크리스트"".
+
+The meaning is accurately conveyed, and the Korean expression sounds natural in this web context.
+
+score: 5",dab43b68d16f7a045730ffbd48e4df4054fe8a8ad45ffbad2a645ccc874d8f17
+18,Lucide,notebook-pen,18-c2d73633aa284147,노트북-펜,6 Sol,1,before_only,11,4.090909090909091,3,1.0909090909090908,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context**: This is an icon library webpage (appears to be Lucide icons based on the structure). The target string ""notebook-pen"" is the icon name displayed in the `<h1>` tag, accompanied by related tags like ""notepad,"" ""notes,"" ""stationery,"" ""sketchbook,"" and ""moleskine.""
+
+**Translation analysis**: ""노트북-펜"" is a transliteration of ""notebook-pen"" that preserves the original structure including the hyphen.
+
+- **Meaning**: The meaning is essentially conveyed — a notebook with a pen. In the context of the page (surrounded by tags like notepad, notes, stationery), a reader can understand this refers to a paper notebook with a pen, even though ""노트북"" in Korean primarily connotes a laptop computer (a paper notebook would more naturally be ""노트"" or ""공책"").
+- **Expression**: Keeping the hyphenated identifier format is a reasonable choice for an icon name, though the compound is not fully natural Korean.
+
+The meaning is understandable in context, but the expression has some ambiguity/awkwardness (노트북 = laptop connotation), so it doesn't reach the level of a fully natural web rendering, yet it successfully conveys the intended concept.
+
+score: 3",d245fe671f884ccd49c5abae4d8a12b1cb91521db0de24a1e73756d2ac574919
+18,Lucide,notebook-pen,18-83dfe1ad4c7394c2,펜이 있는 공책,6 Sol+선행연구,1,before_only,11,3.090909090909091,5,1.9090909090909092,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context:** The target string ""notebook-pen"" is an icon name displayed as a heading (h1) on what appears to be an icon library website (like Lucide icons). Related items shown include ""notepad"", ""notes"", ""stationery"", ""sketchbook"", ""moleskine"".
+
+**Analysis:**
+- ""notebook-pen"" refers to an icon depicting a notebook with a pen.
+- The Korean translation ""펜이 있는 공책"" means ""notebook with a pen"" (literally ""notebook that has a pen"").
+- The meaning is accurately conveyed — it correctly describes the icon as a notebook with a pen.
+- The Korean expression is grammatically correct and sounds natural as a descriptive title for an icon on a webpage. ""공책"" is a natural Korean word for notebook, and the structure ""펜이 있는 공책"" is a common, fluent way to describe an object.
+
+**Evaluation:**
+- Meaning: Correct ✓
+- Naturalness: The expression flows naturally in a web UI context ✓
+
+score: 5",44d48828111e67ea7cd50ca4a85e0369bd082a431185928576da4ede710e5ee8
+18,Lucide,notebook-pen,18-94d9c1bcfdff58b5,노트와 펜,6.2sol+그래프 에이전트,1,before_only,11,4.181818181818182,5,0.8181818181818183,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Target string:** ""notebook-pen"" (appears to be an icon name shown as an h1 title on an icon library webpage, with related tags like notepad, notes, stationery, sketchbook)
+
+**Korean translation:** ""노트와 펜"" (notebook and pen)
+
+**Analysis:**
+- The icon ""notebook-pen"" depicts a notebook with a pen, and the translation ""노트와 펜"" accurately conveys this meaning.
+- The word ""와"" (and) naturally connects the two objects, making the Korean expression fluent and natural.
+- In the web context as a page title for an icon, ""노트와 펜"" reads naturally to Korean users and clearly describes what the icon represents.
+- The related tags (notepad, notes, stationery, sketchbook) confirm the semantic domain is correct.
+
+The meaning is correctly conveyed and the Korean expression sounds natural in this web context.
+
+score: 5",452157506b1982de7d961353b7e88cbadc7145f0bf59db603998da95199297d8
+18,Lucide,notebook-pen,18-61d3dbeaff0be4fa,노트북 펜,Chrome 번역,1,before_only,11,3.4545454545454546,2,1.4545454545454546,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this evaluation:
+
+**Context analysis:**
+- This is an icon library webpage (evident from ""Copy SVG"", ""Copy JSX"", version numbers, and contributor info)
+- The target string ""notebook-pen"" is the name of an icon depicting a paper notebook with a pen
+- The surrounding context confirms this: related items are ""notepad, notes, stationery, sketchbook, moleskine"" — all paper/stationery-related terms
+
+**Translation analysis:**
+- The Korean translation ""노트북 펜"" uses ""노트북"" for ""notebook""
+- In modern Korean, ""노트북"" almost exclusively means ""laptop computer."" A paper notebook is expressed as ""노트"" or ""공책""
+- Therefore, ""노트북 펜"" would most naturally be interpreted as ""laptop pen"" or ""stylus pen,"" which is a different object entirely from the paper notebook with pen that this icon represents
+
+**Conclusion:**
+The translation conveys an incorrect meaning — it suggests a laptop-related pen rather than a paper notebook with a pen. A more accurate translation would be ""노트 펜"" or ""공책 펜"". Since the meaning is incorrect due to this word choice, this corresponds to level 2 on the evaluation scale.
+
+score: 2",32e5208b70da90ae9c239d97c9cf09daaafa5e9c776b3071a4e6687d7a44fa24
+18,Lucide,notebook-pen,18-7aa726a1f3f8f663,수첩과 펜,사람 번역,1,before_only,11,3.727272727272727,5,1.272727272727273,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Target string:** ""notebook-pen"" — this appears in an `<h1>` on what is clearly an icon library webpage (evidenced by ""Copy SVG"", ""Copy JSX"", version numbers, tags like ""text"", ""education""). The string is the name of an icon depicting a notebook with a pen.
+
+**Korean translation:** ""수첩과 펜"" (notebook and pen)
+
+**Evaluation:**
+- **Meaning:** ""수첩"" is the appropriate Korean word for a notebook/memo pad (avoiding ""노트북"", which would be misunderstood as ""laptop""), and ""펜"" is pen. The translation accurately conveys what the icon represents — a notebook together with a pen.
+- **Expression:** ""수첩과 펜"" reads naturally as a title/headline in Korean and fits the web context of displaying an icon's descriptive name. The connective ""과"" makes it flow naturally rather than a literal, awkward hyphen-preserving rendering like ""수첩-펜"".
+
+The meaning is conveyed correctly and the Korean expression sounds natural in this web context.
+
+score: 5",767539c6a580cabd570eafe1e0aa37fbbe26bd95f5df10c33a3ac57c6a266907
+19,Lucide,text-align-start,19-ae067aa21fbc1fb6,텍스트 정렬 시작,6 Sol / Chrome 번역,2,before_only,11,2.727272727272727,4,1.272727272727273,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this webpage fragment, it appears to be an icon library detail page (indicated by ""Copy SVG"", ""Copy JSX"" buttons and related tags like ""left"", ""left edge"", ""leftmost""). The target string ""text-align-start"" is an icon name based on the CSS logical property `text-align: start`, meaning text aligned to the start position (left in LTR languages).
+
+The Korean translation ""텍스트 정렬 시작"" translates ""text-align"" as ""텍스트 정렬"" (text alignment) and ""start"" as ""시작"" (start), which preserves the overall meaning of the original term.
+
+However, the word order makes it read somewhat like ""the beginning of text alignment"" rather than ""text alignment to the start position,"" which is slightly awkward. A more natural rendering might be ""텍스트 시작 정렬"" or maintaining the identifier-like structure. Additionally, as a technical icon name/identifier, translation choices are debatable, but given the criteria focus on meaning and expression quality, the meaning is conveyed correctly while the expression is somewhat unnatural.
+
+score: 4",15628410a5ffaaeab1de32be54dbf651559caf1b950b6fdad593cf6ada40f798
+19,Lucide,text-align-start,19-969b1617b7e44917,텍스트 시작 정렬,6 Sol+선행연구,1,before_only,11,4.090909090909091,4,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context analysis:**
+- The target string ""text-align-start"" appears in an `<h1>` tag on what is clearly an icon library/resource webpage (evidenced by ""Copy SVG"", ""Copy JSX"", icon categories like ""Text formatting"", ""Weather"", and related keywords like ""position"", ""left"", ""left edge"", ""leftmost"").
+- ""text-align-start"" is an icon name representing text aligned to the start edge (left in LTR).
+
+**Translation analysis:**
+- Korean translation: ""텍스트 시작 정렬"" (text start alignment)
+- The meaning is conveyed correctly — it describes text being aligned to the start position, which matches the icon's concept and its related keywords (left, left edge, leftmost).
+- However, since this is a technical identifier/icon name, translating it into a descriptive phrase is somewhat literal. The word order ""텍스트 시작 정렬"" is understandable but slightly stiff/awkward compared to more natural Korean UI phrasing (e.g., ""텍스트 시작 정렬"" as a compound feels less natural than typical alignment labels like ""왼쪽 정렬""), and icon names are typically kept untranslated on such sites.
+
+**Score:**
+
+score: 4",d351c2a1a1febc4e9871a8fcc524e514d636724c1abb5b4e3a4e78e2a3ec01b8
+19,Lucide,text-align-start,19-d910a3ddaa4f0b08,텍스트 시작 방향 정렬,6.2sol+그래프 에이전트,1,before_only,11,4.2727272727272725,4,0.2727272727272725,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context analysis:**
+- The target string ""text-align-start"" appears in an `<h1>` tag on what is clearly an icon library page (indicated by ""Copy SVG"", ""Copy JSX"" buttons, contributors, version numbers, and related tags like ""position"", ""placement"", ""left"").
+- This string is an icon's identifier/name that developers would reference when using the icon.
+
+**Translation analysis:**
+- The Korean translation ""텍스트 시작 방향 정렬"" (text start direction alignment) does correctly convey the semantic meaning of ""text-align-start"" — aligning text to the start direction.
+- However, since this is an icon name/identifier displayed as the page title, translating it into a descriptive phrase is awkward in this web context — users of an icon library typically need to see the exact icon name to reference it in code.
+- The expression itself is also slightly verbose; ""텍스트 시작 정렬"" would be more concise, and keeping the identifier untranslated would be more appropriate for a developer-facing page.
+
+**Conclusion:**
+The meaning is conveyed correctly, but the Korean expression is somewhat awkward given the context of a technical icon name heading on a developer-oriented page.
+
+score: 4",5cd86df022f64ea3783979d353a7d771084be1bd1cd7be6e31a4c45b381a0408
+19,Lucide,text-align-start,19-e0903e66b3f00f24,텍스트 시작점 정렬,사람 번역,1,before_only,11,4.363636363636363,5,0.6363636363636367,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Target string:** ""text-align-start"" - This is an icon name (appears to be from Bootstrap Icons, given the context with ""Copy SVG"", ""Copy JSX"" buttons and icon categories). It represents text aligned to the start edge (a CSS logical property concept, where ""start"" depends on text direction).
+
+**Korean translation:** ""텍스트 시작점 정렬"" (text starting-point alignment)
+
+**Evaluation:**
+- The translation accurately conveys the meaning of aligning text to the start point, correctly interpreting ""start"" as ""시작점"" (starting point) rather than mistranslating it as ""left"" (왼쪽), which would lose the logical property meaning.
+- The word order and terminology (텍스트 정렬 = text alignment, 시작점 = start point) are natural for Korean web/UI contexts.
+- As an icon name displayed as a heading, this reads naturally and is understandable to Korean users.
+
+The meaning is correct and the Korean expression sounds natural in the web context.
+
+score: 5",88df29f04faa819d8b92591fb0b90933a823f0a4ff4cfc3f6fe6010a77f6091a
+20,Lucide,volume-2,20-6af1ccd930b1764e,2권,6 Sol / Chrome 번역,2,before_only,11,1.2727272727272727,2,0.7272727272727273,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this webpage fragment, this appears to be an icon library website (with buttons like ""Copy SVG"", ""Copy JSX"" and related keywords like ""music"", ""sound"", ""mute"", ""speaker"").
+
+The target string ""volume-2"" is the name of an audio volume icon (speaker volume level 2 with sound waves), as evidenced by the related tags: music, sound, mute, speaker, multimedia.
+
+The Korean translation ""2권"" means ""Volume 2"" in the sense of a book volume (e.g., second volume of a book series). This misinterprets ""volume"" as a book/publication volume rather than audio volume/sound level. The correct rendering should be something like ""볼륨-2"" or ""음량 2"".
+
+The cause of the error is identifiable: ""volume"" was translated in the wrong sense (book volume instead of audio volume). Therefore, the meaning is incorrect in this context.
+
+score: 2",1c69b66bc0892712535717f5af561ebc5615fe5b4eeb1fb02a3b00010ab49b56
+20,Lucide,volume-2,20-cec59f764c7e8893,볼륨 2,6 Sol+선행연구 / 사람 번역,2,before_only,11,4,5,1,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Target string:** ""volume-2"" - This appears in an `<h1>` tag on what is clearly an icon library webpage (context shows icon categories like ""Text formatting"", ""Weather"", buttons like ""Copy SVG"", ""Copy JSX""). It's the name of a volume/speaker icon at level 2.
+
+**Korean translation:** ""볼륨 2""
+
+**Evaluation:**
+- The translation correctly conveys the meaning - ""volume-2"" refers to a volume icon, and ""볼륨"" is the standard Korean loanword for audio volume commonly used in UI contexts (e.g., 볼륨 조절).
+- ""볼륨 2"" reads naturally as a heading/title in Korean web context, and Korean UI conventions typically render such hyphenated names with a space when displayed as titles.
+- The expression is natural and understandable to Korean users familiar with media controls.
+
+score: 5",b140338032e64b25763ec335d6b3cb9445e9f7a012dde071ed48af2004328e52
+20,Lucide,volume-2,20-6bc024ba613a01b5,볼륨-2,6.2sol+그래프 에이전트,1,before_only,11,4.181818181818182,5,0.8181818181818183,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, ""volume-2"" is an icon name displayed in the `<h1>` heading of what appears to be an icon library page (evidenced by ""Copy SVG"", ""Copy JSX"" buttons and related tags like music, sound, mute, speaker).
+
+The Korean translation ""볼륨-2"" transliterates ""volume"" as ""볼륨"", which is a well-established loanword in Korean commonly used in audio/tech contexts. The hyphen and number ""-2"" are preserved, maintaining the structure of the original identifier. The meaning is correctly conveyed, and ""볼륨"" sounds natural to Korean web users familiar with audio volume terminology.
+
+score: 5",e225fcb95ac10fa88f2d2715e281e6faccd17a5f105b398ee99071ea3edcf3f5
+22,FullCalendar,Sun,22-3cc1f372d2086037,태양,6 Sol,1,before_only,11,1.9090909090909092,2,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, this webpage is a calendar interface showing days of the week, where ""Sun"" is the abbreviation of ""Sunday"" (paired with ""Mon"", ""Tue"", ""Wed"", etc.).
+
+The Korean translation ""태양"" means ""the Sun"" (the celestial body), not the day of the week. In Korean calendars, Sunday should be abbreviated as ""일"" (from 일요일).
+
+The error cause is identifiable — the translator took ""Sun"" literally as the star rather than interpreting it in the calendar context as Sunday. So this fits criterion 2 (meaning is incorrect, with a determinable cause of literal mistranslation).
+
+score: 2",245d5b9c17bb0b08fa766dbce5f3226b7fa43c1a05426572ab4818f2cc83b753
+22,FullCalendar,Sun,22-dfc76879e2f5c3ea,일,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_only,11,4.7272727272727275,5,0.2727272727272725,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, the target string ""Sun"" is the abbreviated form of ""Sunday"" used in a calendar interface (shown alongside Mon, Tue, Wed, etc.).
+
+The Korean translation ""일"" is the standard, universally used abbreviation for Sunday (일요일) in Korean calendar interfaces. It correctly conveys the meaning and is the natural expression expected in Korean web UIs for calendars.
+
+score: 5",d5298e029b3c7d7b3dba44d3fbc038188f03ea7db0fe5b86d421cfe39c70ecf5
+22,FullCalendar,Sun,22-b4ec4274b7799f1f,해,Chrome 번역,1,before_only,11,1.8181818181818181,2,0.18181818181818188,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, the target string ""Sun"" appears in a calendar interface as the abbreviation for ""Sunday"" (paired with ""Sunday"" → ""Sun"", ""Monday"" → ""Mon"", etc.).
+
+The Korean translation ""해"" literally means ""the sun"" (the celestial body), not ""Sunday"". In Korean calendars, the standard abbreviation for Sunday is ""일"", following the pattern 일/월/화/수/목/금/토. Since the other days would be rendered with their standard single-character abbreviations, ""해"" breaks this pattern and fails to convey that this header refers to the day of the week, likely confusing users.
+
+The meaning is therefore incorrect in this web context.
+
+score: 2",36704ade2a3121c61d58e180a44961dfa1ca9d27165c69cb4cf5a0f9e207994c
+25,FullCalendar,1p,25-f325d935b0c23372,1페이지,6 Sol,1,before_only,11,1.2727272727272727,2,0.7272727272727273,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this calendar interface, the string ""1p"" appears alongside other calendar entries like ""4p"" (which appears later with ""Retro""), ""Design sprint"", ""Investor update"", etc. In this context, ""1p"" clearly means ""1 PM"" — a time notation for a scheduled event, not ""1 page.""
+
+The Korean translation ""1페이지"" (meaning ""1 page"") misinterprets ""p"" as ""page"" rather than ""PM."" The cause of the error is determinable — the translator misread the abbreviation ""p"" as ""page"" instead of recognizing the time notation pattern in the calendar context. The correct translation should be something like ""오후 1시"" (1 PM).
+
+score: 2",96474b13c4851d578011a9bc8ab7f8e6f07fa67500b75859cd671859bb9d9af4
+25,FullCalendar,1p,25-36363f5f367cf102,오후 1시,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_only,11,4.818181818181818,5,0.18181818181818166,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context Analysis:**
+- The target string ""1p"" appears in a calendar interface (alongside dates, week numbers W14-W18, and events like ""Design sprint"", ""Investor update"", ""Conference"", ""Retro"")
+- ""1p"" is an abbreviation for ""1 PM"" (1:00 PM), commonly used in calendar applications
+- This is further confirmed by ""4p"" appearing later in the same fragment
+
+**Translation Evaluation:**
+- ""오후 1시"" correctly interprets ""1p"" as ""1 PM"" (오후 means afternoon/PM, 1시 means 1 o'clock)
+- This is the standard, natural way to express 1 PM in Korean
+- In a Korean calendar/scheduling context, ""오후 1시"" is the conventional time format
+
+The meaning is accurately conveyed and the Korean expression sounds natural for a calendar web interface.
+
+score: 5",836a2566b2278827d514006d2da0165f3b46b05a766b484b167386c22782f794
+25,FullCalendar,1p,25-239050c383fb3df4,1펜스,Chrome 번역,1,before_only,11,1,2,1,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context Analysis:**
+- The target string ""1p"" appears in a calendar interface
+- Looking at the pattern later in the calendar: ""4p"" appears followed by ""Retro"" (an event), and ""1p"" appears before ""Investor update""
+- This clearly indicates ""Xp"" is a time notation meaning ""X PM"" — so ""1p"" = ""1 PM"" (오후 1시)
+
+**Translation Analysis:**
+- The Korean translation ""1펜스"" transliterates to ""1 pence"" (or ""1 fence"")
+- The translator misinterpreted ""p"" as the British currency abbreviation ""pence"" rather than ""PM""
+- The correct translation should be ""오후 1시"" (1 PM)
+
+**Evaluation:**
+The meaning is incorrect in context. However, the cause of the error can be determined — the translator misread ""p"" as ""pence"" instead of recognizing it as ""PM"" in the calendar/time context. Since the error source is identifiable (a misinterpretation of the abbreviation), this fits criterion 2 rather than criterion 1.
+
+score: 2",4109b6f6393a6ecaa6e218f895f8b2603aea61d9116f501115039fd2f48628ff
+26,wavesurfer.js,Regions,26-770eb9e292c17199,지역,6 Sol / Chrome 번역,2,before_after,11,2.1818181818181817,2,0.18181818181818166,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The ""Regions"" link navigates to the Regions plugin demo (`?regions.js`), whose code shows `RegionsPlugin.create()` and `regions.addRegion({...})` creating draggable/resizable colored segments on the audio waveform. The candidate ""지역"" is the standard Korean term for a *geographic* region/local area, which misleads users into thinking of a location-based feature rather than waveform segments; a technical term like ""영역"" (or retaining ""Regions"" as a plugin name) would be appropriate. The meaning is therefore incorrect in this context.
+
+score: 2",c41518acb97bd8698143cb2530422d1296723283c5ca14ddd30c5ba45e575988
+26,wavesurfer.js,Regions,26-0e9a97ab6072e395,영역,6 Sol+선행연구,1,before_after,11,3.3636363636363638,5,1.6363636363636362,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Clicking the ""Regions"" sidebar link navigates to the Regions plugin example (`?regions.js`), where the visible code shows `RegionsPlugin` and `regions.addRegion(...)` creating marked areas on the waveform. The Korean ""영역"" is the standard, concise term for such regions/areas, correctly conveying the link's destination and reading naturally as a menu label alongside other plugin items.
+
+score: 5",fb626c2a0a62fd8a8a639f368b28fe5f05264895bd39a8fab7ae6fc193f91724
+26,wavesurfer.js,Regions,26-b8020e963ddfc1f1,구간,6.2sol+그래프 에이전트,1,before_after,11,4.181818181818182,5,0.8181818181818183,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The ""Regions"" link under the Plugins menu navigates to the regions.js example, where the plugin creates draggable/resizable time-range markers on the waveform (post-click code shows `addRegion({ start: 0, end: 8, content: 'Resize me', ... })`). ""구간"" (time segment/interval) accurately conveys this function of the plugin and reads naturally as a concise sidebar menu label in Korean web UI style.
+
+score: 5",f8916f4016fe1467434bfa46e7232d58369f436f8a98686976a92c18ca8109e8
+26,wavesurfer.js,Regions,26-610c65d84510bef5,Regions,사람 번역,1,before_after,11,3.272727272727273,5,1.727272727272727,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target string ""Regions"" is a sidebar navigation link under the ""Plugins"" section, and clicking it loads the Regions plugin example page (URL changes to `?regions.js`) whose code references `RegionsPlugin` and ""// Regions plugin"". Since ""Regions"" is the proper name of a plugin feature, keeping it untranslated as ""Regions"" is the standard and natural choice for Korean developer-facing web UI, and it perfectly matches the navigational function observed post-click.
+
+score: 5",67d5c39dbebfcccbc59968f994427c835614b366c9fbc96c4f337d2380e70100
+27,AG Grid,Game of Choice,27-c9ad11c380d55f4e,선택의 게임,6 Sol,1,before_only,11,2.727272727272727,4,1.272727272727273,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation task:
+
+**Context:** ""Game of Choice"" appears as a column header in a data grid, alongside ""Participant"" and ""Performance"", with sub-columns like ""Name"", ""Game Name"", ""Bought"", ""Bank Balance"". It refers to the game that each participant chose.
+
+**Translation analysis:**
+- ""선택의 게임"" is a literal rendering of ""Game of Choice""
+- While understandable, ""선택의 게임"" is somewhat awkward as a column header — it reads more like a game title (similar to how ""Game of Thrones"" → ""왕좌의 게임"") rather than ""the game that was chosen""
+- A more natural expression for this data-column context would be ""선택한 게임"" or ""선택 게임""
+- The meaning is still recoverable by the reader, so it doesn't fail on correctness, but the phrasing is unnatural for a UI/header context
+
+This places the translation at level 4: the meaning is correct, but the Korean expression is awkward.
+
+score: 4",926cbfe48d7adf77424610364b304aed56b98656fdd56e96d67e5adf0e3ae350
+27,AG Grid,Game of Choice,27-c4a2235f7f6d7c5e,선호하는 게임,6 Sol+선행연구,1,before_only,11,2.909090909090909,5,2.090909090909091,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, ""Game of Choice"" appears as a column header in a data table alongside ""Participant"" and ""Performance,"" referring to the game each participant chose or prefers.
+
+The Korean translation ""선호하는 게임"" (preferred game) accurately conveys this meaning. As a column header in a table, it reads naturally and appropriately in Korean web UI context. The expression is idiomatic and clear.
+
+score: 5",ef26977c84637cdb1f6eec9813ac47ac7f14f0a497b0bb0207949c8998581385
+27,AG Grid,Game of Choice,27-7d5800749d47cecf,선택한 게임,6.2sol+그래프 에이전트 / 사람 번역,2,before_only,11,4.818181818181818,5,0.18181818181818166,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the target string ""Game of Choice,"" it appears as a column header in a data grid, alongside other columns like ""Participant,"" ""Performance,"" ""Game Name,"" ""Bought,"" and ""Bank Balance."" This suggests it refers to the game that each participant chose or selected.
+
+The Korean translation ""선택한 게임"" means ""the selected/chosen game,"" which accurately conveys the meaning of ""Game of Choice"" in this data table context. The expression is concise and natural, fitting well as a column header in a Korean web interface.
+
+score: 5",9cb0c0b52369af594101b27c52b63843f742503e81024a939d93e62c9cf7e31b
+27,AG Grid,Game of Choice,27-17f5ec701dd35b98,선택 게임,Chrome 번역,1,before_only,11,3.5454545454545454,4,0.4545454545454546,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at this translation:
+
+- Target: ""Game of Choice"" — a column header in a data grid, referring to the game each participant chose.
+- Translation: ""선택 게임""
+
+The meaning is conveyed correctly in context; readers will understand it as the game selected/chosen. However, a more natural Korean phrasing for ""game of choice"" would be ""선택한 게임"" (the chosen game). ""선택 게임"" is acceptable as a concise UI label but sounds slightly like a stiff compound noun, so it's not quite the most natural expression.
+
+score: 4",eba6b7301fdc88d6772521b94977db885d3cc4dba1e9087f4eeba775aeb2f14f
+28,OpenResume,Add Job,28-96a04cab07aa226e,채용 공고 추가,6 Sol / Chrome 번역,2,before_after,11,1.7272727272727273,2,0.2727272727272727,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the pre-click context, ""Add Job"" appears in the **WORK EXPERIENCE** section of a resume builder, alongside fields like Company, Job Title, Date, and Description. The post-click DOM confirms that clicking it adds another work experience entry (new Company/Job Title/Date/Description inputs, ""Delete job"", ""Move up/down"" controls) to the resume — i.e., it appends a personal work history item.
+
+The candidate ""채용 공고 추가"" means ""Add job posting/vacancy announcement,"" which is what an employer would do when recruiting — not what a resume user does here. The correct sense is adding a work experience/career entry (e.g., ""경력 추가"" or ""직장 추가""). The error cause is identifiable (mistranslation of ""job"" as a recruitment posting), so it falls under criterion 2 rather than 1.
+
+score: 2",1bc092e1bd3455110358fd7ee7579aae3f0affd486a7c8743799da4fd767e310
+28,OpenResume,Add Job,28-7bb5dafed33fe787,경력 추가,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_after,11,4.909090909090909,5,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The ""Add Job"" button in the WORK EXPERIENCE section adds a new job entry (Company, Job Title, Date, Description inputs plus Delete job/Move up/Move down controls), as confirmed by the post-click DOM. ""경력 추가"" accurately conveys this ""add a job/work experience entry"" action and is a natural, concise Korean UI expression, consistent with sibling controls like ""Add School"" (학교 추가 would follow the same pattern).
+
+score: 5",6a8d40dc08f426b84968ffe0790bd9e8ecf7eb04953b8c2e5762e20315847653
+29,OpenResume,Letter,29-53bf9898bc47c0e1,편지,6 Sol / Chrome 번역,2,before_after,11,2.090909090909091,2,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target string ""Letter"" here is a paper-size option (""Letter(US, Canada)"" vs ""A4(other countries)"") in the Resume Setting's Document Size selector; clicking it switches the document to US Letter format, as evidenced by the div gaining the selected highlight and the page zoom changing from 76% to 80%. The candidate ""편지"" translates ""Letter"" as a piece of mail/correspondence, which is semantically wrong for a paper-size label (it should be ""레터"" or kept as ""Letter""), and the mistranslation cause (literal dictionary rendering ignoring context) is identifiable, so this is a clear meaning error rather than an indeterminable one.
+
+score: 2",488d3b49979ce2f168f1b02316711d68daf7c8d8f4e1ef5c9c6d5e341a28ca4a
+29,OpenResume,Letter,29-532d774d27219271,레터 용지,6 Sol+선행연구 / 사람 번역,2,before_after,11,4.181818181818182,5,0.8181818181818183,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the pre-click HTML, the target string ""Letter"" is part of the ""Letter (US, Canada)"" option under the ""Document Size"" setting, alongside ""A4 (other countries)"". Clicking it switches the document size to Letter, confirmed by the post-click DOM where the ""Letter (US, Canada)"" div gains the selected highlight (`data-inline-background=""rgb(56, 189, 248)""`) and the zoom text changes from 76% to 80% (document rescale on size change).
+
+The candidate translation ""레터 용지"" correctly identifies ""Letter"" as the US/Canada paper size standard rather than the word ""letter"" (mail). Rendering as ""레터 용지(US, Canada)"" under the ""Document Size"" label is clear and natural Korean; adding ""용지"" is a common localization practice that disambiguates the paper-size meaning in a web settings context.
+
+score: 5",6e7717a45dbff1f1c3a24893c55e493eae1413cf7453705c3e326dfe6366ae20
+29,OpenResume,Letter,29-febaa823fff876dc,레터,6.2sol+그래프 에이전트,1,before_after,11,3,5,2,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target string ""Letter"" is part of the ""Letter (US, Canada)"" document-size option in the Resume Setting panel; clicking it selects Letter as the paper size (the highlight moves to this div, and the autoscale zoom changes from 76% to 80% due to the page-size change). ""레터"" is the standard Korean term for the US Letter paper size (as used in Korean office software), so the meaning is conveyed correctly and reads naturally in this UI context.
+
+score: 5",9c2ac208d795715b98cba272cbfcb85f2a0be294516480cb6eb8721b714c984e
+30,OpenResume,Autoscale,30-622796b8610fe30e,자동 확장,6 Sol,1,before_after,11,3.3636363636363638,3,0.36363636363636376,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the pre-click context, ""Autoscale"" is a checkbox in the Resume Setting panel, positioned right next to the zoom slider (range input at 0.8 → ""80%"") and above ""Download Resume"". The post-click DOM confirms it is a toggle: `[""Resume Setting"",""input"",""Autoscale""]` changed from `checked:true` to `checked:false`, i.e., it turns on/off automatic scaling of the resume preview to fit the page.
+
+The candidate ""자동 확장"" (automatic expansion) loosely conveys the idea of automatic scaling/fitting in this zoom context, so the core function is understandable. However, ""확장"" leans toward ""enlarge/extend,"" while autoscale here adjusts the zoom ratio (shrink or grow) to fit the document — standard Korean web/UI terminology would be ""자동 크기 조정"" or ""자동 배율 조정."" The meaning is still conveyed acceptably in context, but the term is not the most precise natural rendering.
+
+score: 3",e3e56b659a5c68b25526730efe6edea3cfd77b7dde6523e93acc1238c2cfa837
+30,OpenResume,Autoscale,30-8cddfe6840ce9931,자동 크기 조정,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / Chrome 번역,3,before_after,11,4.2727272727272725,5,0.7272727272727275,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target element is a checkbox labeled ""Autoscale"" in the Resume Setting panel, which the post-click DOM confirms toggles a checkbox input state (checked true ↔ false) controlling automatic scaling of the resume. ""자동 크기 조정"" accurately conveys ""automatic scaling/size adjustment,"" and it matches common Korean UI terminology for such toggle options, sounding natural next to the zoom range slider (80%) and ""Download Resume"" link.
+
+score: 5",6ca3de25e1ac92bd1769b6b46a99dbd4340ee2cb959492bdbc06018d9bf9ef4f
+30,OpenResume,Autoscale,30-1bcffde46ecba03a,화면에 맞춤,사람 번역,1,before_after,11,4.454545454545454,5,0.5454545454545459,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The pre-click context shows ""Autoscale"" is a checkbox in the Resume Setting panel next to a zoom range slider (67%/80%) and Document Size options, and the post-click DOM confirms it toggles the preview's automatic scaling (checked → unchecked). ""화면에 맞춤"" (fit to screen) accurately conveys this function—automatically scaling the resume preview to fit the viewport—and is a natural, conventional Korean UI phrasing for this type of control.
+
+score: 5",ecb5afaac2d5c93925b787aa65d8506783c98400f95affcd775924f8ce01c754
+31,Vega Editor,Run,31-605b9178b6748898,달리다,6 Sol / Chrome 번역,2,before_after,11,2.1818181818181817,2,0.18181818181818166,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the evidence: the target ""Run"" is a span in the Vega Editor header (adjacent to ""Manual""), and clicking it triggered execution of the spec — the post-click snapshot shows the chart rendered (added fact: ""chart | svg text | Monthly sales""). So ""Run"" here is the execute/run-command action, which in Korean UI context should be ""실행(하기)"".
+
+The candidate ""달리다"" translates ""run"" as the physical act of running (a person/animal running, an engine running). This is a literal dictionary mistranslation that ignores the interactive function confirmed by the DOM change (rendering the chart upon clicking). The cause is identifiable (wrong sense chosen for the polysemous word ""run""), so criterion 2 applies rather than 1.
+
+score: 2",1a58d74c1a5011e78b3ec9dcd33927df08ca1a133108376030f1e9838db5f0b1
+31,Vega Editor,Run,31-ac2a58826d92e6ae,실행,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_after,11,5,5,0,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","**Justification:** The target ""Run"" is a header action in the Vega Editor that, when clicked, executes the editor's spec — evidenced by the post-click DOM showing the rendered chart (""Monthly sales"" svg text added) alongside the spec in the editor. ""실행"" is the standard, natural Korean term for a ""Run"" button in software/web UI contexts.
+
+score: 5",267db9b802537897d1ac144add6f6ade1c9db523feb6f824f8cd665df81609c7
+32,miniPaint,Borders,32-019addc731638169,국경,6 Sol / Chrome 번역,2,before_after,11,1.6363636363636365,2,0.36363636363636354,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target string ""Borders"" is an image effect in the Effects menu that opens a dialog for adding a colored frame around an image (with Color and Size settings). The candidate translation ""국경"" means a national/country border, which is semantically wrong in this image-editing context; the correct term would be ""테두리"". The error's cause is clearly identifiable (mistranslation of ""border"" as geopolitical boundary), so it falls under criterion 2.
+
+score: 2",046ffb96ef932eb146eda778b2448e4137a83a4aaab4a1901954502c198e3d67
+32,miniPaint,Borders,32-091b9ef7bbe399ee,테두리,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_after,11,4.636363636363637,5,0.3636363636363633,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target ""Borders"" is an effects menu item that, when clicked, opens a dialog for adding a border around the image (with Color and Size settings), confirming the sense of ""border/frame."" ""테두리"" is the standard, accurate, and natural Korean term for this image-editing border effect.
+
+score: 5",8923bc985ca566e834ef655f383b6a1c09622a8d9335d22f7b8d253e3c91493f
+33,TableConvert,Capitalize,33-255a5cc2f95dea06,대문자로 쓰다,6 Sol / Chrome 번역,2,before_after,11,3.090909090909091,2,1.0909090909090908,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The button sits between the ""UPPERCASE"" and ""lowercase"" transform buttons, and the observed post-click change shows only first letters were uppercased (""item apple peach"" → ""Item Apple Peach"", ""Preview: Item, Color, ...""), i.e., a first-letter capitalization, not full uppercase. The candidate ""대문자로 쓰다"" reads as ""write in capital letters,"" which suggests converting the whole text to uppercase (indistinguishable from the adjacent UPPERCASE function) and also uses the awkward dictionary verb form ""쓰다"" rather than a button-style label like ""첫 글자 대문자로 변환."" Thus the meaning does not match the observed function.
+
+score: 2",4552a3e9bbc67aaa2f795d1d8e88bf2625da0620ea07054674d2c4838bde8a95
+33,TableConvert,Capitalize,33-df3d04b99b92afc8,첫 글자를 대문자로,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_after,11,4.909090909090909,5,0.09090909090909083,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Justification: Clicking the ""Capitalize"" button in the Online Table Editor changed the table cells from ""item/apple/peach"" and ""color/green/red"" to ""Item/Apple/Peach"" and ""Color/Green/Red"", confirming the function capitalizes the first letter of each entry. The Korean translation ""첫 글자를 대문자로"" (""first letter to uppercase"") precisely describes this observed behavior and reads naturally as a button label alongside the UPPERCASE/lowercase siblings.
+
+score: 5",bbab659a617bf47ecb6afc58c33652863470bd1763dc457545a83f2e6991a36d
+34,PvPoke,Train,34-d0ab4116e9831f86,기차,6 Sol / Chrome 번역,2,before_after,11,1.3636363636363635,2,0.6363636363636365,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target ""Train"" is a nav menu link leading to PvPoke's Training Battle page (a real-time practice simulation against a CPU opponent), so it means ""to train/practice"" (훈련/트레이닝). The candidate ""기차"" means a railroad train (vehicle), a clear homograph mistranslation whose cause is identifiable — the wrong sense of ""train"" was chosen.
+
+score: 2",a985ec767673edb8a9f41e65fe1e9abf195c019422f99bc3a5b48e2881edec74
+34,PvPoke,Train,34-99639e469007f578,훈련,6 Sol+선행연구 / 사람 번역,2,before_after,11,4.2727272727272725,5,0.7272727272727275,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The ""Train"" nav link navigates to the `/train/` page (""Training Battle | PvPoke""), a real-time battle simulation tool against a CPU opponent intended for practice and learning, as shown by the post-click DOM (""This tool is a training and learning resource..."", Difficulty selector, Training Team Editor). The Korean ""훈련"" (training) accurately conveys this practice/training function and reads naturally as a concise navigation menu label.
+
+score: 5",5f2f99b15275f81736fc08409a1b663f5b8ac979886b9b026d672af8291e4a20
+34,PvPoke,Train,34-3906aa577b062703,연습,6.2sol+그래프 에이전트,1,before_after,11,4.181818181818182,5,0.8181818181818183,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The ""Train"" nav link leads to the PvPoke training tool (url `/train/`, title ""Training Battle"", content describing practicing real-time battles against a CPU opponent ""in a pressure free environment""), so it denotes a practice/training mode. The Korean ""연습"" (practice/training) accurately conveys this function and is a natural, commonly used term in Korean game UIs for practice modes, so it fits both the pre-click menu context and the post-click training page.
+
+score: 5",9b638550734f0bf6285ed7d1a1e25762d999b6dbf522ed086d0ed05e4edd4d07
+35,LunaPic,Flag Maker,35-d2caaddcac4e4c22,깃발 제작자,6 Sol / Chrome 번역,2,before_after,11,3.5454545454545454,4,0.4545454545454546,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target link ""Flag Maker"" navigates to the flag-generator tool page (""Make Your Own Flag"" with color pickers and style options), so the semantic meaning of the translation is correct. However, ""깃발 제작자"" reads as ""flag creator (a person)"" rather than a tool name; a natural web-UI rendering would be ""깃발 만들기"" or ""깃발 제작 도구"", making the expression slightly awkward for a menu item.
+
+score: 4",a4f19e91729aba155d2b2e7fffbc5d54db05c0e240c2594e1559b6c56d233a81
+35,LunaPic,Flag Maker,35-7dc34d3b33f3aec6,깃발 만들기,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / 사람 번역,3,before_after,11,4.7272727272727275,5,0.2727272727272725,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","The target is a menu link among LunaPic tool links; clicking it navigates to the ""Make Your Own Flag"" flag generator page (URL `?action=flag-generator`, title ""Flag Maker""), so ""깃발 만들기"" accurately conveys the tool's purpose. The expression is a natural, standard way to name such a tool in Korean web UIs.
+
+score: 5",4bbf9139097d27a8e10b3e642d17ccae23dc91cfab56b1d9ed76afc99898bf9a
+36,Musicca,Strings,36-6ca8363c8567d414,문자열,6 Sol,1,before_only,11,1.8181818181818181,2,0.18181818181818188,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, ""Strings"" appears as a category heading for musical instruments (Guitar, Bass guitar, Ukulele, Violin). The correct Korean translation should be ""현악기"" or ""현악"" (string instruments).
+
+The provided translation ""문자열"" means ""character string"" (a programming/data term), which is completely wrong in this musical context. The cause of the error is identifiable: the translator selected the wrong sense of the polysemous word ""string"" (computing sense instead of the instrument/instrument-family sense).
+
+Meaning is incorrect, and the error cause can be determined, so this corresponds to criterion 2.
+
+score: 2",09ced538bc6d50af6ade06f8c328d01545d9ba98b09877cb264c19f5d3cc653f
+36,Musicca,Strings,36-30fac5b70bfa1c2f,현악기,6 Sol+선행연구 / 6.2sol+그래프 에이전트 / Chrome 번역 / 사람 번역,4,before_only,11,4.545454545454546,5,0.45454545454545414,glm-5.3-flash,https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/,"{""model"": ""glm-5.3-flash""}","Looking at the context, ""Strings"" appears as a category header (h3) on a music instrument website, listing instruments like Guitar, Bass guitar, Ukulele, and Violin underneath it.
+
+The Korean translation ""현악기"" means ""string instruments,"" which accurately conveys the meaning of the category. This is the standard Korean term used for grouping string instruments (현 = string, 악기 = instrument). It parallels other category headers like ""Keys"" (건반악기) and ""Percussion"" (타악기) in Korean music terminology.
+
+The translation is both semantically correct and natural for a web navigation context listing instrument categories.
+
+score: 5",061f93e3ce3ad8836500d56299318dcf9c9c64635a8e636cfeff9e79ad6a64e0

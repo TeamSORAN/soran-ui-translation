@@ -1,0 +1,100 @@
+{"id": "ravelry_951d5e8123", "site": "Ravelry", "domain": "ravelry.com", "category": "Community", "url": "https://www.ravelry.com/", "source": "Show", "role": "button"}
+{"id": "discogs-alternative-musi_9bdb143362", "site": "MusicBrainz", "domain": "musicbrainz.org", "category": "Info", "url": "https://musicbrainz.org/doc/Style/Release", "source": "labels", "role": "a"}
+{"id": "proofwiki_8ecd47ae92", "site": "ProofWiki", "domain": "proofwiki.org", "category": "Info", "url": "https://proofwiki.org/wiki/Main_Page", "source": "Wanted Proofs", "role": "a"}
+{"id": "free-music-archive_52980715ba", "site": "Free Music Archive", "domain": "freemusicarchive.org", "category": "Community", "url": "https://freemusicarchive.org/", "source": "Explore offers", "role": "a"}
+{"id": "oeis_0605a93b87", "site": "OEIS", "domain": "oeis.org", "category": "Info", "url": "https://oeis.org/A000045", "source": "refs", "role": "a"}
+{"id": "fred-tags_50df029955", "site": "FRED-Tags", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/tags", "source": "Rate", "role": "a"}
+{"id": "vecta-io_70bf8ecb2c", "site": "vecta.io", "domain": "vecta.io", "category": "Productivity", "url": "https://vecta.io/", "source": "Assets", "role": "a"}
+{"id": "wikimedia-commons_fa3a731165", "site": "Wikimedia-Commons", "domain": "commons.wikimedia.org", "category": "Community", "url": "https://commons.wikimedia.org/wiki/Main_Page", "source": "Process", "role": "a"}
+{"id": "geeksforgeeks_e95f744c0a", "site": "GeeksForGeeks", "domain": "geeksforgeeks.org", "category": "Info", "url": "https://www.geeksforgeeks.org/", "source": "Aptitude", "role": "a"}
+{"id": "fonts-google-com_64ce420137", "site": "fonts.google.com", "domain": "fonts.google.com", "category": "Productivity", "url": "https://fonts.google.com/", "source": "Shaded", "role": "option"}
+{"id": "onlinetonegenerator-com_53b65fcd50", "site": "onlinetonegenerator.com", "domain": "onlinetonegenerator.com", "category": "Productivity", "url": "https://onlinetonegenerator.com/", "source": "The Pips", "role": "a"}
+{"id": "wikinews_e6a5311615", "site": "Wikinews", "domain": "en.wikinews.org", "category": "Info", "url": "https://en.wikinews.org/wiki/Main_Page", "source": "Collaboration", "role": "a"}
+{"id": "ebi-ac-uk_217f749b99", "site": "ebi.ac.uk", "domain": "ebi.ac.uk", "category": "Info", "url": "https://www.ebi.ac.uk/", "source": "PhDs", "role": "a"}
+{"id": "noaa-climate_7cd0f54265", "site": "NOAA-Climate", "domain": "noaa.gov", "category": "Etc", "url": "https://www.noaa.gov/climate", "source": "Employee Check-In", "role": "a"}
+{"id": "sporcle-com_450c809b1e", "site": "sporcle.com", "domain": "sporcle.com", "category": "Game", "url": "https://www.sporcle.com/", "source": "Sortable", "role": "a"}
+{"id": "sciencedaily_f73b31e3dc", "site": "ScienceDaily", "domain": "sciencedaily.com", "category": "News", "url": "https://www.sciencedaily.com/", "source": "Top Physical/Tech", "role": "a"}
+{"id": "fred-tags_9c1332dd93", "site": "FRED-Tags", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/tags", "source": "Real", "role": "a"}
+{"id": "oeis_288781f3b5", "site": "OEIS", "domain": "oeis.org", "category": "Info", "url": "https://oeis.org/A000045", "source": "Hints", "role": "a"}
+{"id": "oeis_abe4849786", "site": "OEIS", "domain": "oeis.org", "category": "Info", "url": "https://oeis.org/A000045", "source": "Music", "role": "a"}
+{"id": "metmuseum-org_8f6eaf5beb", "site": "metmuseum.org", "domain": "metmuseum.org", "category": "Info", "url": "https://www.metmuseum.org/art/collection", "source": "Art", "role": "button"}
+{"id": "ikea-com_15c9dd2360", "site": "ikea.com", "domain": "ikea.com", "category": "Buy & Sell", "url": "https://www.ikea.com/us/en/", "source": "Last chance", "role": "tab"}
+{"id": "oeis_b247fd1ec7", "site": "OEIS", "domain": "oeis.org", "category": "Info", "url": "https://oeis.org/A000045", "source": "Format", "role": "a"}
+{"id": "oeis_56adbe7f2e", "site": "OEIS", "domain": "oeis.org", "category": "Info", "url": "https://oeis.org/A000045", "source": "WebCam", "role": "a"}
+{"id": "fred-tags_366efde636", "site": "FRED-Tags", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/tags", "source": "Persons", "role": "a"}
+{"id": "marinespecies-org_73fbd6c4d3", "site": "marinespecies.org", "domain": "marinespecies.org", "category": "Info", "url": "https://www.marinespecies.org/", "source": "Users", "role": "a"}
+{"id": "typelit-io_751c04f43d", "site": "typelit.io", "domain": "typelit.io", "category": "Etc", "url": "https://www.typelit.io/", "source": "Custom", "role": "button"}
+{"id": "opentripmap-com_c665d7ee48", "site": "opentripmap.com", "domain": "opentripmap.com", "category": "Travel", "url": "https://opentripmap.com/", "source": "Catalog", "role": "a"}
+{"id": "songsterr-com_143f06cfb6", "site": "songsterr.com", "domain": "songsterr.com", "category": "Etc", "url": "https://www.songsterr.com/", "source": "New tab", "role": "a"}
+{"id": "fred_6ccc9f5128", "site": "FRED", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/", "source": "Release", "role": "a"}
+{"id": "opentopomap-org_7ca0aec02d", "site": "opentopomap.org", "domain": "opentopomap.org", "category": "Info", "url": "https://opentopomap.org/", "source": "Credits", "role": "a"}
+{"id": "wordcounter-net_8031f557e0", "site": "wordcounter.net", "domain": "wordcounter.net", "category": "Etc", "url": "https://wordcounter.net/", "source": "Help WordCounter", "role": "a"}
+{"id": "webfx-com_5519e40e92", "site": "webfx.com", "domain": "webfx.com", "category": "Etc", "url": "https://www.webfx.com/tools/read-able/", "source": "Hard", "role": "button"}
+{"id": "xe-converter_32116a5a0d", "site": "XE-Converter", "domain": "xe.com", "category": "Travel", "url": "https://www.xe.com/currencyconverter/", "source": "Track exchange rates", "role": "button"}
+{"id": "fontsquirrel-com_97c5e1df1a", "site": "fontsquirrel.com", "domain": "fontsquirrel.com", "category": "Etc", "url": "https://www.fontsquirrel.com/matcherator", "source": "Hot", "role": "a"}
+{"id": "dictionary-com_a8a7fda1ef", "site": "dictionary.com", "domain": "dictionary.com", "category": "Etc", "url": "https://www.dictionary.com/browse/run", "source": "CULTURAL", "role": "menuitem"}
+{"id": "discourse-julialang-org_ea7e575605", "site": "discourse.julialang.org", "domain": "discourse.julialang.org", "category": "Community", "url": "https://discourse.julialang.org/", "source": "Geo", "role": "a"}
+{"id": "clevelandart-org_5e7c9833df", "site": "clevelandart.org", "domain": "clevelandart.org", "category": "Etc", "url": "https://www.clevelandart.org/art/collection/search", "source": "Art", "role": "button"}
+{"id": "tableconvert-com_b4f70737ed", "site": "tableconvert.com", "domain": "tableconvert.com", "category": "Etc", "url": "https://tableconvert.com/csv-to-markdown", "source": "Example", "role": "button"}
+{"id": "slashdot_d943da87f2", "site": "Slashdot", "domain": "slashdot.org", "category": "News", "url": "https://slashdot.org/", "source": "Polls", "role": "a"}
+{"id": "cloudflare-docs_a77e026651", "site": "Cloudflare-Docs", "domain": "developers.cloudflare.com", "category": "Productivity", "url": "https://developers.cloudflare.com/", "source": "Press", "role": "a"}
+{"id": "calculator-net_2f250c8852", "site": "calculator.net", "domain": "calculator.net", "category": "Etc", "url": "https://www.calculator.net/dice-roller.html", "source": "Hours", "role": "a"}
+{"id": "mountainproject-com_785e4659f0", "site": "mountainproject.com", "domain": "mountainproject.com", "category": "Etc", "url": "https://www.mountainproject.com/route-finder", "source": "CLIMB", "role": "a"}
+{"id": "mbta-com_5a9d656939", "site": "mbta.com", "domain": "mbta.com", "category": "Etc", "url": "https://www.mbta.com/alerts", "source": "Rail", "role": "a"}
+{"id": "pbs-org_465893af3d", "site": "pbs.org", "domain": "pbs.org", "category": "News", "url": "https://www.pbs.org/newshour/", "source": "Watch", "role": "a"}
+{"id": "online-convert-com_1ebc4aa9e4", "site": "online-convert.com", "domain": "online-convert.com", "category": "Etc", "url": "https://www.online-convert.com/", "source": "Press", "role": "a"}
+{"id": "fontforge-org_ce278d2f5d", "site": "fontforge.org", "domain": "fontforge.org", "category": "Productivity", "url": "https://fontforge.org/en-US/", "source": "Native", "role": "a"}
+{"id": "rocketlaunch-live_7449d9d14b", "site": "rocketlaunch.live", "domain": "rocketlaunch.live", "category": "Etc", "url": "https://www.rocketlaunch.live/", "source": "Modified", "role": "a"}
+{"id": "dafont-com_a25d689a84", "site": "dafont.com", "domain": "dafont.com", "category": "Etc", "url": "https://www.dafont.com/theme.php?cat=101", "source": "Themes", "role": "a"}
+{"id": "runningahead-com_95db9d7c84", "site": "runningahead.com", "domain": "runningahead.com", "category": "Etc", "url": "https://www.runningahead.com/tools/calculators/pace", "source": "Events", "role": "a"}
+{"id": "owid-charts_a61b4b03b5", "site": "OWID-Charts", "domain": "ourworldindata.org", "category": "Etc", "url": "https://ourworldindata.org/charts", "source": "Funding", "role": "a"}
+{"id": "citizensadvice-org-uk_aaec8ea08d", "site": "citizensadvice.org.uk", "domain": "citizensadvice.org.uk", "category": "Etc", "url": "https://www.citizensadvice.org.uk/", "source": "Media", "role": "a"}
+{"id": "online-stopwatch-com_3ad2c8f463", "site": "online-stopwatch.com", "domain": "online-stopwatch.com", "category": "Etc", "url": "https://www.online-stopwatch.com/split-timer/", "source": "Cash Clock", "role": "a"}
+{"id": "hostelworld-com_513dbf2942", "site": "hostelworld.com", "domain": "hostelworld.com", "category": "Etc", "url": "https://www.hostelworld.com/", "source": "Press", "role": "a"}
+{"id": "mathoverflow-net_831f9f8343", "site": "mathoverflow.net", "domain": "mathoverflow.net", "category": "Community", "url": "https://mathoverflow.net/", "source": "Press", "role": "a"}
+{"id": "django-docs_30bd6a2629", "site": "Django-Docs", "domain": "docs.djangoproject.com", "category": "Productivity", "url": "https://docs.djangoproject.com/en/stable/", "source": "SPONSOR", "role": "a"}
+{"id": "nps-yosemite_b710326c2b", "site": "NPS-Yosemite", "domain": "nps.gov", "category": "Travel", "url": "https://www.nps.gov/yose/index.htm", "source": "Notices", "role": "a"}
+{"id": "gimp-org_5515de6972", "site": "gimp.org", "domain": "gimp.org", "category": "Productivity", "url": "https://www.gimp.org/", "source": "Discuss", "role": "a"}
+{"id": "blu-ray-com_3b14699144", "site": "blu-ray.com", "domain": "blu-ray.com", "category": "Etc", "url": "https://www.blu-ray.com/movies/movies.php", "source": "Teen", "role": "a"}
+{"id": "core-ac-uk_2cf5305bd9", "site": "core.ac.uk", "domain": "core.ac.uk", "category": "Info", "url": "https://core.ac.uk/", "source": "Partner", "role": "a"}
+{"id": "stockanalysis-com_5313ec68e7", "site": "stockanalysis.com", "domain": "stockanalysis.com", "category": "Etc", "url": "https://stockanalysis.com/stocks/screener/", "source": "Select saved", "role": "button"}
+{"id": "rightmove-co-uk_616dfc023c", "site": "rightmove.co.uk", "domain": "rightmove.co.uk", "category": "Etc", "url": "https://www.rightmove.co.uk/", "source": "Removals", "role": "a"}
+{"id": "rcsb-org_c58a9ca357", "site": "rcsb.org", "domain": "rcsb.org", "category": "Info", "url": "https://www.rcsb.org/", "source": "Articles", "role": "a"}
+{"id": "fonts-google-com_ba68f10d19", "site": "fonts.google.com", "domain": "fonts.google.com", "category": "Productivity", "url": "https://fonts.google.com/", "source": "Holidays", "role": "option"}
+{"id": "bahn-com_4b1c9ac700", "site": "bahn.com", "domain": "bahn.com", "category": "Travel", "url": "https://www.bahn.com/en", "source": "My trips", "role": "a"}
+{"id": "community-home-assistant_8d56c76fc5", "site": "community.home-assistant.io", "domain": "community.home-assistant.io", "category": "Community", "url": "https://community.home-assistant.io/", "source": "Floorplan", "role": "a"}
+{"id": "nationalrail-co-uk_a5fe286fac", "site": "nationalrail.co.uk", "domain": "nationalrail.co.uk", "category": "Etc", "url": "https://www.nationalrail.co.uk/live-trains/", "source": "Stations", "role": "a"}
+{"id": "wheelofnames-com_c572a8f0e5", "site": "wheelofnames.com", "domain": "wheelofnames.com", "category": "Etc", "url": "https://wheelofnames.com/", "source": "Advanced", "role": "checkbox"}
+{"id": "adafruit-com_6744a816d0", "site": "adafruit.com", "domain": "adafruit.com", "category": "Buy & Sell", "url": "https://www.adafruit.com/", "source": "Freebies", "role": "a"}
+{"id": "coolors-co_e731414b56", "site": "coolors.co", "domain": "coolors.co", "category": "Productivity", "url": "https://coolors.co/", "source": "Advertise", "role": "a"}
+{"id": "hostelworld-com_afd13c3a74", "site": "hostelworld.com", "domain": "hostelworld.com", "category": "Etc", "url": "https://www.hostelworld.com/", "source": "Vouchers", "role": "a"}
+{"id": "debian-org_a05be84515", "site": "debian.org", "domain": "debian.org", "category": "Productivity", "url": "https://www.debian.org/distrib/packages", "source": "available", "role": "a"}
+{"id": "earthobservatory-nasa-go_5624ea7621", "site": "earthobservatory.nasa.gov", "domain": "earthobservatory.nasa.gov", "category": "Info", "url": "https://earthobservatory.nasa.gov/", "source": "For Media", "role": "a"}
+{"id": "senseis-xmp-net_0d74b63e52", "site": "senseis.xmp.net", "domain": "senseis.xmp.net", "category": "Game", "url": "https://senseis.xmp.net/", "source": "Search position", "role": "a"}
+{"id": "clevelandart-org_29956e47c2", "site": "clevelandart.org", "domain": "clevelandart.org", "category": "Etc", "url": "https://www.clevelandart.org/art/collection/search", "source": "Conservation", "role": "a"}
+{"id": "10fastfingers-com_7bc2350da0", "site": "10fastfingers.com", "domain": "10fastfingers.com", "category": "Etc", "url": "https://10fastfingers.com/typing-test/english", "source": "Translate", "role": "a"}
+{"id": "wired-com_8784bf4bc7", "site": "wired.com", "domain": "wired.com", "category": "News", "url": "https://www.wired.com/", "source": "GEAR NEWS", "role": "a"}
+{"id": "usajobs-gov_322a97b881", "site": "usajobs.gov", "domain": "usajobs.gov", "category": "Etc", "url": "https://www.usajobs.gov/search/results/", "source": "Take quiz", "role": "a"}
+{"id": "sydneyoperahouse-com_bf3916b025", "site": "sydneyoperahouse.com", "domain": "sydneyoperahouse.com", "category": "Etc", "url": "https://www.sydneyoperahouse.com/whats-on", "source": "Media", "role": "a"}
+{"id": "omniglot-com_4be3fb4b26", "site": "omniglot.com", "domain": "omniglot.com", "category": "Info", "url": "https://www.omniglot.com/", "source": "Adapted", "role": "a"}
+{"id": "mathoverflow-net_88c100725c", "site": "mathoverflow.net", "domain": "mathoverflow.net", "category": "Community", "url": "https://mathoverflow.net/", "source": "Professional", "role": "a"}
+{"id": "nationalarchives-gov-uk_e6cd9c5037", "site": "nationalarchives.gov.uk", "domain": "nationalarchives.gov.uk", "category": "Info", "url": "https://www.nationalarchives.gov.uk/", "source": "Press room", "role": "a"}
+{"id": "hockey-reference-com_bd14777399", "site": "hockey-reference.com", "domain": "hockey-reference.com", "category": "Game", "url": "https://www.hockey-reference.com/", "source": "Linker", "role": "a"}
+{"id": "en-wiktionary-org_610981250e", "site": "en.wiktionary.org", "domain": "en.wiktionary.org", "category": "Info", "url": "https://en.wiktionary.org/wiki/light", "source": "Citations", "role": "a"}
+{"id": "theverge_4605828aa9", "site": "TheVerge", "domain": "theverge.com", "category": "News", "url": "https://www.theverge.com/", "source": "Get ad-free", "role": "a"}
+{"id": "inkscape-org_606a23ce9f", "site": "inkscape.org", "domain": "inkscape.org", "category": "Productivity", "url": "https://inkscape.org/", "source": "The Authors", "role": "a"}
+{"id": "theconversation-com_3a4e1a4446", "site": "theconversation.com", "domain": "theconversation.com", "category": "News", "url": "https://theconversation.com/", "source": "Corrections", "role": "a"}
+{"id": "hockey-reference-com_5e1a25a7b4", "site": "hockey-reference.com", "domain": "hockey-reference.com", "category": "Game", "url": "https://www.hockey-reference.com/", "source": "Amateurs", "role": "a"}
+{"id": "propublica-org_202fbf98f4", "site": "propublica.org", "domain": "propublica.org", "category": "News", "url": "https://www.propublica.org/", "source": "Corrections", "role": "a"}
+{"id": "koss_c8875cc801", "site": "Koss", "domain": "koss.com", "category": "Buy & Sell", "url": "https://koss.com/", "source": "Distributors", "role": "a"}
+{"id": "news-ycombinator-com_6b0c1538ae", "site": "news.ycombinator.com", "domain": "news.ycombinator.com", "category": "Community", "url": "https://news.ycombinator.com/", "source": "discuss", "role": "a"}
+{"id": "pinetools-com_6fff77bc1a", "site": "pinetools.com", "domain": "pinetools.com", "category": "Etc", "url": "https://pinetools.com/sort-list", "source": "Thanks to...", "role": "a"}
+{"id": "worldometers-info_4eb2baa90e", "site": "worldometers.info", "domain": "worldometers.info", "category": "Etc", "url": "https://www.worldometers.info/world-population/", "source": "Milestones", "role": "a"}
+{"id": "booking-com_cb9a9fc197", "site": "booking.com", "domain": "booking.com", "category": "Etc", "url": "https://www.booking.com/", "source": "Districts", "role": "a"}
+{"id": "bookfinder-com_26159eaa71", "site": "bookfinder.com", "domain": "bookfinder.com", "category": "Buy & Sell", "url": "https://www.bookfinder.com/", "source": "For the Press", "role": "a"}
+{"id": "itchio_ba64098d20", "site": "ItchIO", "domain": "itch.io", "category": "Game", "url": "https://itch.io/", "source": "Randomizer", "role": "a"}
+{"id": "tableconvert-com_de56be2c6f", "site": "tableconvert.com", "domain": "tableconvert.com", "category": "Etc", "url": "https://tableconvert.com/csv-to-markdown", "source": "Magic", "role": "a"}
+{"id": "www2-lunapic-com_2def5a4982", "site": "www2.lunapic.com", "domain": "www2.lunapic.com", "category": "Etc", "url": "https://www2.lunapic.com/editor/", "source": "Follow Updates", "role": "a"}
+{"id": "stripedocs-pay_d3aa27058d", "site": "StripeDocs-Pay", "domain": "docs.stripe.com", "category": "Productivity", "url": "https://docs.stripe.com/payments", "source": "In-app Elements", "role": "a"}
+{"id": "morsecode-world_4af8430014", "site": "morsecode.world", "domain": "morsecode.world", "category": "Etc", "url": "https://morsecode.world/international/trainer/character.html", "source": "holiday home", "role": "a"}
+{"id": "companiesmarketcap-com_4d5961b3dd", "site": "companiesmarketcap.com", "domain": "companiesmarketcap.com", "category": "Etc", "url": "https://companiesmarketcap.com/", "source": "Market Cap gain", "role": "a"}

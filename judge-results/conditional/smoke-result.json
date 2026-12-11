@@ -1,0 +1,15 @@
+{
+  "candidate": "3-dc157ca064c6a5c0",
+  "endpoint": "https://api.exaone.ai/v1/chat/completions",
+  "requested_model": "k-exaone_v2.5",
+  "returned_model": "k-exaone_v2.5",
+  "score": 2,
+  "response": "\n\nThe pre-click HTML shows “Milestones” as a navigation link, and the post-click URL changes to `/milestones`, confirming it navigates to the project milestones page. The Korean “주요 성과” means “major achievements/results,” which does not convey the Gitea UI concept of project milestones; this is a clear mistranslation rather than merely awkward phrasing.\n\nscore: 2",
+  "parameters": {
+    "temperature": 0.01,
+    "reasoning_effort": "low",
+    "max_tokens": 8192,
+    "model": "k-exaone_v2.5"
+  },
+  "fingerprint": "1e4fda60c0ee6630f9ac4c799c7cc5dd353f66f93aae961fb04506c064f93ee9"
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171819"><meta name="description" content="Codex 스타일의 채팅에서 소란 MCP를 호출해 웹 UI를 한국어로 번역하는 서비스 시연"><title>소란 MCP · Codex 채팅 시연</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="styles.css"><script src="demo-data.js" defer></script><script src="app.js" defer></script></head>
+<body>
+ <aside class="sidebar" id="sidebar">
+  <div class="window-brand"><div class="window-dots"><i></i><i></i><i></i></div><strong>Codex<span>스타일 데모</span></strong><button class="icon-button" id="collapse-sidebar" aria-label="사이드바 닫기"><span data-icon="panel"></span></button></div>
+  <button class="new-chat" id="new-chat"><span data-icon="plus"></span>새 채팅<span>⌘ N</span></button>
+  <div class="side-label">프로젝트</div>
+  <div class="project-name"><span data-icon="folder"></span><b>gather-web</b><span data-icon="chevron-down"></span></div>
+  <button class="chat-item active" id="current-chat"><span data-icon="chat"></span>웹사이트 한국어 번역<span class="chat-dot"></span></button>
+  <div class="project-tree"><div><span data-icon="folder"></span>src</div><div class="tree-indent"><span data-icon="file-code"></span>space-card.js</div><div class="tree-indent"><span data-icon="file-code"></span>availability.js</div><div class="tree-indent"><span data-icon="file-code"></span>schedule.js</div><div class="tree-indent"><span data-icon="file-code"></span>availability-view.js</div><div><span data-icon="folder"></span>locales</div><div class="tree-indent"><span class="json-icon">{ }</span>en.json</div><div class="tree-indent added-file" id="sidebar-ko" hidden><span class="json-icon">{ }</span>ko.json<span>신규</span></div><div class="added-file" id="sidebar-graph" hidden><span class="json-icon">◇</span>experience-graph.json</div></div>
+  <div class="side-label mcp-label">MCP 도구</div>
+  <div class="mcp-connection"><span class="soran-mark">s</span><div><strong>소란 MCP</strong><small>UI translation & validation</small></div><span class="green-dot"></span></div>
+  <div class="side-bottom"><span class="user-avatar">SH</span><div>캡스톤 프로젝트<small>서비스 사용 흐름 시연</small></div><span class="local-label">Local</span></div>
+ </aside>
+ <main class="main-app">
+  <header class="app-topbar"><div class="task-heading"><button class="icon-button" id="show-sidebar" aria-label="사이드바 열기"><span data-icon="panel"></span></button><span class="repo-breadcrumb">gather-web <span>/</span></span><strong>웹사이트 한국어 번역</strong></div><div class="topbar-actions"><span class="demo-tag">서비스 시연</span><button class="icon-button" id="restart" title="시연 초기화" aria-label="시연 초기화"><span data-icon="restart"></span></button></div></header>
+  <div class="main-content">
+   <section class="chat-pane" aria-label="Codex 스타일 채팅">
+    <div class="chat-scroll" id="chat-scroll"><div class="chat-width">
+     <div class="welcome" id="welcome"><div class="welcome-icon"><span data-icon="code"></span><i></i></div><div class="eyebrow">YOUR PROJECT. ANY LANGUAGE.</div><h1>영어로 만든 웹을,<br>한국어로 만나는 순간.</h1><p>하던 작업 그대로, 채팅 한 번으로.<br>소란 MCP가 기능의 맥락과 화면까지 함께 살펴봅니다.</p><div class="attached-project"><span class="gather-logo">g.</span><div><strong>Gather</strong><span>팀을 위한 공간 예약 서비스 · 영어 페이지</span></div><button id="initial-preview">원본 보기 <span data-icon="external"></span></button></div><button class="skip-demo" id="skip-demo">완료 화면 먼저 보기 <span data-icon="arrow"></span></button></div>
+     <div id="messages" role="log" aria-live="polite" aria-relevant="additions text"></div>
+    </div></div>
+    <div class="composer-area"><div class="composer-wrap"><div class="composer-status" id="composer-status"><span class="status-dot"></span><span id="status-label">gather-web 프로젝트가 선택되어 있습니다</span></div><form class="composer" id="chat-form"><textarea id="prompt" rows="3" aria-label="번역 요청" placeholder="소란 MCP에 UI 번역을 요청해 보세요.">내가 만든 이 웹은 영어로 이루어져 있어. 이걸 소란 MCP를 이용해서 한국어로 번역해줘.</textarea><div class="composer-bottom"><div class="composer-tools"><span class="project-chip"><span data-icon="folder"></span>gather-web</span><span class="tool-chip"><span class="tiny-soran">s</span>소란 MCP</span></div><button type="submit" class="send-button" id="send-button" aria-label="요청 보내기"><span data-icon="arrow-up"></span></button></div></form><div class="composer-note"><span>실제 모델 호출 없이 재생되는 서비스 시연입니다.</span><span>Enter 전송 · Shift + Enter 줄바꿈</span></div></div></div>
+   </section>
+   <aside class="preview-panel" id="preview-panel" hidden aria-label="번역 페이지 미리보기"><div class="preview-toolbar"><div class="preview-tabs"><button data-language="en" class="active">번역 이전</button><button data-language="ko">번역 이후</button></div><div class="preview-tools"><button class="icon-button" id="popout-preview" aria-label="미리보기를 새 탭에서 열기" title="새 탭에서 열기"><span data-icon="external"></span></button><button class="icon-button" id="close-preview" aria-label="미리보기 닫기"><span data-icon="close"></span></button></div></div><div class="preview-address"><span data-icon="globe"></span><span id="preview-address">gather.local / en</span><span class="preview-static">정적 시연 페이지</span></div><iframe id="preview-frame" title="Gather 번역 이전 페이지" sandbox="allow-same-origin"></iframe></aside>
+  </div>
+ </main>
+ <div class="toast" id="toast" role="status"></div>
+</body></html>

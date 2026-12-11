@@ -1,0 +1,51 @@
+{
+  "target": {
+    "site": "Musicca",
+    "source": "Strings",
+    "url": "https://www.musicca.com/drum-machine"
+  },
+  "captured_at": "2026-12-04T03:13:44.865Z",
+  "browser": "158.0.8127.91",
+  "status": "no_visible_change",
+  "location": {
+    "element_id": "[\"Keys\",\"h3\",\"Strings\"]#1",
+    "selector": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > h3:nth-of-type(1)",
+    "role": "h3",
+    "name": "Strings",
+    "scope": "Keys",
+    "active": false,
+    "disabled": false,
+    "editable": false,
+    "snapshot": "s0"
+  },
+  "snapshots": {
+    "s0": {
+      "url": "https://www.musicca.com/drum-machine#data=90-n-44-a--5acegikmo6em7ai-",
+      "title": "Online drum machine | Musicca"
+    },
+    "s1": {
+      "url": "https://www.musicca.com/drum-machine#data=90-n-44-a--5acegikmo6em7ai-",
+      "title": "Online drum machine | Musicca"
+    }
+  },
+  "steps": [
+    {
+      "before": "s0",
+      "action": {
+        "type": "click",
+        "element_id": "[\"Keys\",\"h3\",\"Strings\"]#1"
+      },
+      "after": "s1",
+      "changes": {
+        "added": {},
+        "removed": {},
+        "within_scope": {
+          "added": {},
+          "removed": {}
+        },
+        "url_before": "https://www.musicca.com/drum-machine#data=90-n-44-a--5acegikmo6em7ai-",
+        "url_after": "https://www.musicca.com/drum-machine#data=90-n-44-a--5acegikmo6em7ai-"
+      }
+    }
+  ]
+}

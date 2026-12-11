@@ -1,0 +1,26 @@
+{
+  "context": {
+    "mean": 4.72,
+    "improved": 0,
+    "tied": 100,
+    "declined": 0
+  },
+  "page": {
+    "mean": 4.62,
+    "improved": 4,
+    "tied": 86,
+    "declined": 10
+  },
+  "element": {
+    "mean": 4.68,
+    "improved": 5,
+    "tied": 89,
+    "declined": 6
+  },
+  "both": {
+    "mean": 4.73,
+    "improved": 6,
+    "tied": 89,
+    "declined": 5
+  }
+}

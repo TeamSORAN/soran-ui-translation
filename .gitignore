@@ -1,0 +1,23 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/*-key.json
+**/*credentials*.json
+
+# Python & Node dependencies / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.DS_Store
+
+# Runtime caches, databases, and logs
+**/runs/*
+*.sqlite*
+*.db
+*.log

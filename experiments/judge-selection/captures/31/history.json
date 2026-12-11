@@ -1,0 +1,53 @@
+{
+  "target": {
+    "site": "Vega Editor",
+    "source": "Run",
+    "url": "https://vega.github.io/editor/#/examples/vega-lite/bar"
+  },
+  "captured_at": "2026-12-04T03:18:37.183Z",
+  "browser": "158.0.8127.91",
+  "status": "observed_change",
+  "location": {
+    "element_id": "[\"section\",\"span\",\"Run\"]#1",
+    "selector": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > span:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+    "role": "span",
+    "name": "Run",
+    "scope": "section",
+    "active": false,
+    "disabled": false,
+    "editable": false,
+    "snapshot": "s0"
+  },
+  "snapshots": {
+    "s0": {
+      "url": "https://vega.github.io/editor/#/edited",
+      "title": "Vega Editor"
+    },
+    "s1": {
+      "url": "https://vega.github.io/editor/#/edited",
+      "title": "Vega Editor"
+    }
+  },
+  "steps": [
+    {
+      "before": "s0",
+      "action": {
+        "type": "click",
+        "element_id": "[\"section\",\"span\",\"Run\"]#1"
+      },
+      "after": "s1",
+      "changes": {
+        "added": {
+          "chart | svg text | Monthly sales": 1
+        },
+        "removed": {},
+        "within_scope": {
+          "added": {},
+          "removed": {}
+        },
+        "url_before": "https://vega.github.io/editor/#/edited",
+        "url_after": "https://vega.github.io/editor/#/edited"
+      }
+    }
+  ]
+}

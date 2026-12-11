@@ -1,0 +1,57 @@
+{
+  "n": 100,
+  "judge": "qwen3.8-flash",
+  "methods": {
+    "graph": {
+      "mean": 4.53,
+      "distribution": {
+        "2": 5,
+        "3": 8,
+        "4": 16,
+        "5": 71
+      }
+    },
+    "without_html": {
+      "mean": 4.61,
+      "distribution": {
+        "2": 3,
+        "3": 7,
+        "4": 16,
+        "5": 74
+      }
+    },
+    "without_observations": {
+      "mean": 4.51,
+      "distribution": {
+        "2": 5,
+        "3": 5,
+        "4": 24,
+        "5": 66
+      }
+    }
+  },
+  "comparisons": {
+    "without_html_vs_graph": {
+      "mean_delta": 0.08,
+      "higher": 9,
+      "tied": 86,
+      "lower": 5
+    },
+    "without_observations_vs_graph": {
+      "mean_delta": -0.02,
+      "higher": 8,
+      "tied": 81,
+      "lower": 11
+    },
+    "without_observations_vs_without_html": {
+      "mean_delta": -0.1,
+      "higher": 6,
+      "tied": 82,
+      "lower": 12
+    }
+  },
+  "score_origin": {
+    "archived": 77,
+    "new": 23
+  }
+}

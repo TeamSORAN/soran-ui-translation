@@ -1,0 +1,266 @@
+{
+  "demo": true,
+  "title": "Gather 사용자 경험 그래프",
+  "goal": "원하는 공간에서 예약 가능한 시간을 확인한다",
+  "scope": "가상 Gather의 시연용 코드 5개. 자동 코드 분석 및 실제 사용자 로그 기반 그래프가 아닌 고정 예시입니다.",
+  "sources": [
+    {
+      "file": "src/space-card.js",
+      "line_count": 10,
+      "content": "function renderSpaceCard(space, labels) {\n  const card = document.createElement('article');\n  const info = document.createElement('p');\n  info.textContent = `${space.name} · ${space.capacity} people · ${space.pricePerHour} / hour`;\n  const button = document.createElement('button');\n  button.textContent = labels['room.availability'];\n  button.addEventListener('click', () => openAvailability(space.id));\n  card.append(info, button);\n  return card;\n}\n"
+    },
+    {
+      "file": "src/availability.js",
+      "line_count": 14,
+      "content": "const bookingState = { selectedDate: null, activeSpaceId: null };\n\nfunction openAvailability(spaceId) {\n  bookingState.activeSpaceId = spaceId;\n  if (!bookingState.selectedDate) {\n    showDatePicker((date) => {\n      bookingState.selectedDate = date;\n      openAvailability(spaceId);\n    });\n    return;\n  }\n  const slots = getAvailableSlots(spaceId, bookingState.selectedDate);\n  renderAvailableSlots(spaceId, slots);\n}\n"
+    },
+    {
+      "file": "src/schedule.js",
+      "line_count": 11,
+      "content": "const demoSchedule = [\n  { spaceId: 'workshop', date: '2026-11-16', time: '10:00', available: true },\n  { spaceId: 'workshop', date: '2026-11-16', time: '11:00', available: false },\n  { spaceId: 'workshop', date: '2026-11-16', time: '14:00', available: true }\n];\n\nfunction getAvailableSlots(spaceId, date) {\n  return demoSchedule.filter(slot =>\n    slot.spaceId === spaceId && slot.date === date && slot.available\n  );\n}\n"
+    },
+    {
+      "file": "src/availability-view.js",
+      "line_count": 22,
+      "content": "function showDatePicker(onSelect) {\n  const panel = document.querySelector('#availability-panel');\n  const input = document.createElement('input');\n  input.type = 'date';\n  input.setAttribute('aria-label', 'Choose a date');\n  input.addEventListener('change', () => onSelect(input.value));\n  panel.replaceChildren(input);\n  panel.hidden = false;\n}\n\nfunction renderAvailableSlots(spaceId, slots) {\n  const panel = document.querySelector('#availability-panel');\n  const title = document.createElement('h2');\n  title.textContent = `Available times · ${spaceId}`;\n  const times = slots.map(slot => {\n    const item = document.createElement('p');\n    item.textContent = slot.time;\n    return item;\n  });\n  panel.replaceChildren(title, ...times);\n  panel.hidden = false;\n}\n"
+    },
+    {
+      "file": "locales/en.json",
+      "line_count": 5,
+      "content": "{\n  \"room.availability\": \"Check availability\",\n  \"availability.date\": \"Choose a date\",\n  \"availability.times\": \"Available times\"\n}\n"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "screen",
+      "kind": "화면",
+      "label": "공간 카드 탐색",
+      "detail": "요금 · 이용 인원 · 공간 정보",
+      "x": 18,
+      "y": 26,
+      "evidence": [
+        "E1"
+      ]
+    },
+    {
+      "id": "action",
+      "kind": "사용자 행동",
+      "label": "Check availability",
+      "detail": "선택한 공간의 버튼 클릭",
+      "x": 262,
+      "y": 26,
+      "evidence": [
+        "E1"
+      ]
+    },
+    {
+      "id": "handler",
+      "kind": "연결 함수",
+      "label": "openAvailability()",
+      "detail": "현재 공간 ID 전달",
+      "x": 506,
+      "y": 26,
+      "evidence": [
+        "E1",
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "id": "result",
+      "kind": "사용자 경험",
+      "label": "예약 가능한 시간 확인",
+      "detail": "시간 목록이 패널에 표시됨",
+      "x": 18,
+      "y": 194,
+      "evidence": [
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "id": "query",
+      "kind": "조회 함수",
+      "label": "getAvailableSlots()",
+      "detail": "공간 · 날짜 · 가용 여부로 조회",
+      "x": 262,
+      "y": 194,
+      "evidence": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "id": "date",
+      "kind": "상태 · 조건",
+      "label": "날짜가 선택되어 있나요?",
+      "detail": "bookingState.selectedDate",
+      "x": 506,
+      "y": 194,
+      "evidence": [
+        "E2"
+      ]
+    },
+    {
+      "id": "picker",
+      "kind": "화면 · 후속 행동",
+      "label": "날짜 선택 패널",
+      "detail": "날짜 선택 후 같은 함수 재호출",
+      "x": 506,
+      "y": 353,
+      "evidence": [
+        "E2"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "screen",
+      "to": "action",
+      "label": "표시 · 클릭",
+      "evidence": [
+        "E1"
+      ],
+      "path": "M 222 68 H 262",
+      "tx": 242,
+      "ty": 54,
+      "used": true
+    },
+    {
+      "from": "action",
+      "to": "handler",
+      "label": "E1 · 호출",
+      "evidence": [
+        "E1"
+      ],
+      "path": "M 466 68 H 506",
+      "tx": 486,
+      "ty": 54,
+      "used": true
+    },
+    {
+      "from": "handler",
+      "to": "date",
+      "label": "E2 · 날짜 확인",
+      "evidence": [
+        "E2"
+      ],
+      "path": "M 608 110 V 194",
+      "tx": 648,
+      "ty": 156,
+      "used": true
+    },
+    {
+      "from": "date",
+      "to": "query",
+      "label": "선택됨",
+      "evidence": [
+        "E2",
+        "E3"
+      ],
+      "path": "M 506 236 H 466",
+      "tx": 486,
+      "ty": 220,
+      "used": true
+    },
+    {
+      "from": "query",
+      "to": "result",
+      "label": "E3 · 표시",
+      "evidence": [
+        "E3",
+        "E5"
+      ],
+      "path": "M 262 236 H 222",
+      "tx": 242,
+      "ty": 220,
+      "used": true
+    },
+    {
+      "from": "date",
+      "to": "picker",
+      "label": "미선택",
+      "evidence": [
+        "E2"
+      ],
+      "path": "M 608 278 V 353",
+      "tx": 636,
+      "ty": 320,
+      "used": false
+    },
+    {
+      "from": "picker",
+      "to": "handler",
+      "label": "날짜 선택 후 재호출",
+      "evidence": [
+        "E2"
+      ],
+      "path": "M 710 395 H 740 V 68 H 710",
+      "tx": 714,
+      "ty": 325,
+      "used": false
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "file": "src/space-card.js",
+      "start": 3,
+      "end": 8,
+      "title": "버튼 클릭과 함수 연결",
+      "meaning": "공간의 요금·인원 안내 옆에 있는 번역 키 room.availability가 클릭 시 현재 공간 ID로 openAvailability를 호출합니다.",
+      "code": "  const info = document.createElement('p');\n  info.textContent = `${space.name} · ${space.capacity} people · ${space.pricePerHour} / hour`;\n  const button = document.createElement('button');\n  button.textContent = labels['room.availability'];\n  button.addEventListener('click', () => openAvailability(space.id));\n  card.append(info, button);"
+    },
+    {
+      "id": "E2",
+      "file": "src/availability.js",
+      "start": 3,
+      "end": 10,
+      "title": "날짜 상태에 따른 분기",
+      "meaning": "선택 날짜가 없으면 날짜 선택기를 열고, 날짜가 정해지면 같은 공간 ID로 함수를 다시 호출합니다.",
+      "code": "function openAvailability(spaceId) {\n  bookingState.activeSpaceId = spaceId;\n  if (!bookingState.selectedDate) {\n    showDatePicker((date) => {\n      bookingState.selectedDate = date;\n      openAvailability(spaceId);\n    });\n    return;"
+    },
+    {
+      "id": "E3",
+      "file": "src/availability.js",
+      "start": 12,
+      "end": 13,
+      "title": "조회 결과를 화면에 표시",
+      "meaning": "선택한 공간과 날짜로 예약 가능한 시간 목록을 가져온 뒤 그 결과를 표시합니다.",
+      "code": "  const slots = getAvailableSlots(spaceId, bookingState.selectedDate);\n  renderAvailableSlots(spaceId, slots);"
+    },
+    {
+      "id": "E4",
+      "file": "src/schedule.js",
+      "start": 7,
+      "end": 11,
+      "title": "예약 가능한 시간만 조회",
+      "meaning": "공간 ID, 날짜, 예약 가능 여부를 모두 만족하는 시간만 반환합니다.",
+      "code": "function getAvailableSlots(spaceId, date) {\n  return demoSchedule.filter(slot =>\n    slot.spaceId === spaceId && slot.date === date && slot.available\n  );\n}"
+    },
+    {
+      "id": "E5",
+      "file": "src/availability-view.js",
+      "start": 11,
+      "end": 21,
+      "title": "사용자가 확인하는 결과",
+      "meaning": "조회된 시간 목록을 availability-panel에 넣고 패널을 표시합니다.",
+      "code": "function renderAvailableSlots(spaceId, slots) {\n  const panel = document.querySelector('#availability-panel');\n  const title = document.createElement('h2');\n  title.textContent = `Available times · ${spaceId}`;\n  const times = slots.map(slot => {\n    const item = document.createElement('p');\n    item.textContent = slot.time;\n    return item;\n  });\n  panel.replaceChildren(title, ...times);\n  panel.hidden = false;"
+    }
+  ],
+  "translation": {
+    "key": "room.availability",
+    "source": "Check availability",
+    "contextual": "예약 가능한 시간 확인하기",
+    "final": "예약 가능 시간",
+    "evidence": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "function": "openAvailability(spaceId)",
+    "meaning": "선택한 공간과 날짜에 대해 예약 가능한 시간 목록을 확인한다"
+  }
+}

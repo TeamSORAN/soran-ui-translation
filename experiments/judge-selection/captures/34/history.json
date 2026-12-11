@@ -1,0 +1,102 @@
+{
+  "target": {
+    "site": "PvPoke",
+    "source": "Train",
+    "url": "https://pvpoke.com/battle/"
+  },
+  "captured_at": "2026-12-04T03:13:28.521Z",
+  "browser": "158.0.8127.91",
+  "status": "observed_change",
+  "location": {
+    "element_id": "[\"Latest\",\"a\",\"Train\"]#1",
+    "selector": "body > header:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+    "role": "a",
+    "name": "Train",
+    "scope": "Latest",
+    "active": true,
+    "disabled": false,
+    "editable": false,
+    "snapshot": "s0"
+  },
+  "snapshots": {
+    "s0": {
+      "url": "https://pvpoke.com/battle/",
+      "title": "Battle | PvPoke"
+    },
+    "s1": {
+      "url": "https://pvpoke.com/train/",
+      "title": "Training Battle | PvPoke"
+    }
+  },
+  "steps": [
+    {
+      "before": "s0",
+      "action": {
+        "type": "click",
+        "element_id": "[\"Latest\",\"a\",\"Train\"]#1"
+      },
+      "after": "s1",
+      "changes": {
+        "added": {
+          "body | h1 | Training Battle": 1,
+          "body | a | Train": 2,
+          "body | a | Top Performers": 2,
+          "body | p | Select your team and options below to battle in a real-time simulation against a CPU opponent.": 1,
+          "body | p | This tool is a training and learning resource intended to supplement your in-game battles. Experiment with new lineups or practice in a pressure free environment against a difficulty of your choice!": 1,
+          "body | h3 | Your Team": 1,
+          "body | h3 | Pokemon ( / )": 1,
+          "body | span | 0": 1,
+          "body | span | 3": 1,
+          "body | p | Create or select a group of custom Pokemon below.": 1,
+          "body | button | + Add Pokemon": 2,
+          "body | button | Import/Export": 2,
+          "body | h3 | Quick Fill": 1,
+          "body | select state | [[\"selected\",0]]": 2,
+          "body | select | New Custom Group Great League Meta Ultra League Meta Master League Meta Little League Meta Rankings Top 50 Rankings Top 100 P!P Championship Series Meta Mega Great League Meta Mega Ultra League Meta Mega Master League Meta Battle Frontier (Spectral) Meta Battle Frontier (Cauldron) Meta Battle Frontier (Master) Meta Devon Fable Cup Meta Gymbreakers Invitational Season 7 Meta Master Premier Cup Meta": 1,
+          "body | button | Save": 2,
+          "body | h3 | Search String": 1,
+          "body | button | Generate Search String": 2,
+          "body | a | Clear Selections": 2,
+          "body | h3 | Settings": 1,
+          "body | select | Single (3v3) Tournament (6v6)": 1,
+          "body | h3 | League & Cup": 1,
+          "body | select | Select a league GO Battle League (Great) GO Battle League (Ultra) GO Battle League (Master) Great League Ultra League Master League": 1,
+          "body | h3 | Difficulty": 1,
+          "body | select state | [[\"selected\",3]]": 1,
+          "body | select | Novice Rival Elite Champion": 1,
+          "body | div | Autotap": 1,
+          "body | h3 | Team Selection": 1,
+          "body | select | Random Manual Import": 1,
+          "body | a | Training Team Editor": 2,
+          "body | button | Train": 1,
+          "body | span | Train": 1
+        },
+        "removed": {
+          "body | h1 | Battle": 1,
+          "body | select state | [[\"selected\",1]]": 1,
+          "body | select | Little League Great League Ultra League Master League": 1,
+          "body | a | Single": 2,
+          "body | a | Multi": 2,
+          "body | a | Matrix": 2,
+          "body | p | Select two Pokemon from any league to fight a simulated battle. Customize movesets, levels, IV's, and shields.": 1,
+          "body | a | Random": 2,
+          "body | a | Swap": 2,
+          "body | input | Search name": 2,
+          "body | a | ?": 4,
+          "body | select | Select a Pokemon Abomasnow Abomasnow (Mega) Abomasnow (Shadow) Abra Abra (Shadow) Absol Absol (Mega) Absol (Shadow) Accelgor Accelgor (Shadow) Aegislash (Blade) Aegislash (Shield) Aerodactyl Aerodactyl (Mega) Aerodactyl (Shadow) Aggron Aggron (Mega) Aggron (Shadow) Aipom Aipom (Shadow) Alakazam Alakazam (Mega) Alakazam (Shadow) Alcremie Alomomola Altaria Altaria (Mega) Altaria (Shadow) Amaura Amaura (Shadow)": 2,
+          "body | a | Import fromPokebox": 1,
+          "body | span | Import from": 1,
+          "body | span | Pokebox": 1,
+          "body | button | Battle": 1,
+          "body | span | Battle": 1
+        },
+        "within_scope": {
+          "added": {},
+          "removed": {}
+        },
+        "url_before": "https://pvpoke.com/battle/",
+        "url_after": "https://pvpoke.com/train/"
+      }
+    }
+  ]
+}

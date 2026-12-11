@@ -1,0 +1,73 @@
+{
+  "observed_at": "2026-12-04T04:55:48.651712+00:00",
+  "usage": {
+    "object": "usage_summary",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "timezone": "Asia/Seoul",
+    "group_by": "model",
+    "scope": "key",
+    "total": {
+      "call_count": 829,
+      "credits": 1146.64,
+      "masking_count": 0,
+      "masking_credits": 0.0
+    },
+    "rows": [
+      {
+        "key": "qwen4-max",
+        "call_count": 92,
+        "credits": 306.6,
+        "masking_count": 0
+      },
+      {
+        "key": "seed-2-0-pro-260328",
+        "call_count": 92,
+        "credits": 283.93,
+        "masking_count": 0
+      },
+      {
+        "key": "deepseek-v4.1-flash",
+        "call_count": 92,
+        "credits": 133.66,
+        "masking_count": 0
+      },
+      {
+        "key": "glm-5.3-flash",
+        "call_count": 93,
+        "credits": 93.93,
+        "masking_count": 0
+      },
+      {
+        "key": "solar-pro4",
+        "call_count": 92,
+        "credits": 81.75,
+        "masking_count": 0
+      },
+      {
+        "key": "grok-4-1-fast",
+        "call_count": 92,
+        "credits": 77.19,
+        "masking_count": 0
+      },
+      {
+        "key": "google/gemma-4-31B-it",
+        "call_count": 92,
+        "credits": 65.36,
+        "masking_count": 0
+      },
+      {
+        "key": "qwen3.8-flash",
+        "call_count": 92,
+        "credits": 63.7,
+        "masking_count": 0
+      },
+      {
+        "key": "gpt-6-luna",
+        "call_count": 92,
+        "credits": 40.52,
+        "masking_count": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+﻿question,site,source,status,history,pre_source,before,after,post_view,post_chars,mode
+3,Gitea,Milestones,observed_change,graph_agent/batch30/03/local-recovery/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/03/local-recovery/snapshots/s1.view.html,341,before_after
+4,dpaste,Slim,observed_change,experiments/judge-selection/captures/4/history.json,experiments/judge-selection/captures/4/snapshots/s0.fragment.html,s0,s1,experiments/judge-selection/captures/4/snapshots/s1.view.html,68,before_after
+5,Umami,Traffic,static_sidebar_label,graph_agent/batch30/05/settled/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+6,Umami,Attribution,observed_change,graph_agent/batch30/06/first/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/06/first/snapshots/s1.view.html,4606,before_after
+7,Umami,Journeys,observed_change,graph_agent/batch30/07/settled/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/07/settled/snapshots/s1.view.html,31732,before_after
+8,Gitea,Branches,static_evidence,graph_agent/batch30/08/resolved-live-capture/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+9,Gitea,Watchers,observed_change,graph_agent/batch30/09/first/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/09/first/snapshots/s1.view.html,20031,before_after
+10,Gitea,Issues,observed_change,graph_agent/batch30/10/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/10/retry/snapshots/s1.view.html,3144,before_after
+11,Invoify,Outfit,observed_change,graph_agent/batch30/11/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/11/retry/snapshots/s1.view.html,7514,before_after
+12,Invoify,Accent,observed_change,graph_agent/batch30/12/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/12/retry/snapshots/s1.view.html,8454,before_after
+13,IT-Tools,Crypto,static_evidence,graph_agent/batch30/13/first/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+15,Lucide,Sponsor,observed_change,graph_agent/batch30/15/settled/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/15/settled/snapshots/s1.view.html,14235,before_after
+16,Lucide,chart-column,static_evidence,graph_agent/batch30/16/resolved-live-capture/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+17,Lucide,list-checks,static_evidence,graph_agent/batch30/17/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+18,Lucide,notebook-pen,static_evidence,graph_agent/batch30/18/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+19,Lucide,text-align-start,static_evidence,graph_agent/batch30/19/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+20,Lucide,volume-2,static_evidence,graph_agent/batch30/20/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+22,FullCalendar,Sun,static_evidence,graph_agent/batch30/22/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+25,FullCalendar,1p,static_evidence,graph_agent/batch30/25/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+26,wavesurfer.js,Regions,observed_change,graph_agent/batch30/26/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/26/retry/snapshots/s1.view.html,9886,before_after
+27,AG Grid,Game of Choice,static_evidence,graph_agent/batch30/27/column-group/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,,,0,before_only
+28,OpenResume,Add Job,observed_change,graph_agent/examples/openresume/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/examples/openresume/snapshots/s1.view.html,9924,before_after
+29,OpenResume,Letter,observed_change,graph_agent/batch30/29/option/history.json,graph_agent/batch30/29/option/snapshots/s1.view.html,s1,s2,graph_agent/batch30/29/option/snapshots/s2.view.html,11861,before_after
+30,OpenResume,Autoscale,observed_change,graph_agent/batch30/30/retry/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,graph_agent/batch30/30/retry/snapshots/s1.view.html,8726,before_after
+31,Vega Editor,Run,observed_change,experiments/judge-selection/captures/31/history.json,experiments/judge-selection/captures/31/snapshots/s0.fragment.html,s0,s1,experiments/judge-selection/captures/31/snapshots/s1.view.html,2710,before_after
+32,miniPaint,Borders,observed_change,experiments/judge-selection/captures/32/history.json,experiments/judge-selection/captures/32/snapshots/s0.fragment.html,s0,s1,experiments/judge-selection/captures/32/snapshots/s1.view.html,8214,before_after
+33,TableConvert,Capitalize,observed_change,experiments/judge-selection/captures/33/history.json,experiments/judge-selection/captures/33/snapshots/s0.fragment.html,s0,s1,experiments/judge-selection/captures/33/snapshots/s1.view.html,51875,before_after
+34,PvPoke,Train,observed_change,experiments/judge-selection/captures/34/history.json,experiments/judge-selection/captures/34/snapshots/s0.fragment.html,s0,s1,experiments/judge-selection/captures/34/snapshots/s1.view.html,8153,before_after
+35,LunaPic,Flag Maker,observed_change,experiments/judge-selection/captures/35/history.json,experiments/judge-selection/captures/35/snapshots/s0.fragment.html,s0,s1,experiments/judge-selection/captures/35/snapshots/s1.view.html,6247,before_after
+36,Musicca,Strings,no_visible_change,experiments/judge-selection/captures/36/history.json,experiments/judge-selection/benchmark/prompts.jsonl,s0,s1,experiments/judge-selection/captures/36/snapshots/s1.view.html,10215,before_only

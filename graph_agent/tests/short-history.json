@@ -1,0 +1,14 @@
+{
+  "target": {"site":"test", "url":"https://example.test/", "source":"Toggle"},
+  "snapshots": {
+    "a": {"page_id":"A", "html":"<button>Toggle</button>"},
+    "b": {"page_id":"B", "html":"<input placeholder='Name'>"},
+    "c": {"page_id":"C", "html":"<output>Saved</output>"}
+  },
+  "steps": [
+    {"before":"a","action":{"type":"click","element_id":"toggle"},"after":"a"},
+    {"before":"a","action":{"type":"click","element_id":"toggle"},"after":"b"},
+    {"before":"b","action":{"type":"text","element_id":"name","value":"Example"},"after":"c"},
+    {"before":"c","action":{"type":"stop","element_id":0},"after":"c"}
+  ]
+}

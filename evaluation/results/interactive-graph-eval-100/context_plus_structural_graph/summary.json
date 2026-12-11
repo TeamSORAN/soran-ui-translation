@@ -1,0 +1,36 @@
+{
+  "n": 100,
+  "context_mean": 4.72,
+  "graph_mean": 4.53,
+  "structural_graph_mean": 4.74,
+  "score_distribution": {
+    "2": 2,
+    "3": 1,
+    "4": 18,
+    "5": 79
+  },
+  "vs_context_only": {
+    "improved": 7,
+    "tied": 86,
+    "declined": 7
+  },
+  "vs_graph_agent": {
+    "improved": 19,
+    "tied": 74,
+    "declined": 7
+  },
+  "identical_to_context": 55,
+  "transition_edge_counts": {
+    "route_navigation": 88,
+    "blocked_by_security_verification": 2,
+    "in_page_ui_state_change": 5,
+    "in_page_filter_or_anchor_change": 3,
+    "static_or_no_visible_change": 2
+  },
+  "score_origin": {
+    "shared": 68,
+    "new": 20,
+    "archived": 12
+  },
+  "avg_tokens_per_item": 8683.2
+}

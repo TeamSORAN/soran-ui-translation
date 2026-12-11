@@ -1,0 +1,20 @@
+{
+  "n": 100,
+  "graph_mean": 4.53,
+  "without_html_mean": 4.61,
+  "improved": 9,
+  "tied": 86,
+  "declined": 5,
+  "identical_to_graph": 69,
+  "score_distribution": {
+    "2": 3,
+    "3": 7,
+    "4": 16,
+    "5": 74
+  },
+  "score_origin": {
+    "archived": 71,
+    "new": 29
+  },
+  "final_translation_tokens": 239231
+}

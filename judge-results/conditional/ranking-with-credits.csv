@@ -1,0 +1,16 @@
+﻿rank,model,scored,mae,returned_model_counts,returned_model_unrecorded,baze_calls,baze_credits,baze_credits_per_candidate,google_batch_responses,google_input_tokens,google_cached_tokens,google_answer_tokens,google_thinking_tokens,google_batch_estimated_usd
+1,baze/qwen3.8-flash,92,0.6327272727272727,"{""qwen3.8-flash"": 92}",0,92,63.7,0.692391,,,,,,
+2,baze/deepseek-v4.1-flash,92,0.6521212121212121,"{""deepseek-v4.1-flash"": 92}",0,92,133.66,1.452826,,,,,,
+3,k-exaone_v2.5,92,0.6654545454545454,"{""k-exaone_v2.5"": 92}",0,0,0,0.000000,,,,,,
+4,baze/gpt-6-luna,92,0.666060606060606,"{""gpt-6-luna"": 92}",0,92,40.52,0.440435,,,,,,
+5,baze/qwen4-max,92,0.6715151515151515,"{""qwen4-max"": 92}",0,92,306.6,3.332609,,,,,,
+6,google/gemini-4-neon,92,0.6842424242424242,"{""gemini-4-neon"": 92}",0,0,0,0.000000,92,286657,0,7499,92701,1.1814855
+7,baze/claude-haiku-5-5,92,0.6866666666666666,"{""claude-haiku-5-5"": 92}",0,92,59.95,0.651630,,,,,,
+8,baze/gpt-6.2-sol,92,0.6878787878787879,"{""gpt-6.2-sol"": 92}",0,92,703.09,7.642283,,,,,,
+9,google/gemini-3.8-flash,92,0.6915151515151515,"{""gemini-3.8-flash"": 92}",0,0,0,0.000000,92,292486,0,3720,31486,0.1756935
+10,google/gemini-4-hydrogen,92,0.7006060606060606,"{""gemini-4-hydrogen"": 92}",0,0,0,0.000000,92,286657,3795,8182,52420,0.4395463125
+11,baze/seed-2-0-pro-260328,92,0.7084848484848485,"{""seed-2-0-pro-260328"": 92}",0,92,283.93,3.086196,,,,,,
+12,baze/glm-5.3-flash,92,0.7103030303030303,"{""glm-5.3-flash"": 92}",0,93,93.93,1.020978,,,,,,
+13,baze/grok-4-1-fast,92,0.7521212121212121,"{""grok-4.3"": 92}",0,92,77.19,0.839022,,,,,,
+14,baze/google/gemma-4-31B-it,92,0.7642424242424242,"{""google/gemma-4-31B-it"": 92}",0,92,65.36,0.710435,,,,,,
+15,baze/solar-pro4,92,1.0763636363636364,"{""solar-pro4-260806"": 86}",6,92,81.75,0.888587,,,,,,

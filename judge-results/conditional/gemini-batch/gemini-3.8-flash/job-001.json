@@ -1,0 +1,1942 @@
+{
+  "name": "batches/ezilpx0ft8041hmphz86dpeoya126vfanehb",
+  "source_hash": "9435b6e9684b977f2b6b5dc58f6b8d383ed3807e0c0054948736bebdab6201d5",
+  "display_name": "survey-gemini-3.8-flash-9435b6e968-1",
+  "candidates": [
+    "3-dc157ca064c6a5c0",
+    "3-eeff6b3a4a38277a",
+    "3-77647464a0a0aa81",
+    "4-0d6fd56497f65a50",
+    "4-5e0ba4b04e137ee7",
+    "4-29bd025f86491d13",
+    "4-d1dedc79c2b64ed2",
+    "4-602d133e91ab1e51",
+    "5-5eb36550b4cd74af",
+    "5-a1d6af756f6557e5",
+    "5-74bc74ff2c09aef6",
+    "6-9029df22e8c25d4a",
+    "6-169166768029e0ff",
+    "6-2948b78b7e4276f9",
+    "6-286d43f0f3cf915e",
+    "7-b5d87b0a7b5d6b82",
+    "7-0fa1ddd018f195b1",
+    "7-fd816c3fdbbceb09",
+    "7-f34a912837302476",
+    "8-66c785ce1f5d42b6",
+    "8-4cf7027a18893d8b",
+    "9-cec2f73bed1b865b",
+    "9-c899f136787978a6",
+    "9-b95cf8f15e48763a",
+    "10-63e45de15f675f1b",
+    "10-c7fad57f39a95b35",
+    "11-faa9671fe4a52a72",
+    "11-8407ff465223c37c",
+    "11-2fa46a9387e27679",
+    "11-f9905a19ec1a2125",
+    "12-7a85e45b947c44a9",
+    "12-5eef46afa943ba7b",
+    "12-5b782d7065502ffc",
+    "13-a67eff49634fccb3",
+    "13-cb837e10d5540dd9",
+    "13-69e9cd5544929cfc",
+    "15-738d1ad0d3166533",
+    "15-3041048a568bc297",
+    "15-37adf8d540c4a25c",
+    "15-f75116fd763c3824",
+    "16-d7468dbee478985d",
+    "16-97472eb0fd0d8070",
+    "16-7580dd4de50ebb63",
+    "17-bfdd0cb13d385596",
+    "17-c1ccf498b9d46c70",
+    "18-c2d73633aa284147",
+    "18-83dfe1ad4c7394c2",
+    "18-94d9c1bcfdff58b5",
+    "18-61d3dbeaff0be4fa",
+    "18-7aa726a1f3f8f663",
+    "19-ae067aa21fbc1fb6",
+    "19-969b1617b7e44917",
+    "19-d910a3ddaa4f0b08",
+    "19-e0903e66b3f00f24",
+    "20-6af1ccd930b1764e",
+    "20-cec59f764c7e8893",
+    "20-6bc024ba613a01b5",
+    "22-3cc1f372d2086037",
+    "22-dfc76879e2f5c3ea",
+    "22-b4ec4274b7799f1f",
+    "25-f325d935b0c23372",
+    "25-36363f5f367cf102",
+    "25-239050c383fb3df4",
+    "26-770eb9e292c17199",
+    "26-0e9a97ab6072e395",
+    "26-b8020e963ddfc1f1",
+    "26-610c65d84510bef5",
+    "27-c9ad11c380d55f4e",
+    "27-c4a2235f7f6d7c5e",
+    "27-7d5800749d47cecf",
+    "27-17f5ec701dd35b98",
+    "28-96a04cab07aa226e",
+    "28-7bb5dafed33fe787",
+    "29-53bf9898bc47c0e1",
+    "29-532d774d27219271",
+    "29-febaa823fff876dc",
+    "30-622796b8610fe30e",
+    "30-8cddfe6840ce9931",
+    "30-1bcffde46ecba03a",
+    "31-605b9178b6748898",
+    "31-ac2a58826d92e6ae",
+    "32-019addc731638169",
+    "32-091b9ef7bbe399ee",
+    "33-255a5cc2f95dea06",
+    "33-df3d04b99b92afc8",
+    "34-d0ab4116e9831f86",
+    "34-99639e469007f578",
+    "34-3906aa577b062703",
+    "35-d2caaddcac4e4c22",
+    "35-7dc34d3b33f3aec6",
+    "36-6ca8363c8567d414",
+    "36-30fac5b70bfa1c2f"
+  ],
+  "state": "BATCH_STATE_SUCCEEDED",
+  "answers": {
+    "3-dc157ca064c6a5c0": {
+      "score": 2,
+      "raw": "In the context of software project/repository management alongside Issues, Pull Requests, and Labels, \"Milestones\" refers to tracking goals and deadlines (standardly localized as \"마일스톤\"), not past achievements or outcomes (\"주요 성과\").\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 808,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 1044,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 808
+          }
+        ],
+        "thoughtsTokenCount": 181,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "3-eeff6b3a4a38277a": {
+      "score": 5,
+      "raw": "The candidate translation \"마일스톤\" is the standard and widely accepted terminology for \"Milestones\" in software development platforms (such as GitHub, GitLab, and Gitea). It fits the UI navigation context perfectly and sounds natural.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 808,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 984,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 808
+          }
+        ],
+        "thoughtsTokenCount": 123,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "3-77647464a0a0aa81": {
+      "score": 4,
+      "raw": "The translation \"주요 이정표\" conveys the meaning of \"Milestones\", but adding \"주요\" (major) is unnecessary and \"마일스톤\" is the established, standard term in software development platforms (e.g., GitHub, Gitea). Therefore, the expression is somewhat awkward in this UI context.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 809,
+        "candidatesTokenCount": 73,
+        "totalTokenCount": 1239,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 809
+          }
+        ],
+        "thoughtsTokenCount": 357,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-0d6fd56497f65a50": {
+      "score": 5,
+      "raw": "The English source \"Slim\" refers to a minimalist/compact viewing mode for the code snippet, as evidenced by navigating to `/7oYc/slim` where all peripheral UI elements are removed. The transliteration \"슬림\" is standard and naturally understood in software and web UI contexts for this display mode.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 1380,
+        "candidatesTokenCount": 68,
+        "totalTokenCount": 1839,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1380
+          }
+        ],
+        "thoughtsTokenCount": 391,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-5e0ba4b04e137ee7": {
+      "score": 5,
+      "raw": "The translation \"간략 보기\" accurately reflects the function of switching to a simplified, stripped-down view of the snippet (as shown by navigating to `/slim` and removing extraneous UI elements) and is natural in Korean web contexts.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 1381,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 1619,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1381
+          }
+        ],
+        "thoughtsTokenCount": 186,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-29bd025f86491d13": {
+      "score": 5,
+      "raw": "The button navigates to a minimalist view (`/slim`) that strips away all surrounding navigation bars, buttons, and metadata, showing only the snippet content itself. \"간소화 보기\" accurately and naturally conveys this function in a web context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 1382,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 1611,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1382
+          }
+        ],
+        "thoughtsTokenCount": 175,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-d1dedc79c2b64ed2": {
+      "score": 2,
+      "raw": "The link \"Slim\" refers to a stripped-down, simplified view mode of the snippet (as seen by navigating to `/slim` which hides all UI controls and shows only the content). Translating it as \"아주 적은\" mistranslates the word as \"scant/very little\" (e.g., as in \"slim chance\"), which is completely incorrect for this UI view mode.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 1382,
+        "candidatesTokenCount": 88,
+        "totalTokenCount": 1718,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1382
+          }
+        ],
+        "thoughtsTokenCount": 248,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "4-602d133e91ab1e51": {
+      "score": 5,
+      "raw": "Clicking \"Slim\" switches the view to a stripped-down, minimal version of the snippet page without navigation and headers. \"간략히 보기\" accurately and naturally conveys this viewing mode in Korean.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 1382,
+        "candidatesTokenCount": 46,
+        "totalTokenCount": 1580,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1382
+          }
+        ],
+        "thoughtsTokenCount": 152,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "5-5eb36550b4cd74af": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 446,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 680,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 446
+          }
+        ],
+        "thoughtsTokenCount": 230,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "5-a1d6af756f6557e5": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 447,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 648,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 447
+          }
+        ],
+        "thoughtsTokenCount": 197,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "5-74bc74ff2c09aef6": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 449,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 689,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 449
+          }
+        ],
+        "thoughtsTokenCount": 236,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-9029df22e8c25d4a": {
+      "score": 2,
+      "raw": "The candidate translation \"출처 표시\" refers to copyright or source citation attribution (such as in Creative Commons licensing), whereas in web analytics and marketing, \"Attribution\" refers to conversion attribution modeling (\"기여\" or \"기여 분석\"). Therefore, the meaning is incorrect for this context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3261,
+        "candidatesTokenCount": 64,
+        "totalTokenCount": 3574,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3261
+          }
+        ],
+        "thoughtsTokenCount": 249,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-169166768029e0ff": {
+      "score": 5,
+      "raw": "In web analytics and marketing, \"Attribution\" refers to conversion attribution modeling (as evidenced by the \"Model: First click\" and conversion step options in the post-click DOM), and \"기여도\" (or \"기여\") is the standard, accurate Korean industry translation.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3261,
+        "candidatesTokenCount": 63,
+        "totalTokenCount": 3479,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3261
+          }
+        ],
+        "thoughtsTokenCount": 155,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-2948b78b7e4276f9": {
+      "score": 5,
+      "raw": "The translation '기여도 분석' accurately reflects the purpose of the marketing attribution feature revealed upon navigation (e.g., 'Model', 'First click', 'Conversion step') and is a natural, standard term in Korean analytics UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3262,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 3544,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3262
+          }
+        ],
+        "thoughtsTokenCount": 229,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "6-286d43f0f3cf915e": {
+      "score": 2,
+      "raw": "The English term \"Attribution\" refers to marketing attribution (기여/기여 분석) as evidenced by the post-click page controls like attribution \"Model\" (First click) and \"Conversion step\", but \"속성\" translates to \"attribute\" (property/characteristic), which is an incorrect translation in this analytics context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3260,
+        "candidatesTokenCount": 72,
+        "totalTokenCount": 3508,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3260
+          }
+        ],
+        "thoughtsTokenCount": 176,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-b5d87b0a7b5d6b82": {
+      "score": 2,
+      "raw": "In the context of a web analytics tool (under the \"Behavior\" category alongside Goals, Funnels, and Retention), \"Journeys\" refers to user navigation paths (여정 / 사용자 여정), not literal travel or a trip (\"여행\"). Therefore, the translation is incorrect.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 13034,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 13216,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13034
+          }
+        ],
+        "thoughtsTokenCount": 120,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-0fa1ddd018f195b1": {
+      "score": 5,
+      "raw": "In web analytics (such as Umami, GA, or Amplitude), \"Journeys\" refers to user journeys under the behavior section, for which \"여정\" is the standard and natural Korean UI localization.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 13035,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 13294,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13035
+          }
+        ],
+        "thoughtsTokenCount": 212,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-fd816c3fdbbceb09": {
+      "score": 5,
+      "raw": "The translation \"사용자 여정\" accurately and naturally conveys the meaning of \"Journeys\" within the analytics navigation menu (under the \"Behavior\" category), representing the path users take through the site.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 13037,
+        "candidatesTokenCount": 46,
+        "totalTokenCount": 13337,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13037
+          }
+        ],
+        "thoughtsTokenCount": 254,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "7-f34a912837302476": {
+      "score": 5,
+      "raw": "\"Journeys\" refers to the paths and sequences users take on the website under the Behavior category, and \"방문 경로\" accurately and naturally conveys this meaning in Korean analytics UI terminology.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 13036,
+        "candidatesTokenCount": 43,
+        "totalTokenCount": 13475,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13036
+          }
+        ],
+        "thoughtsTokenCount": 396,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "8-66c785ce1f5d42b6": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 657,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 824,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 657
+          }
+        ],
+        "thoughtsTokenCount": 163,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "8-4cf7027a18893d8b": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 658,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 892,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 658
+          }
+        ],
+        "thoughtsTokenCount": 230,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "9-cec2f73bed1b865b": {
+      "score": 4,
+      "raw": "In Git repository platforms like Gitea and GitHub, \"Watchers\" refers to users subscribing to or following repository notifications. While \"감시자들\" conveys the general sense of watching/monitoring, translating \"Watch\" into \"감시\" (surveillance/monitoring) along with the plural suffix \"-들\" sounds awkward and unnatural in a software UI context where terms like '주시자' or '구독자' are typically used.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 10344,
+        "candidatesTokenCount": 94,
+        "totalTokenCount": 11087,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10344
+          }
+        ],
+        "thoughtsTokenCount": 649,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "9-c899f136787978a6": {
+      "score": 5,
+      "raw": "The Korean translation \"구독자\" accurately and naturally represents \"Watchers\" in the context of code repository platforms (such as Gitea and GitHub), referring to users subscribed to repository notifications and updates.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 10343,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 10924,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10343
+          }
+        ],
+        "thoughtsTokenCount": 534,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "9-b95cf8f15e48763a": {
+      "score": 5,
+      "raw": "The translation \"알림 구독자\" (notification subscribers/watchers) accurately and naturally reflects the function of users who watch the repository to receive notifications, matching the list of watching users displayed on the post-click page.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 10344,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 10728,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10344
+          }
+        ],
+        "thoughtsTokenCount": 334,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "10-63e45de15f675f1b": {
+      "score": 4,
+      "raw": "In software development platforms like Gitea, \"Issues\" refers to the repository's issue tracking system (tasks, bugs, discussions), which is standardly localized as \"이슈\". While \"문제점\" conveys the general notion of problems/bugs, it is overly literal and awkward in this developer UI context.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 2758,
+        "candidatesTokenCount": 69,
+        "totalTokenCount": 3511,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2758
+          }
+        ],
+        "thoughtsTokenCount": 684,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "10-c7fad57f39a95b35": {
+      "score": 5,
+      "raw": "The translation '이슈' is the standard and natural Korean localization for repository \"Issues\" (issue tracker) tabs across Git hosting platforms like Gitea and GitHub.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 2758,
+        "candidatesTokenCount": 39,
+        "totalTokenCount": 2982,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2758
+          }
+        ],
+        "thoughtsTokenCount": 185,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-faa9671fe4a52a72": {
+      "score": 2,
+      "raw": "The target string \"Outfit\" refers to a font family name under the Font selection menu (as shown by options like IBM Plex Sans and Source Serif), but it was mistranslated as \"의상\" (clothing/apparel).\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3356,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 3579,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3356
+          }
+        ],
+        "thoughtsTokenCount": 171,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-8407ff465223c37c": {
+      "score": 4,
+      "raw": "\"Outfit\" refers to the proper name of a font family (alongside IBM Plex Sans, Source Serif, etc.). While transliterating it phonetically as \"아웃핏\" conveys the name, font names in design and document tools are standardly kept untranslated in English to prevent confusion, making this expression somewhat awkward in context.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3357,
+        "candidatesTokenCount": 74,
+        "totalTokenCount": 4056,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3357
+          }
+        ],
+        "thoughtsTokenCount": 625,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-2fa46a9387e27679": {
+      "score": 5,
+      "raw": "The target string \"Outfit\" is the proper name of a font family (typeface), as shown by the font selection dialog opened upon clicking. Keeping font names in their original English form in Korean web UI is standard and natural.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3355,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 3548,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3355
+          }
+        ],
+        "thoughtsTokenCount": 143,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "11-f9905a19ec1a2125": {
+      "score": 2,
+      "raw": "The source string \"Outfit\" is the proper name of a font family (alongside \"IBM Plex Sans\", \"Source Serif\", etc.), but it was mistranslated as a common noun meaning attire (\"차림새\").\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3357,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 3631,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3357
+          }
+        ],
+        "thoughtsTokenCount": 224,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "12-7a85e45b947c44a9": {
+      "score": 4,
+      "raw": "The button opens a color picker to customize the invoice's accent color (with swatches like Indigo, Slate, Teal, etc.). Translating \"Accent\" simply as \"악센트\" conveys the meaning, but without \"색\" or \"컬러\" (e.g., 강조색, 포인트 색상, 악센트 색상), it sounds slightly awkward and ambiguous in a Korean UI context.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3787,
+        "candidatesTokenCount": 88,
+        "totalTokenCount": 4382,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3787
+          }
+        ],
+        "thoughtsTokenCount": 507,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "12-5eef46afa943ba7b": {
+      "score": 5,
+      "raw": "Clicking \"Accent\" opens a color picker dialog with various color swatches (Indigo, Slate, Teal, etc.) to set the invoice's accent color. \"강조 색상\" accurately and naturally captures this function in Korean web UI contexts.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3788,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 4118,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3788
+          }
+        ],
+        "thoughtsTokenCount": 274,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "12-5b782d7065502ffc": {
+      "score": 4,
+      "raw": "The target string \"Accent\" functions as a button to select an accent color (e.g., Indigo, Slate, Teal) for the invoice template. Translating it as \"강조\" alone can be ambiguous and sounds like generic \"emphasis\" rather than an accent color setting (e.g., \"강조색\" or \"포인트 색상\"), making it slightly awkward.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3786,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 4402,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3786
+          }
+        ],
+        "thoughtsTokenCount": 533,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "13-a67eff49634fccb3": {
+      "score": 2,
+      "raw": "The translation \"암호화폐\" (cryptocurrency) is incorrect in this context. Based on the tools listed under this category (Hash text, Bcrypt, Encrypt / decrypt, HMAC, RSA key pair generator, etc.), \"Crypto\" refers to \"Cryptography\" (암호 / 암호화 기술), not cryptocurrency.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 454,
+        "candidatesTokenCount": 72,
+        "totalTokenCount": 784,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 454
+          }
+        ],
+        "thoughtsTokenCount": 258,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "13-cb837e10d5540dd9": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 453,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 647,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 453
+          }
+        ],
+        "thoughtsTokenCount": 190,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "13-69e9cd5544929cfc": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 454,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 775,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 454
+          }
+        ],
+        "thoughtsTokenCount": 317,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-738d1ad0d3166533": {
+      "score": 2,
+      "raw": "The target string \"Sponsor\" in the navigation bar functions as a call-to-action/section to support the project (\"Sponsor Lucide\", \"Become a sponsor\"), which should be translated as \"후원\" or \"후원하기\". Translating it as \"후원사\" (Sponsors/Sponsor companies) incorrectly alters the meaning into a directory of sponsors.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 6064,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 6668,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6064
+          }
+        ],
+        "thoughtsTokenCount": 521,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-3041048a568bc297": {
+      "score": 5,
+      "raw": "The translation '후원하기' accurately conveys the purpose of the navigation link, which leads to Lucide's sponsorship and donation page, and is completely natural in Korean web navigation contexts.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 6064,
+        "candidatesTokenCount": 43,
+        "totalTokenCount": 6289,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6064
+          }
+        ],
+        "thoughtsTokenCount": 182,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-37adf8d540c4a25c": {
+      "score": 4,
+      "raw": "The link navigates to a page for donating and supporting the open-source project (\"Sponsor Lucide\"). Translating \"Sponsor\" as the person/noun \"스폰서\" conveys the general concept, but using \"후원\" or \"후원하기\" is much more natural and standard for navigation links in Korean web UI.\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 6064,
+        "candidatesTokenCount": 74,
+        "totalTokenCount": 6757,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6064
+          }
+        ],
+        "thoughtsTokenCount": 619,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "15-f75116fd763c3824": {
+      "score": 2,
+      "raw": "The target element is a navigation link to a page for sponsoring the Lucide project (\"Sponsor Lucide\", \"Become a sponsor\"), where \"Sponsor\" acts as a verb/action meaning \"후원\" or \"후원하기\". Translating it as \"후원자\" (the person/entity who sponsors) misinterprets the grammatical role and meaning of the link.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 6064,
+        "candidatesTokenCount": 83,
+        "totalTokenCount": 6764,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6064
+          }
+        ],
+        "thoughtsTokenCount": 617,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "16-d7468dbee478985d": {
+      "score": 2,
+      "raw": "An evaluation of the translation based on the criteria:\n\n- Context: The page is an icon detail page (evidenced by \"Copy SVG\", \"Copy JSX\", tags like diagram, graph, analytics). \n- In this context, `chart-column` refers to a \"column chart\" (vertical bar chart icon, contrasting with horizontal `chart-bar`).\n- \"차트 열\" is a literal word-for-word translation that incorrectly treats \"열\" (column) as the head noun, meaning \"a column/row of a chart\" rather than a column chart (\"세로 막대 차트\"). Thus, the meaning is conveyed incorrectly.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 610,
+        "candidatesTokenCount": 141,
+        "totalTokenCount": 1722,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 610
+          }
+        ],
+        "thoughtsTokenCount": 971,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "16-97472eb0fd0d8070": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 614,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 996,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 614
+          }
+        ],
+        "thoughtsTokenCount": 378,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "16-7580dd4de50ebb63": {
+      "score": 5,
+      "raw": "Meaning is correct and the korean expression sounds natural in the web context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 613,
+        "candidatesTokenCount": 19,
+        "totalTokenCount": 961,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 613
+          }
+        ],
+        "thoughtsTokenCount": 329,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "17-bfdd0cb13d385596": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 609,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1051,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 609
+          }
+        ],
+        "thoughtsTokenCount": 438,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "17-c1ccf498b9d46c70": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 610,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1058,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 610
+          }
+        ],
+        "thoughtsTokenCount": 444,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-c2d73633aa284147": {
+      "score": 4,
+      "raw": "score: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 627,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1483,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 627
+          }
+        ],
+        "thoughtsTokenCount": 852,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-83dfe1ad4c7394c2": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 627,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1090,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 627
+          }
+        ],
+        "thoughtsTokenCount": 459,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-94d9c1bcfdff58b5": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 627,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 930,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 627
+          }
+        ],
+        "thoughtsTokenCount": 299,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-61d3dbeaff0be4fa": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 627,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1378,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 627
+          }
+        ],
+        "thoughtsTokenCount": 747,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "18-7aa726a1f3f8f663": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 627,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 849,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 627
+          }
+        ],
+        "thoughtsTokenCount": 218,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-ae067aa21fbc1fb6": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 614,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1709,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 614
+          }
+        ],
+        "thoughtsTokenCount": 1091,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-969b1617b7e44917": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 614,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 920,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 614
+          }
+        ],
+        "thoughtsTokenCount": 302,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-d910a3ddaa4f0b08": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 615,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1537,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 615
+          }
+        ],
+        "thoughtsTokenCount": 918,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "19-e0903e66b3f00f24": {
+      "score": 4,
+      "raw": "score: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 615,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1301,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 615
+          }
+        ],
+        "thoughtsTokenCount": 682,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "20-6af1ccd930b1764e": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 618,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 866,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 618
+          }
+        ],
+        "thoughtsTokenCount": 244,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "20-cec59f764c7e8893": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 620,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1227,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 620
+          }
+        ],
+        "thoughtsTokenCount": 603,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "20-6bc024ba613a01b5": {
+      "score": 4,
+      "raw": "score: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 620,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1060,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 620
+          }
+        ],
+        "thoughtsTokenCount": 436,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "22-3cc1f372d2086037": {
+      "score": 2,
+      "raw": "The context shows a calendar header displaying the days of the week (\"Sunday\", \"Sun\", \"Monday\", \"Mon\", etc.). Therefore, \"Sun\" is an abbreviation for \"Sunday\" (which should be translated as \"일\" or \"일요일\"). Translating it as \"태양\" (the astronomical Sun) is incorrect.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 645,
+        "candidatesTokenCount": 73,
+        "totalTokenCount": 966,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 645
+          }
+        ],
+        "thoughtsTokenCount": 248,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "22-dfc76879e2f5c3ea": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 644,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 828,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 644
+          }
+        ],
+        "thoughtsTokenCount": 180,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "22-b4ec4274b7799f1f": {
+      "score": 2,
+      "raw": "The translation \"해\" mistakenly translates \"Sun\" as the celestial body (the sun) instead of an abbreviation for Sunday (\"일\" or \"일요일\") in the context of a calendar. Therefore, the meaning is incorrect.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 644,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 864,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 644
+          }
+        ],
+        "thoughtsTokenCount": 169,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "25-f325d935b0c23372": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 709,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1070,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 709
+          }
+        ],
+        "thoughtsTokenCount": 357,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "25-36363f5f367cf102": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 712,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 712
+          }
+        ],
+        "thoughtsTokenCount": 149,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "25-239050c383fb3df4": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 710,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1036,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 710
+          }
+        ],
+        "thoughtsTokenCount": 322,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-770eb9e292c17199": {
+      "score": 2,
+      "raw": "In the context of an audio waveform library (wavesurfer.js), \"Regions\" refers to time intervals/ranges (구간/영역) or the specific plugin name, not geographic locations (\"지역\"). Therefore, the translation is incorrect.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 5128,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 5423,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5128
+          }
+        ],
+        "thoughtsTokenCount": 240,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-0e9a97ab6072e395": {
+      "score": 5,
+      "raw": "The translation \"영역\" accurately represents the audio waveform regions demonstrated in the plugin example and fits naturally within the Korean navigation menu.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 5129,
+        "candidatesTokenCount": 31,
+        "totalTokenCount": 5282,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5129
+          }
+        ],
+        "thoughtsTokenCount": 122,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-b8020e963ddfc1f1": {
+      "score": 5,
+      "raw": "In the context of the audio waveform player library (wavesurfer.js), the \"Regions\" plugin allows users to select and highlight specific time ranges/intervals on the waveform. Translating \"Regions\" to \"구간\" accurately and naturally captures this functionality in Korean.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 5129,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 5428,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5129
+          }
+        ],
+        "thoughtsTokenCount": 239,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "26-610c65d84510bef5": {
+      "score": 5,
+      "raw": "The target string \"Regions\" is the official name of a plugin module (`RegionsPlugin`) under the \"Plugins\" section of the library's documentation and code examples. Leaving the technical plugin/module name in English is standard and natural in developer documentation contexts.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 5128,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 5610,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5128
+          }
+        ],
+        "thoughtsTokenCount": 425,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-c9ad11c380d55f4e": {
+      "score": 4,
+      "raw": "score: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 495,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 1541,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 495
+          }
+        ],
+        "thoughtsTokenCount": 1042,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-c4a2235f7f6d7c5e": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 495,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 681,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 495
+          }
+        ],
+        "thoughtsTokenCount": 182,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-7d5800749d47cecf": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 495,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 715,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 495
+          }
+        ],
+        "thoughtsTokenCount": 216,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "27-17f5ec701dd35b98": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 494,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 673,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 494
+          }
+        ],
+        "thoughtsTokenCount": 175,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "28-96a04cab07aa226e": {
+      "score": 2,
+      "raw": "The target button is located within the \"WORK EXPERIENCE\" section of a resume builder, where clicking it adds a new past work experience entry (Company, Job Title, Date, Description). Translating \"Add Job\" as \"채용 공고 추가\" (Add Job Posting/Recruitment Announcement) completely misinterprets the context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4296,
+        "candidatesTokenCount": 72,
+        "totalTokenCount": 4633,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4296
+          }
+        ],
+        "thoughtsTokenCount": 265,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "28-7bb5dafed33fe787": {
+      "score": 5,
+      "raw": "The target string \"Add Job\" is a button located within the \"WORK EXPERIENCE\" section that adds a new employment/work experience entry. \"경력 추가\" accurately conveys this action and is standard, natural terminology for Korean resume builders.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4294,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 4544,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4294
+          }
+        ],
+        "thoughtsTokenCount": 197,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "29-53bf9898bc47c0e1": {
+      "score": 2,
+      "raw": "In this context, \"Letter\" refers to the US Letter paper/document size (alongside \"A4\"), but the candidate translation \"편지\" mistranslates it as personal correspondence (mail), which is completely incorrect.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4804,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 5059,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4804
+          }
+        ],
+        "thoughtsTokenCount": 203,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "29-532d774d27219271": {
+      "score": 5,
+      "raw": "The target string \"Letter\" under \"Document Size\" refers to the North American paper format (US Letter), and translating it as \"레터 용지\" accurately and naturally conveys this meaning in the context of document size settings.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4806,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 5089,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4806
+          }
+        ],
+        "thoughtsTokenCount": 232,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "29-febaa823fff876dc": {
+      "score": 5,
+      "raw": "The target string \"Letter\" refers to the US Letter paper size under \"Document Size\", and \"레터\" is a standard and accurate Korean localization widely used in word processors and print settings.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4804,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 5225,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4804
+          }
+        ],
+        "thoughtsTokenCount": 377,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "30-622796b8610fe30e": {
+      "score": 2,
+      "raw": "The target string \"Autoscale\" refers to automatically adjusting the display scale/zoom level to fit the viewport (e.g., \"자동 맞춤\" or \"자동 배율\"). Translating it as \"자동 확장\" (auto-expand) mistranslates \"scale\" as \"expand\", giving the misleading impression that content or sections are being expanded rather than scaled.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3539,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 4471,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3539
+          }
+        ],
+        "thoughtsTokenCount": 851,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "30-8cddfe6840ce9931": {
+      "score": 5,
+      "raw": "\"자동 크기 조정\" accurately translates \"Autoscale\", which is used alongside the zoom percentage slider to automatically scale the preview document. The phrasing is natural and standard in Korean web/software UI.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3541,
+        "candidatesTokenCount": 45,
+        "totalTokenCount": 3726,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3541
+          }
+        ],
+        "thoughtsTokenCount": 140,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "30-1bcffde46ecba03a": {
+      "score": 5,
+      "raw": "The UI element is a checkbox setting alongside the zoom controls (slider, percentage) for the resume preview. Translating \"Autoscale\" to \"화면에 맞춤\" (Fit to screen) accurately and naturally describes its function of automatically scaling the document preview to fit the display area.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 3541,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 3853,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3541
+          }
+        ],
+        "thoughtsTokenCount": 250,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "31-605b9178b6748898": {
+      "score": 2,
+      "raw": "The target string \"Run\" functions as a button to execute and render the code in the Vega editor, but \"달리다\" translates it in the physical sense of running instead of code execution (\"실행\"). Therefore, the meaning is completely incorrect in this context.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 1689,
+        "candidatesTokenCount": 59,
+        "totalTokenCount": 1939,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1689
+          }
+        ],
+        "thoughtsTokenCount": 191,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "31-ac2a58826d92e6ae": {
+      "score": 5,
+      "raw": "The target string \"Run\" is a button in the Vega code editor that executes the code and renders the chart, making \"실행\" the standard and entirely natural Korean translation.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 1688,
+        "candidatesTokenCount": 41,
+        "totalTokenCount": 1855,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1688
+          }
+        ],
+        "thoughtsTokenCount": 126,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "32-019addc731638169": {
+      "score": 2,
+      "raw": "The menu item \"Borders\" in this image editor opens a dialog to add an image border with color and size settings, meaning it should be translated as '테두리', whereas \"국경\" refers to a national boundary.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4376,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 4556,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4376
+          }
+        ],
+        "thoughtsTokenCount": 128,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "32-091b9ef7bbe399ee": {
+      "score": 5,
+      "raw": "The translation \"테두리\" is the standard and natural Korean term for image borders in graphics editors, accurately reflecting the function of configuring border color and size shown in the post-click dialog.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4377,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 4576,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4377
+          }
+        ],
+        "thoughtsTokenCount": 155,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "33-255a5cc2f95dea06": {
+      "score": 2,
+      "raw": "In the context of the editor toolbar alongside \"UPPERCASE\" and \"lowercase\", the function of \"Capitalize\" is to convert the initial letter of each word to uppercase (e.g., `apple` → `Apple`). Translating this as \"대문자로 쓰다\" (write in capital letters) fails to convey that only the first letter is capitalized, causes direct confusion with \"UPPERCASE\", and uses an inappropriate conversational/dictionary verb phrase for a UI button.\n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 11440,
+        "candidatesTokenCount": 103,
+        "totalTokenCount": 12305,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 11440
+          }
+        ],
+        "thoughtsTokenCount": 762,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "33-df3d04b99b92afc8": {
+      "score": 5,
+      "raw": "The post-click DOM changes show that clicking \"Capitalize\" transforms the first letter of each word to uppercase (e.g., \"item\" to \"Item\", \"apple\" to \"Apple\"). \"첫 글자를 대문자로\" accurately describes this function and is a standard, natural localization for text case manipulation buttons.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 11441,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 11689,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 11441
+          }
+        ],
+        "thoughtsTokenCount": 177,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "34-d0ab4116e9831f86": {
+      "score": 2,
+      "raw": "The English word \"Train\" here refers to training or practicing battles against a CPU opponent (e.g., \"Training Battle\"), but it was mistranslated as \"기차\" (a railway train/locomotive). \n\nscore: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4435,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 4702,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4435
+          }
+        ],
+        "thoughtsTokenCount": 216,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "34-99639e469007f578": {
+      "score": 5,
+      "raw": "The Korean translation \"훈련\" accurately conveys the meaning of \"Train\" as a navigation item leading to the AI training battle simulation page, fitting naturally within the gaming UI context.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4434,
+        "candidatesTokenCount": 40,
+        "totalTokenCount": 4595,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4434
+          }
+        ],
+        "thoughtsTokenCount": 121,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "34-3906aa577b062703": {
+      "score": 5,
+      "raw": "The Korean translation '연습' accurately reflects the interactive function of navigating to the CPU training battle feature (\"Training Battle\") and fits naturally as a navigation menu label.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4435,
+        "candidatesTokenCount": 38,
+        "totalTokenCount": 4666,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4435
+          }
+        ],
+        "thoughtsTokenCount": 193,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "35-d2caaddcac4e4c22": {
+      "score": 4,
+      "raw": "\"Flag Maker\" refers to a tool/generator for creating custom flags (\"Make Your Own Flag\"), but translating \"Maker\" as \"제작자\" awkwardly refers to a person/creator rather than a feature or tool (such as \"깃발 만들기\" or \"깃발 생성기\").\n\nscore: 4",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4016,
+        "candidatesTokenCount": 64,
+        "totalTokenCount": 4765,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4016
+          }
+        ],
+        "thoughtsTokenCount": 685,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "35-7dc34d3b33f3aec6": {
+      "score": 5,
+      "raw": "The translation \"깃발 만들기\" accurately describes the tool for designing custom flags (\"Make Your Own Flag\") and sounds completely natural in a web service menu.\n\nscore: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 4015,
+        "candidatesTokenCount": 36,
+        "totalTokenCount": 4199,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4015
+          }
+        ],
+        "thoughtsTokenCount": 148,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "36-6ca8363c8567d414": {
+      "score": 2,
+      "raw": "score: 2",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 663,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 907,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 663
+          }
+        ],
+        "thoughtsTokenCount": 240,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    "36-30fac5b70bfa1c2f": {
+      "score": 5,
+      "raw": "score: 5",
+      "finish": "STOP",
+      "model": "gemini-3.8-flash",
+      "usage": {
+        "promptTokenCount": 663,
+        "candidatesTokenCount": 4,
+        "totalTokenCount": 792,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 663
+          }
+        ],
+        "thoughtsTokenCount": 125,
+        "serviceTier": "standard"
+      },
+      "error": null
+    }
+  }
+}

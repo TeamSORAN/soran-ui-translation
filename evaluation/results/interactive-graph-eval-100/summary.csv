@@ -1,0 +1,5 @@
+﻿method,n,mean,score_1,score_2,score_3,score_4,score_5,tokens_per_item
+source_only,100,4.37,0,11,0,30,59,69.56
+html_qa,100,4.39,0,12,2,21,65,270.81
+judge_context_only,100,4.72,0,2,3,16,79,8002.98
+graph_agent,100,4.53,0,5,8,16,71,103022.68

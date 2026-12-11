@@ -1,0 +1,101 @@
+﻿id,source,graph_translation,without_observations_translation,translation_tokens
+eval-001,Media,언론 문의,언론 문의,612
+eval-002,Verify,정품 확인,정품 확인,631
+eval-003,Tables,테이블,테이블,625
+eval-004,Cancel Contract,계약 철회,계약 철회,614
+eval-005,mini,미니 PC,미니 PC,614
+eval-006,Press,언론 자료,언론홍보,624
+eval-007,Belief,신념,신념,739
+eval-008,Replies,답글 수,답글 수,626
+eval-009,Acknowledgements,오픈 소스 감사의 말,감사의 말,646
+eval-010,Advocacy,파이썬 보급 활동,홍보 활동,661
+eval-011,Drugs,약물,약물,673
+eval-012,Active,최근 댓글순,최근 댓글순,585
+eval-013,Feedback,피드백,피드백,624
+eval-014,Licensing,콘텐츠 사용 허가,콘텐츠 사용 허가,638
+eval-015,Listing,부동산 매물,목록,649
+eval-016,CERN Alumni,CERN 퇴직·전직 구성원 네트워크,CERN 동문 네트워크,620
+eval-017,MusicBrainz Summits,MusicBrainz 서밋,MusicBrainz 서밋 목록,622
+eval-018,No-Fear Act,차별 금지 및 내부고발자 보호법(No FEAR Act),연방 직원 차별 금지 및 내부고발자 보호법(No FEAR Act),654
+eval-019,Entrepreneurship,창업,창업,560
+eval-020,donations,후원금,후원금,598
+eval-021,Skill,순발력 게임,스킬 게임,615
+eval-022,Physical games,테이블톱 게임,테이블톱 게임,631
+eval-023,MORE OPTIONS,세부 설정,옵션 더 보기,607
+eval-024,GOTY WATCH,올해의 게임 특집,올해의 게임 특집,653
+eval-025,Paginated Reports,보고서 목록 페이지 나누기,게임 보고서 페이지 나누기,605
+eval-026,Press,뉴스룸,뉴스룸,602
+eval-027,Copy us,콘텐츠 재사용 안내,콘텐츠 재사용 안내,700
+eval-028,Inactivity policy,장기 미활동 정책,비활동 정책,757
+eval-029,GATE,GATE 시험 대비,GATE 시험 대비,659
+eval-030,Connect,커뮤니티,커뮤니티,630
+eval-031,CheckUser,사용자 검사,사용자 검사,693
+eval-032,Past,종료된 임무,종료됨,601
+eval-033,Leukoplakia,구강 백반증,백반증,663
+eval-034,BUILDING TOOLS,명령줄 도구 만들기,명령줄 도구 만들기,589
+eval-035,Design,설계,설계,640
+eval-036,Turtle Shapes,터틀로 도형 그리기,터틀로 도형 그리기,605
+eval-037,Ageing,고령화,고령화,600
+eval-038,REPRINTS,콘텐츠 재사용 안내,콘텐츠 재사용 안내,616
+eval-039,Latest,최신 소식,최신 소식,670
+eval-040,Contribute,보도자료 제출 안내,보도자료 제출 안내,569
+eval-041,Story Archive,기사 모아보기,기사 아카이브,614
+eval-042,Space,스페이스,스페이스,589
+eval-043,Watch,영상 보기,영상 보기,631
+eval-044,Open,메뉴 열기,메뉴 열기,578
+eval-045,Rate Limits,요청 빈도 제한,요청 빈도 제한,550
+eval-046,Data Protection,데이터 보호,개인정보 보호,625
+eval-047,Flattened index,통합 색인,평탄화된 색인,633
+eval-048,Availability,지원 국가,지원 국가,633
+eval-049,Customers,고객 사례,고객 사례,608
+eval-050,BAKE!,실행!,실행!,548
+eval-051,Pinned,고정된 항목,고정된 항목,613
+eval-052,Size,용량,크기,647
+eval-053,people,기여자 소개,프로젝트 참여자,605
+eval-054,Press,언론 홍보,언론 보도,572
+eval-055,Press Room,언론 안내,프레스룸,611
+eval-056,Tours,투어,투어 상품,631
+eval-057,Natural Highs,미국 각 주의 최고점,공원에서 만나는 주별 최고봉,649
+eval-058,TV,TV 프로그램,TV 방송,619
+eval-059,Climate Smart,기후 친화적 여행,기후 친화적 여행,619
+eval-060,Autumn Equinox,추분의 날,추분의 날,734
+eval-061,Mass Payments,일괄 송금,대량 송금,639
+eval-062,Sellers,판매자,판매자 찾기,643
+eval-063,Integrated lighting,빌트인 조명,빌트인 조명,605
+eval-064,Utilities,유용한 자료,프로젝트 도구,691
+eval-065,Professional,직무,전문 직종,614
+eval-066,Watch,동영상,동영상,621
+eval-067,Geography,지역별 데이터,지역별 데이터,601
+eval-068,Partnerships,파트너십,협력 관계,617
+eval-069,supporters,후원 기관,후원 단체,556
+eval-070,Commercial Crew,상업 유인 우주비행,민간 유인 우주비행,598
+eval-071,Cyclospora,사이클로스포라 감염증,사이클로스포라 감염증,653
+eval-072,Security Disclosures,보안 취약점 공개,보안 취약점 신고 및 공개,623
+eval-073,HTML Semantics,HTML 시맨틱 요소,HTML 시맨틱 요소,590
+eval-074,Malnutrition,영양 불균형,영양불량,606
+eval-075,STAFF DIRECTORY,직원 소개,직원 명단,614
+eval-076,Advertise,광고 안내,광고 안내,574
+eval-077,Build,개발,개발,594
+eval-078,Stargazing,천체 관측,밤하늘 관측,634
+eval-079,Shopping Holiday,연말 선물 가이드,연말 선물 가이드,642
+eval-080,Press kit,미디어 키트,미디어 키트,637
+eval-081,Custom lookups,사용자 정의 룩업,사용자 정의 조회,637
+eval-082,Flexible acquiring,유연한 결제 처리,유연한 결제 매입,632
+eval-083,Cite us!,scikit-learn 인용 방법,scikit-learn을 인용해 주세요!,610
+eval-084,DPA,데이터 처리 부속 계약서,데이터 처리 부속 계약,622
+eval-085,Travel Alerts,여행 주의보,여행 안전 알림,634
+eval-086,Fees,입장료,입장료,584
+eval-087,Seasons Calculator,계절 계산기,춘분·하지·추분·동지 계산기,621
+eval-088,Materialism,유물론,물질주의,676
+eval-089,Institutions,국제기구,국제기구,595
+eval-090,SQL Default,SQL 기본값(DEFAULT),SQL 기본값,583
+eval-091,Snakebite envenoming,뱀 물림에 의한 중독,뱀 물림으로 인한 중독,624
+eval-092,Staff,편집진,편집진,572
+eval-093,Older,이전 설문,이전 설문,644
+eval-094,licensing,라이선스 안내,라이선스 안내,636
+eval-095,Spellings,영어 철자 지침,철자 표기 지침,702
+eval-096,Trade Indexes,무역물가지수,무역물가지수,623
+eval-097,HTML Computercode,HTML 컴퓨터 코드,HTML 컴퓨터 코드,616
+eval-098,topics,주제,주제,657
+eval-099,Popular Series,인기 시계열,인기 데이터 시리즈,619
+eval-100,Turtle Text,터틀로 글자 쓰기,터틀 텍스트 쓰기,610

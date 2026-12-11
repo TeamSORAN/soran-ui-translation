@@ -1,0 +1,71 @@
+{
+  "target": {
+    "site": "TableConvert",
+    "source": "Capitalize",
+    "url": "https://tableconvert.com/csv-to-markdown"
+  },
+  "captured_at": "2026-12-04T03:15:38.788Z",
+  "browser": "158.0.8127.91",
+  "status": "observed_change",
+  "location": {
+    "element_id": "[\"Online Table Editor\",\"button\",\"Capitalize\"]#1",
+    "selector": "body > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(9)",
+    "role": "button",
+    "name": "Capitalize",
+    "scope": "Online Table Editor",
+    "active": true,
+    "disabled": false,
+    "editable": false,
+    "snapshot": "s0"
+  },
+  "snapshots": {
+    "s0": {
+      "url": "https://tableconvert.com/csv-to-markdown",
+      "title": "CSV to Markdown Table Converter Online - Free Tool"
+    },
+    "s1": {
+      "url": "https://tableconvert.com/csv-to-markdown",
+      "title": "CSV to Markdown Table Converter Online - Free Tool"
+    }
+  },
+  "steps": [
+    {
+      "before": "s0",
+      "action": {
+        "type": "click",
+        "element_id": "[\"Online Table Editor\",\"button\",\"Capitalize\"]#1"
+      },
+      "after": "s1",
+      "changes": {
+        "added": {
+          "Online Table Editor | div | Item Apple Peach": 1,
+          "Online Table Editor | div | Color Green Red": 1,
+          "Online Table Editor | p | Preview : Item, Color, Apple, Green, Peach, Red": 1,
+          "Table Generator | textarea | | Item | Color | |-------|-------| | Apple | Green | | Peach | Red |": 1,
+          "Table Generator | textarea value | | Item  | Color |\n|-------|-------|\n| Apple | Green |\n| Peach | Red   |\n": 1
+        },
+        "removed": {
+          "Online Table Editor | div | item apple peach": 1,
+          "Online Table Editor | div | color green red": 1,
+          "Online Table Editor | p | Preview : item, color, apple, green, peach, red": 1,
+          "Table Generator | textarea | | item | color | |-------|-------| | apple | green | | peach | red |": 1,
+          "Table Generator | textarea value | | item  | color |\n|-------|-------|\n| apple | green |\n| peach | red   |\n": 1
+        },
+        "within_scope": {
+          "added": {
+            "Online Table Editor | div | Item Apple Peach": 1,
+            "Online Table Editor | div | Color Green Red": 1,
+            "Online Table Editor | p | Preview : Item, Color, Apple, Green, Peach, Red": 1
+          },
+          "removed": {
+            "Online Table Editor | div | item apple peach": 1,
+            "Online Table Editor | div | color green red": 1,
+            "Online Table Editor | p | Preview : item, color, apple, green, peach, red": 1
+          }
+        },
+        "url_before": "https://tableconvert.com/csv-to-markdown",
+        "url_after": "https://tableconvert.com/csv-to-markdown"
+      }
+    }
+  ]
+}

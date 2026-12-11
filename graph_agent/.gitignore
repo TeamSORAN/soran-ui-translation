@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+cache/
+*.raw.html
+runs/*
+!runs/first-live/
+runs/first-live/*
+!runs/first-live/calls.json
+!examples/openresume/snapshots/*.png

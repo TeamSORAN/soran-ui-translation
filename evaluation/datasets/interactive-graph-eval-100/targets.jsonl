@@ -1,0 +1,100 @@
+{"id": "eval-001", "site": "AbeBooks", "domain": "abebooks.com", "category": "Buy & Sell", "url": "https://www.abebooks.com/", "source": "Media", "role": "a"}
+{"id": "eval-002", "site": "Anker", "domain": "anker.com", "category": "Buy & Sell", "url": "https://www.anker.com/", "source": "Verify", "role": "a"}
+{"id": "eval-003", "site": "IKEA-Chairs", "domain": "ikea.com", "category": "Buy & Sell", "url": "https://www.ikea.com/us/en/cat/chairs-fu002/", "source": "Tables", "role": "a"}
+{"id": "eval-004", "site": "Koss", "domain": "koss.com", "category": "Buy & Sell", "url": "https://koss.com/", "source": "Cancel Contract", "role": "a"}
+{"id": "eval-005", "site": "System76", "domain": "system76.com", "category": "Buy & Sell", "url": "https://system76.com/", "source": "mini", "role": "a"}
+{"id": "eval-006", "site": "AskUbuntu", "domain": "askubuntu.com", "category": "Community", "url": "https://askubuntu.com/", "source": "Press", "role": "a"}
+{"id": "eval-007", "site": "Wikimedia-Commons", "domain": "commons.wikimedia.org", "category": "Community", "url": "https://commons.wikimedia.org/wiki/Main_Page", "source": "Belief", "role": "a"}
+{"id": "eval-008", "site": "Community-Plotly", "domain": "community.plotly.com", "category": "Community", "url": "https://community.plotly.com/", "source": "Replies", "role": "button"}
+{"id": "eval-009", "site": "Discord", "domain": "discord.com", "category": "Community", "url": "https://discord.com/", "source": "Acknowledgements", "role": "a"}
+{"id": "eval-010", "site": "Discuss-Python", "domain": "discuss.python.org", "category": "Community", "url": "https://discuss.python.org/", "source": "Advocacy", "role": "a"}
+{"id": "eval-011", "site": "Wikiquote", "domain": "en.wikiquote.org", "category": "Community", "url": "https://en.wikiquote.org/wiki/Main_Page", "source": "Drugs", "role": "a"}
+{"id": "eval-012", "site": "Lobsters-Newest", "domain": "lobste.rs", "category": "Community", "url": "https://lobste.rs/newest", "source": "Active", "role": "a"}
+{"id": "eval-013", "site": "SE-Money", "domain": "money.stackexchange.com", "category": "Community", "url": "https://money.stackexchange.com/", "source": "Feedback", "role": "a"}
+{"id": "eval-014", "site": "YahooFinance-Markets", "domain": "finance.yahoo.com", "category": "Etc", "url": "https://finance.yahoo.com/markets/", "source": "Licensing", "role": "a"}
+{"id": "eval-015", "site": "FRED-Tags", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/tags", "source": "Listing", "role": "a"}
+{"id": "eval-016", "site": "CERN-Home", "domain": "home.cern", "category": "Etc", "url": "https://home.cern/", "source": "CERN Alumni", "role": "a"}
+{"id": "eval-017", "site": "MusicBrainz-Doc", "domain": "musicbrainz.org", "category": "Etc", "url": "https://musicbrainz.org/doc/MusicBrainz_Documentation", "source": "MusicBrainz Summits", "role": "a"}
+{"id": "eval-018", "site": "NOAA-Climate", "domain": "noaa.gov", "category": "Etc", "url": "https://www.noaa.gov/climate", "source": "No-Fear Act", "role": "a"}
+{"id": "eval-019", "site": "MITOCW", "domain": "ocw.mit.edu", "category": "Etc", "url": "https://ocw.mit.edu/", "source": "Entrepreneurship", "role": "a"}
+{"id": "eval-020", "site": "OWID-Charts", "domain": "ourworldindata.org", "category": "Etc", "url": "https://ourworldindata.org/charts", "source": "donations", "role": "a"}
+{"id": "eval-021", "site": "CoolMathGames", "domain": "coolmathgames.com", "category": "Game", "url": "https://www.coolmathgames.com/", "source": "Skill", "role": "menuitem"}
+{"id": "eval-022", "site": "ItchIO", "domain": "itch.io", "category": "Game", "url": "https://itch.io/", "source": "Physical games", "role": "a"}
+{"id": "eval-023", "site": "MyAnimeList", "domain": "myanimelist.net", "category": "Game", "url": "https://myanimelist.net/topanime.php", "source": "MORE OPTIONS", "role": "button"}
+{"id": "eval-024", "site": "Polygon", "domain": "polygon.com", "category": "Game", "url": "https://www.polygon.com/", "source": "GOTY WATCH", "role": "a"}
+{"id": "eval-025", "site": "ProtonDB-News", "domain": "protondb.com", "category": "Game", "url": "https://www.protondb.com/news", "source": "Paginated Reports", "role": "a"}
+{"id": "eval-026", "site": "DigitalOcean-Docs", "domain": "digitalocean.com", "category": "Info", "url": "https://www.digitalocean.com/community/tutorials", "source": "Press", "role": "a"}
+{"id": "eval-027", "site": "Wikinews", "domain": "en.wikinews.org", "category": "Info", "url": "https://en.wikinews.org/wiki/Main_Page", "source": "Copy us", "role": "a"}
+{"id": "eval-028", "site": "Wikiversity", "domain": "en.wikiversity.org", "category": "Info", "url": "https://en.wikiversity.org/wiki/Wikiversity:Main_Page", "source": "Inactivity policy", "role": "a"}
+{"id": "eval-029", "site": "GeeksForGeeks", "domain": "geeksforgeeks.org", "category": "Info", "url": "https://www.geeksforgeeks.org/", "source": "GATE", "role": "a"}
+{"id": "eval-030", "site": "Go-Playground", "domain": "go.dev", "category": "Info", "url": "https://go.dev/play/", "source": "Connect", "role": "a"}
+{"id": "eval-031", "site": "Wikimedia-Meta", "domain": "meta.wikimedia.org", "category": "Info", "url": "https://meta.wikimedia.org/wiki/Main_Page", "source": "CheckUser", "role": "a"}
+{"id": "eval-032", "site": "NASA-Missions", "domain": "nasa.gov", "category": "Info", "url": "https://www.nasa.gov/missions/", "source": "Past", "role": "input"}
+{"id": "eval-033", "site": "NHS-Conditions", "domain": "nhs.uk", "category": "Info", "url": "https://www.nhs.uk/conditions/", "source": "Leukoplakia", "role": "a"}
+{"id": "eval-034", "site": "RustLang", "domain": "rust-lang.org", "category": "Info", "url": "https://www.rust-lang.org/", "source": "BUILDING TOOLS", "role": "a"}
+{"id": "eval-035", "site": "TS-Playground", "domain": "typescriptlang.org", "category": "Info", "url": "https://www.typescriptlang.org/play", "source": "Design", "role": "a"}
+{"id": "eval-036", "site": "W3Schools-Python", "domain": "w3schools.com", "category": "Info", "url": "https://www.w3schools.com/python/default.asp", "source": "Turtle Shapes", "role": "a"}
+{"id": "eval-037", "site": "WHO-Topics", "domain": "who.int", "category": "Info", "url": "https://www.who.int/health-topics", "source": "Ageing", "role": "link"}
+{"id": "eval-038", "site": "ArsTechnica", "domain": "arstechnica.com", "category": "News", "url": "https://arstechnica.com/", "source": "REPRINTS", "role": "a"}
+{"id": "eval-039", "site": "BBCSport-F1", "domain": "bbc.com", "category": "News", "url": "https://www.bbc.com/sport/formula1", "source": "Latest", "role": "a"}
+{"id": "eval-040", "site": "ScienceDaily", "domain": "sciencedaily.com", "category": "News", "url": "https://www.sciencedaily.com/", "source": "Contribute", "role": "a"}
+{"id": "eval-041", "site": "Slashdot-Polls", "domain": "slashdot.org", "category": "News", "url": "https://slashdot.org/polls", "source": "Story Archive", "role": "a"}
+{"id": "eval-042", "site": "Space-Spaceflight", "domain": "space.com", "category": "News", "url": "https://www.space.com/spaceflight", "source": "Space", "role": "a"}
+{"id": "eval-043", "site": "TheVerge", "domain": "theverge.com", "category": "News", "url": "https://www.theverge.com/", "source": "Watch", "role": "a"}
+{"id": "eval-044", "site": "ZDNET", "domain": "zdnet.com", "category": "News", "url": "https://www.zdnet.com/", "source": "Open", "role": "button"}
+{"id": "eval-045", "site": "CratesIO", "domain": "crates.io", "category": "Productivity", "url": "https://crates.io/crates/serde", "source": "Rate Limits", "role": "a"}
+{"id": "eval-046", "site": "Cloudflare-Docs", "domain": "developers.cloudflare.com", "category": "Productivity", "url": "https://developers.cloudflare.com/", "source": "Data Protection", "role": "a"}
+{"id": "eval-047", "site": "Django-Docs", "domain": "docs.djangoproject.com", "category": "Productivity", "url": "https://docs.djangoproject.com/en/stable/", "source": "Flattened index", "role": "a"}
+{"id": "eval-048", "site": "StripeDocs-Pay", "domain": "docs.stripe.com", "category": "Productivity", "url": "https://docs.stripe.com/payments", "source": "Availability", "role": "a"}
+{"id": "eval-049", "site": "Figma", "domain": "figma.com", "category": "Productivity", "url": "https://www.figma.com/", "source": "Customers", "role": "a"}
+{"id": "eval-050", "site": "CyberChef", "domain": "gchq.github.io", "category": "Productivity", "url": "https://gchq.github.io/CyberChef/", "source": "BAKE!", "role": "button"}
+{"id": "eval-051", "site": "GitLab-Project", "domain": "gitlab.com", "category": "Productivity", "url": "https://gitlab.com/gitlab-org/gitlab", "source": "Pinned", "role": "button"}
+{"id": "eval-052", "site": "Kaggle-Models", "domain": "kaggle.com", "category": "Productivity", "url": "https://www.kaggle.com/models", "source": "Size", "role": "combobox"}
+{"id": "eval-053", "site": "ScikitLearn-Docs", "domain": "scikit-learn.org", "category": "Productivity", "url": "https://scikit-learn.org/stable/", "source": "people", "role": "a"}
+{"id": "eval-054", "site": "Vercel", "domain": "vercel.com", "category": "Productivity", "url": "https://vercel.com/", "source": "Press", "role": "a"}
+{"id": "eval-055", "site": "Frommers", "domain": "frommers.com", "category": "Travel", "url": "https://www.frommers.com/", "source": "Press Room", "role": "a"}
+{"id": "eval-056", "site": "JapanGuide", "domain": "japan-guide.com", "category": "Travel", "url": "https://www.japan-guide.com/", "source": "Tours", "role": "a"}
+{"id": "eval-057", "site": "NPS", "domain": "nps.gov", "category": "Travel", "url": "https://www.nps.gov/index.htm", "source": "Natural Highs", "role": "a"}
+{"id": "eval-058", "site": "OSM-About", "domain": "openstreetmap.org", "category": "Travel", "url": "https://www.openstreetmap.org/about", "source": "TV", "role": "a"}
+{"id": "eval-059", "site": "RickSteves", "domain": "ricksteves.com", "category": "Travel", "url": "https://www.ricksteves.com/europe", "source": "Climate Smart", "role": "a"}
+{"id": "eval-060", "site": "TimeAndDate-Cal", "domain": "timeanddate.com", "category": "Travel", "url": "https://www.timeanddate.com/calendar/", "source": "Autumn Equinox", "role": "a"}
+{"id": "eval-061", "site": "XE-Converter", "domain": "xe.com", "category": "Travel", "url": "https://www.xe.com/currencyconverter/", "source": "Mass Payments", "role": "a"}
+{"id": "eval-062", "site": "AbeBooks", "domain": "abebooks.com", "category": "Buy & Sell", "url": "https://www.abebooks.com/", "source": "Sellers", "role": "a"}
+{"id": "eval-063", "site": "IKEA-Lighting", "domain": "ikea.com", "category": "Buy & Sell", "url": "https://www.ikea.com/us/en/cat/lighting-li001/", "source": "Integrated lighting", "role": "a"}
+{"id": "eval-064", "site": "Wikiquote", "domain": "en.wikiquote.org", "category": "Community", "url": "https://en.wikiquote.org/wiki/Main_Page", "source": "Utilities", "role": "a"}
+{"id": "eval-065", "site": "SE-Money", "domain": "money.stackexchange.com", "category": "Community", "url": "https://money.stackexchange.com/", "source": "Professional", "role": "a"}
+{"id": "eval-066", "site": "YahooFinance", "domain": "finance.yahoo.com", "category": "Etc", "url": "https://finance.yahoo.com/quote/AAPL/", "source": "Watch", "role": "menuitem"}
+{"id": "eval-067", "site": "FRED-Categories", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/categories", "source": "Geography", "role": "a"}
+{"id": "eval-068", "site": "CERN-Home", "domain": "home.cern", "category": "Etc", "url": "https://home.cern/", "source": "Partnerships", "role": "a"}
+{"id": "eval-069", "site": "MusicBrainz", "domain": "musicbrainz.org", "category": "Etc", "url": "https://musicbrainz.org/", "source": "supporters", "role": "a"}
+{"id": "eval-070", "site": "NASA-Missions", "domain": "nasa.gov", "category": "Info", "url": "https://www.nasa.gov/missions/", "source": "Commercial Crew", "role": "input"}
+{"id": "eval-071", "site": "NHS-Conditions", "domain": "nhs.uk", "category": "Info", "url": "https://www.nhs.uk/conditions/", "source": "Cyclospora", "role": "a"}
+{"id": "eval-072", "site": "RustLang", "domain": "rust-lang.org", "category": "Info", "url": "https://www.rust-lang.org/", "source": "Security Disclosures", "role": "a"}
+{"id": "eval-073", "site": "W3Schools", "domain": "w3schools.com", "category": "Info", "url": "https://www.w3schools.com/html/html_tables.asp", "source": "HTML Semantics", "role": "a"}
+{"id": "eval-074", "site": "WHO-Topics", "domain": "who.int", "category": "Info", "url": "https://www.who.int/health-topics", "source": "Malnutrition", "role": "link"}
+{"id": "eval-075", "site": "ArsTechnica-IT", "domain": "arstechnica.com", "category": "News", "url": "https://arstechnica.com/information-technology/", "source": "STAFF DIRECTORY", "role": "a"}
+{"id": "eval-076", "site": "ScienceDaily", "domain": "sciencedaily.com", "category": "News", "url": "https://www.sciencedaily.com/", "source": "Advertise", "role": "a"}
+{"id": "eval-077", "site": "Slashdot", "domain": "slashdot.org", "category": "News", "url": "https://slashdot.org/", "source": "Build", "role": "a"}
+{"id": "eval-078", "site": "SpaceCom", "domain": "space.com", "category": "News", "url": "https://www.space.com/", "source": "Stargazing", "role": "a"}
+{"id": "eval-079", "site": "ZDNET", "domain": "zdnet.com", "category": "News", "url": "https://www.zdnet.com/", "source": "Shopping Holiday", "role": "a"}
+{"id": "eval-080", "site": "Cloudflare-Docs", "domain": "developers.cloudflare.com", "category": "Productivity", "url": "https://developers.cloudflare.com/", "source": "Press kit", "role": "a"}
+{"id": "eval-081", "site": "Django-Docs", "domain": "docs.djangoproject.com", "category": "Productivity", "url": "https://docs.djangoproject.com/en/stable/", "source": "Custom lookups", "role": "a"}
+{"id": "eval-082", "site": "StripeDocs-Pay", "domain": "docs.stripe.com", "category": "Productivity", "url": "https://docs.stripe.com/payments", "source": "Flexible acquiring", "role": "a"}
+{"id": "eval-083", "site": "ScikitLearn-Docs", "domain": "scikit-learn.org", "category": "Productivity", "url": "https://scikit-learn.org/stable/", "source": "Cite us!", "role": "a"}
+{"id": "eval-084", "site": "Vercel", "domain": "vercel.com", "category": "Productivity", "url": "https://vercel.com/", "source": "DPA", "role": "a"}
+{"id": "eval-085", "site": "JapanGuide", "domain": "japan-guide.com", "category": "Travel", "url": "https://www.japan-guide.com/", "source": "Travel Alerts", "role": "a"}
+{"id": "eval-086", "site": "NPS-Yosemite", "domain": "nps.gov", "category": "Travel", "url": "https://www.nps.gov/yose/index.htm", "source": "Fees", "role": "a"}
+{"id": "eval-087", "site": "TimeAndDate-Cal", "domain": "timeanddate.com", "category": "Travel", "url": "https://www.timeanddate.com/calendar/", "source": "Seasons Calculator", "role": "a"}
+{"id": "eval-088", "site": "Wikiquote", "domain": "en.wikiquote.org", "category": "Community", "url": "https://en.wikiquote.org/wiki/Main_Page", "source": "Materialism", "role": "a"}
+{"id": "eval-089", "site": "FRED-Categories", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/categories", "source": "Institutions", "role": "a"}
+{"id": "eval-090", "site": "W3Schools-SQL", "domain": "w3schools.com", "category": "Info", "url": "https://www.w3schools.com/sql/default.asp", "source": "SQL Default", "role": "a"}
+{"id": "eval-091", "site": "WHO-Topics", "domain": "who.int", "category": "Info", "url": "https://www.who.int/health-topics", "source": "Snakebite envenoming", "role": "link"}
+{"id": "eval-092", "site": "ScienceDaily", "domain": "sciencedaily.com", "category": "News", "url": "https://www.sciencedaily.com/", "source": "Staff", "role": "a"}
+{"id": "eval-093", "site": "Slashdot-Polls", "domain": "slashdot.org", "category": "News", "url": "https://slashdot.org/polls", "source": "Older", "role": "a"}
+{"id": "eval-094", "site": "ZDNET", "domain": "zdnet.com", "category": "News", "url": "https://www.zdnet.com/", "source": "licensing", "role": "a"}
+{"id": "eval-095", "site": "Wikiquote", "domain": "en.wikiquote.org", "category": "Community", "url": "https://en.wikiquote.org/wiki/Main_Page", "source": "Spellings", "role": "a"}
+{"id": "eval-096", "site": "FRED-Categories", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/categories", "source": "Trade Indexes", "role": "a"}
+{"id": "eval-097", "site": "W3Schools", "domain": "w3schools.com", "category": "Info", "url": "https://www.w3schools.com/html/html_tables.asp", "source": "HTML Computercode", "role": "a"}
+{"id": "eval-098", "site": "ZDNET-AI", "domain": "zdnet.com", "category": "News", "url": "https://www.zdnet.com/topic/artificial-intelligence/", "source": "topics", "role": "a"}
+{"id": "eval-099", "site": "FRED", "domain": "fred.stlouisfed.org", "category": "Etc", "url": "https://fred.stlouisfed.org/", "source": "Popular Series", "role": "a"}
+{"id": "eval-100", "site": "W3Schools-Python", "domain": "w3schools.com", "category": "Info", "url": "https://www.w3schools.com/python/default.asp", "source": "Turtle Text", "role": "a"}

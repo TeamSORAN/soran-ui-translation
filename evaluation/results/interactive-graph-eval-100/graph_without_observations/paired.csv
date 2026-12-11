@@ -1,0 +1,101 @@
+﻿id,source,graph_translation,graph_score,without_html_translation,without_html_score,without_observations_translation,score_origin,without_observations_score,judge,judge_fingerprint,context_mode
+eval-001,Media,언론 문의,5,언론 문의,5,언론 문의,archived,5,qwen3.8-flash,6064af27ad9cdd28f38579ce70b157c0c438a33fb00a501072b7b528b6362cf4,before_after
+eval-002,Verify,정품 확인,5,정품 확인,5,정품 확인,archived,5,qwen3.8-flash,16137ed643dd8e9a987fe96538c60433bdd6f510f16b67ad907fcfbc0a8cb0d5,before_after
+eval-003,Tables,테이블,5,테이블,5,테이블,archived,5,qwen3.8-flash,77afea4d15219617e3cc633ee8068f641e26d1e04d69641812dfbdbc88281e5e,before_after
+eval-004,Cancel Contract,계약 철회,5,계약 철회,5,계약 철회,archived,5,qwen3.8-flash,2cc1a40dba5389d5d31162dc1e31cd7bc1253b6bacc0a8902f91cddc21be051c,before_after
+eval-005,mini,미니 PC,5,미니 PC,5,미니 PC,archived,5,qwen3.8-flash,96d377037875ca4327b74728c128d853108dff3a21493615393351db9e3233ba,before_after
+eval-006,Press,언론 자료,4,언론 홍보,4,언론홍보,new,2,qwen3.8-flash,945a0682adb0e941b437c1d09f946eea1b7dae8bea429cf7562f187995a79008,before_after
+eval-007,Belief,신념,5,신념,5,신념,archived,5,qwen3.8-flash,133e00d1e04d64e19b4fb73fa0cd28252980166163dcdd768c2ba26d0c00ab07,before_after
+eval-008,Replies,답글 수,5,답글 수,5,답글 수,archived,5,qwen3.8-flash,fdd65710f256906ff799e39439a306c04a62ac07b9589eb966544aed6bff7e7a,before_after
+eval-009,Acknowledgements,오픈 소스 감사의 말,4,오픈 소스 감사의 말,4,감사의 말,archived,4,qwen3.8-flash,3e5dd57ec5283a3b2f2bbe0767ba0365cf23fa83a8293701451e31b7465866c6,before_after
+eval-010,Advocacy,파이썬 보급 활동,4,파이썬 홍보,3,홍보 활동,new,4,qwen3.8-flash,faf04dea52ff9f1e6c43440836d9c15d23ca70b798c967661fd8038c1bb8a9e9,before_after
+eval-011,Drugs,약물,5,약물,5,약물,archived,5,qwen3.8-flash,5824c14f7ce6141d565bcb7016816965e7255cb1257caa50b683acbc1cd8afcc,before_after
+eval-012,Active,최근 댓글순,3,최신 댓글순,5,최근 댓글순,archived,3,qwen3.8-flash,d5300b1ff9599fbcdc7b0fc74c1ce292a666132f4d03218407fe2e2d2fc886c0,before_after
+eval-013,Feedback,피드백,5,피드백,5,피드백,archived,5,qwen3.8-flash,28ec7adfe148d8597d3f2f14cbd2652d739bf7aae6b45c6e7caffc77bdae2bfd,before_after
+eval-014,Licensing,콘텐츠 사용 허가,4,콘텐츠 사용 허가 신청,5,콘텐츠 사용 허가,archived,4,qwen3.8-flash,23369d78c8cf39f7e5d9a1e35363c8e0543739ee23f8ef272ac409af8a0d3aaa,before_after
+eval-015,Listing,부동산 매물,5,부동산 매물,5,목록,archived,2,qwen3.8-flash,28ff67b4afd4511fbd83981521fd4cdd0c0f98d7412512859a40a74e1d75bb73,before_after
+eval-016,CERN Alumni,CERN 퇴직·전직 구성원 네트워크,4,CERN 동문 네트워크,5,CERN 동문 네트워크,archived,5,qwen3.8-flash,04a4efebb9ae6dfc29a5f14b0b9bcb79435b89f538f008173e8edbed6a34f20d,before_after
+eval-017,MusicBrainz Summits,MusicBrainz 서밋,5,MusicBrainz 서밋,5,MusicBrainz 서밋 목록,new,5,qwen3.8-flash,3657fca91aa3877cf4fbd34b974a1e8a584001a7ce54437af216303c8c0d71b7,before_after
+eval-018,No-Fear Act,차별 금지 및 내부고발자 보호법(No FEAR Act),5,차별 금지 및 내부고발자 보호법(No FEAR Act),5,연방 직원 차별 금지 및 내부고발자 보호법(No FEAR Act),new,4,qwen3.8-flash,f17cf66d11007e24c00e65ed4b6079d85e617fc6fcc97b92b828ce5d002957ae,before_after
+eval-019,Entrepreneurship,창업,5,창업,5,창업,archived,5,qwen3.8-flash,9310a51f76c26f314d445020412b0e7e6e62b62c9f0db3fdccf1b574442d0e20,before_after
+eval-020,donations,후원금,5,후원,5,후원금,archived,5,qwen3.8-flash,81e5f901c055fbf8e400ddbcf2be621e71ddbb7d138dbfd3b7f3b2b70ec6a3ce,before_after
+eval-021,Skill,순발력 게임,5,순발력 게임,5,스킬 게임,new,5,qwen3.8-flash,cb3af6782dd71f46751edd97243a7cac961e454ac5517b9ca38b8a537afaab15,before_after
+eval-022,Physical games,테이블톱 게임,2,테이블톱 게임,2,테이블톱 게임,archived,2,qwen3.8-flash,4476e6460944a28223249654ae33b03f57ac72f08cec9154b211503007c1e7af,before_after
+eval-023,MORE OPTIONS,세부 설정,5,세부 설정,5,옵션 더 보기,new,5,qwen3.8-flash,584ed603dab166252c30bb1fd6a73f3bd911a0e50591ddda160b0e51f6a9f0fb,before_after
+eval-024,GOTY WATCH,올해의 게임 특집,3,올해의 게임 특집,3,올해의 게임 특집,archived,3,qwen3.8-flash,1806ec77f79676ce513ab5fbd91b94690f80f559926948780a41ccbeb026c3d2,before_after
+eval-025,Paginated Reports,보고서 목록 페이지 나누기,4,보고서 목록 페이지 나누기,4,게임 보고서 페이지 나누기,new,4,qwen3.8-flash,ab726ab919d1b4e3652e21f1bf8d1391a3f7ef1b7bd2be1d3ab606cbed50f3c9,before_after
+eval-026,Press,뉴스룸,5,뉴스룸,5,뉴스룸,archived,5,qwen3.8-flash,fbce6ea9be541cb2f8e7ea78460433e952d5092d498140f6e909ad156a93f77d,before_after
+eval-027,Copy us,콘텐츠 재사용 안내,5,콘텐츠 재사용 안내,5,콘텐츠 재사용 안내,archived,5,qwen3.8-flash,271ee2d7b9ba2e8d1fe3d7bb5e27e0cf29c694c9e28ea8894307429a2618711d,before_after
+eval-028,Inactivity policy,장기 미활동 정책,4,장기 미활동 정책,4,비활동 정책,archived,4,qwen3.8-flash,76f4ec04d26e67318e01c4a55fecd5aa48def626273709454c5d54eecd3a10e6,before_after
+eval-029,GATE,GATE 시험 대비,5,GATE 시험 대비,5,GATE 시험 대비,archived,5,qwen3.8-flash,bbf22063771840a13c0c8632ef5a42ad25cdbe0d07da70c8bf89c30f03247eda,before_after
+eval-030,Connect,커뮤니티,5,커뮤니티,5,커뮤니티,archived,5,qwen3.8-flash,3e495158cf2d9f36c6918c04db25bb6ab6f8654f8085734ed09f0d04b6f35655,before_after
+eval-031,CheckUser,사용자 검사,4,사용자 검사,4,사용자 검사,archived,4,qwen3.8-flash,833e7d6c503005a44b51b8d803be9a48fa91295b8cd32b98650ef02f68de4dbd,before_after
+eval-032,Past,종료된 임무,4,종료됨,4,종료됨,archived,4,qwen3.8-flash,285e5fb5f4dbbda433490f48c7ed5c2b96617d98bcecde0d1e9db4a036956b37,before_after
+eval-033,Leukoplakia,구강 백반증,5,구강 백반증,5,백반증,archived,5,qwen3.8-flash,37004a3da56dcc24c448374f1b177b6d2872cedcc33c5fa68dc027e4066e39c2,before_after
+eval-034,BUILDING TOOLS,명령줄 도구 만들기,5,CLI 도구 만들기,5,명령줄 도구 만들기,archived,5,qwen3.8-flash,f9a3e2ae2b0b254a94d67a889a40b56277692f56fc465baba5d550f9381c7577,before_after
+eval-035,Design,설계,2,설계,2,설계,archived,2,qwen3.8-flash,7a19bdfa4b88f6cdabcf987c584dc45684ab4c448f0966b724c8f3508f172e68,before_after
+eval-036,Turtle Shapes,터틀로 도형 그리기,5,터틀로 도형 그리기,5,터틀로 도형 그리기,archived,5,qwen3.8-flash,81153c6dc4f2bf27a09966d7bc2685166943df6ab3e25aaf3f8341d8c54612fa,before_after
+eval-037,Ageing,고령화,5,고령화,5,고령화,archived,5,qwen3.8-flash,b730ab2261d33ccf72728d35b0c65368604b8c7574ea3237ce806086ac0c45a2,before_after
+eval-038,REPRINTS,콘텐츠 재사용 안내,5,콘텐츠 재사용 안내,5,콘텐츠 재사용 안내,archived,5,qwen3.8-flash,04fcbbf6fcbf32a7ceb6802f9ce3099b7775ded7b27e0a7db9697de62716203e,before_after
+eval-039,Latest,최신 소식,2,최신 경기 현황,4,최신 소식,archived,2,qwen3.8-flash,6e8c60aedcca0d95f87cd25c2dd8dadd8ac1438a3f2c81d33916715853956a5e,before_after
+eval-040,Contribute,보도자료 제출 안내,5,보도자료 제출 안내,5,보도자료 제출 안내,archived,5,qwen3.8-flash,f73e4f320d91a37cd5ba325a74c5c9142b8c75793c6ec9330b8cdeccf2bc5148,before_after
+eval-041,Story Archive,기사 모아보기,5,기사 보관함,5,기사 아카이브,archived,5,qwen3.8-flash,8b41fa0b29f6fb86c0f6416040e8f34df5742f0a8c56a6bd6ca377839dc7948f,before_after
+eval-042,Space,스페이스,5,스페이스닷컴,5,스페이스,archived,5,qwen3.8-flash,e9ae5d140420d45a25b49dd78237fb94786ecaef68b57f789aa87608d7c6a50e,before_after
+eval-043,Watch,영상 보기,5,영상 보기,5,영상 보기,archived,5,qwen3.8-flash,b57a79b8da0d1363c507c13755b730e7399bb834d6ab3db54d6f1ed1438bdf36,before_after
+eval-044,Open,메뉴 열기,5,메뉴 열기,5,메뉴 열기,archived,5,qwen3.8-flash,0c6867e043c583ab267c4f9d49e4601343e05d192349908974ec58ffe3d457ae,before_after
+eval-045,Rate Limits,요청 빈도 제한,5,요청 빈도 제한,5,요청 빈도 제한,archived,5,qwen3.8-flash,396024ce5d4ab74449df08dbcb1a2b138e1a817dd21de1182206ef8e755660f7,before_only
+eval-046,Data Protection,데이터 보호,5,데이터 보호,5,개인정보 보호,new,5,qwen3.8-flash,8b80ca83c2a7828e5a3ca38a76c122bfe4c774009af6db504052634439112eab,before_after
+eval-047,Flattened index,통합 색인,3,통합 색인,3,평탄화된 색인,archived,4,qwen3.8-flash,1bff608baec3c7f561c5183ea42be7f77e671598ba18ba0253bb5ca87a744469,before_after
+eval-048,Availability,지원 국가,3,지원 국가,3,지원 국가,archived,3,qwen3.8-flash,a69de51d45b2008fe2772ddc8ca4bc02cf191e4ad3e3487fe9ce46f19be40c66,before_after
+eval-049,Customers,고객 사례,5,고객 사례,5,고객 사례,archived,5,qwen3.8-flash,8daa54bee762055ca1cc30dea180ab9814f862544b34cea7c7e32e3a95ce9b6e,before_after
+eval-050,BAKE!,실행!,5,실행!,5,실행!,archived,5,qwen3.8-flash,fcd7cbc31b6680a1c43124e6314209ef6d4f4a8dc32d60ee127af6a8f3f1bfa4,before_after
+eval-051,Pinned,고정된 항목,5,고정된 항목,5,고정된 항목,archived,5,qwen3.8-flash,e4e16cf0ed511d315311f098bd6ec3759ebcc7069f33517a4aa20018d3300023,before_after
+eval-052,Size,용량,5,용량,5,크기,archived,5,qwen3.8-flash,2ef4b43a9f30a49d326c415f78b3dda0dfb218f76797ea74e58eb2fc774fe171,before_after
+eval-053,people,기여자 소개,5,기여자,5,프로젝트 참여자,new,5,qwen3.8-flash,747cb956156ecf504ceefa31a4b1d390edcc8a8647a819e852adfcbdd72a5bf2,before_after
+eval-054,Press,언론 홍보,2,언론 홍보,2,언론 보도,archived,4,qwen3.8-flash,d2009978dd9918d0fd638505c0680472e15db0f64b1c45d06db0eab4b18ef94d,before_only
+eval-055,Press Room,언론 안내,4,미디어 센터,4,프레스룸,new,5,qwen3.8-flash,d3fe714ec29e74c5fe3dc80100cf4b169fb16a7f5a1b93643743f4308c0e3897,before_after
+eval-056,Tours,투어,5,투어 상품,5,투어 상품,archived,5,qwen3.8-flash,0df4f8c0a7aa2a6436a437d6655194bf0cffc436731b0160f857bfbc2a0d4dc4,before_after
+eval-057,Natural Highs,미국 각 주의 최고점,3,국립공원에서 만나는 주별 최고점,5,공원에서 만나는 주별 최고봉,new,5,qwen3.8-flash,f854bcb38b05a98ca3f5cc9a8843f93a2d59f81063e8749756fd12b321da9d5a,before_after
+eval-058,TV,TV 프로그램,5,TV 프로그램,5,TV 방송,new,4,qwen3.8-flash,004e6c461d1de98186227cbc6447f66388c48bbb4e8e2025e53b2f836ca7cfdb,before_after
+eval-059,Climate Smart,기후 친화적 여행,5,기후 친화적 여행,5,기후 친화적 여행,archived,5,qwen3.8-flash,7b49bf3295a9a4b67a963cbcf8f306609b625b3ab5ab0d3e1fd1f3125998a957,before_after
+eval-060,Autumn Equinox,추분의 날,5,추분의 날,5,추분의 날,archived,5,qwen3.8-flash,4b76ef97bd827c4c1bf752fa956363892ebe62fd535fcdebab61c287a6a4ac30,before_after
+eval-061,Mass Payments,일괄 송금,5,대량 송금,5,대량 송금,archived,5,qwen3.8-flash,84479b56b129ff9ff3ea1157e7d8ff9a2269093ffaa291f44fd7e5021140642e,before_after
+eval-062,Sellers,판매자,5,판매자,5,판매자 찾기,archived,5,qwen3.8-flash,21ccd268f1a1d5e11fc8946944dfde12ce00a5254e3dcaddaad53e87d90bf42c,before_after
+eval-063,Integrated lighting,빌트인 조명,5,빌트인 조명,5,빌트인 조명,archived,5,qwen3.8-flash,bc95c57a59ccf264f8ec0f0dc0ca7286207af77ac5a8b359e02a2a11f1f87f1f,before_after
+eval-064,Utilities,유용한 자료,4,프로젝트 도구,4,프로젝트 도구,archived,4,qwen3.8-flash,f9b24b1542a2d1e7acb1eda67d5d60a177efc38b46f0a8e6b38116fa7295278b,before_after
+eval-065,Professional,직무,2,직업 및 경력,4,전문 직종,new,4,qwen3.8-flash,1d0989839858339f78ea7ce6096de0693e3bdc98ba47046cb8c8ddd3422a7774,before_after
+eval-066,Watch,동영상,5,동영상,5,동영상,archived,5,qwen3.8-flash,532b2b6dd291e96409cce2f572571a7e294a736d3629439cb063f28f0c198026,before_after
+eval-067,Geography,지역별 데이터,5,지역별 데이터,5,지역별 데이터,archived,5,qwen3.8-flash,1d459fa9bb7e4ea95b0111fd27292879c3260b8471bf230fb20f8631394027ce,before_after
+eval-068,Partnerships,파트너십,5,협력 사업,4,협력 관계,new,4,qwen3.8-flash,1d610083468fff3f7804bdc3732fe2bc02ec0d615154230020c55a9c07766800,before_after
+eval-069,supporters,후원 기관,5,후원 단체,5,후원 단체,archived,5,qwen3.8-flash,dcfa3f0a2238bdeaac1655e4495173aba9ca0430ed988f9bb50d86a6f8b6765a,before_after
+eval-070,Commercial Crew,상업 유인 우주비행,5,상업 유인 우주비행,5,민간 유인 우주비행,new,5,qwen3.8-flash,08cb34dbebf77b68f069c234bb866e8ca1dab4b0bbaed15946375b785248a2e8,before_after
+eval-071,Cyclospora,사이클로스포라 감염증,5,사이클로스포라 감염증,5,사이클로스포라 감염증,archived,5,qwen3.8-flash,3d9e07f68e9e7bdcfa6627b57370016545b6551a42581a3ed6d9ee2a2cb530ca,before_after
+eval-072,Security Disclosures,보안 취약점 공개,5,보안 취약점 공개,5,보안 취약점 신고 및 공개,new,5,qwen3.8-flash,6fdc28f9e7e24f94718c8d7788c1f9a6c8b0362d9c8d7c4506f3f688a83f9f48,before_after
+eval-073,HTML Semantics,HTML 시맨틱 요소,5,HTML 시맨틱 요소,5,HTML 시맨틱 요소,archived,5,qwen3.8-flash,47044e973a2328e95c84cd331221d19ba49c6307f03ef5cf66b0fc20bc5a66c1,before_after
+eval-074,Malnutrition,영양 불균형,3,영양 불균형,3,영양불량,new,4,qwen3.8-flash,f68b2481be40a6f18e611395e861b1af393c2d7f03226f7b742eae73728a33ff,before_after
+eval-075,STAFF DIRECTORY,직원 소개,5,직원 소개,5,직원 명단,new,4,qwen3.8-flash,83d64849b8b64487bc642130f4358d56440d6ec6d746ea58636026689e69f96d,before_after
+eval-076,Advertise,광고 안내,5,광고 게재 안내,5,광고 안내,archived,5,qwen3.8-flash,2b746493b1e5dfaab29b633dfe1b13926ed8ab6a50271b89e8c4dbeac6a7ce36,before_after
+eval-077,Build,개발,3,개발,3,개발,archived,3,qwen3.8-flash,151787bebe924fcb641af48d7eb0f334ad83de6da8b77ebbf044f8dea9dad9c3,before_after
+eval-078,Stargazing,천체 관측,5,밤하늘 관측,4,밤하늘 관측,archived,4,qwen3.8-flash,91128e44ff975b878d88b6766f5110f3e4af8debc41c2f5a0332627c61fe2f98,before_after
+eval-079,Shopping Holiday,연말 선물 가이드,5,연말 선물 가이드,5,연말 선물 가이드,archived,5,qwen3.8-flash,2734345f6c4e2b8f41ed33c51a1c8824389aa2a84ac11749cc853189383aa4fd,before_after
+eval-080,Press kit,미디어 키트,5,미디어 키트,5,미디어 키트,archived,5,qwen3.8-flash,fbe0ba2f6aaf2097f97f6e3f8adf70b7c43864ab533e62f0ed02f8f0aaabc8c6,before_after
+eval-081,Custom lookups,사용자 정의 룩업,5,사용자 정의 조회,4,사용자 정의 조회,archived,4,qwen3.8-flash,ee13931f6e9facfcec71ecbb721aa24dc277d4bb6051bc25ea95c3aa322fa0a9,before_after
+eval-082,Flexible acquiring,유연한 결제 처리,3,유연한 결제 처리,3,유연한 결제 매입,archived,5,qwen3.8-flash,999ad798646759b3254bf700e7177718cbec166c5c37f307ba98d2360e73d2aa,before_after
+eval-083,Cite us!,scikit-learn 인용 방법,5,scikit-learn 인용 방법,5,scikit-learn을 인용해 주세요!,archived,5,qwen3.8-flash,22322700e3901ea1fc33ae15e60bb54952271330bf7ad82f6d4b67ff88f5f671,before_after
+eval-084,DPA,데이터 처리 부속 계약서,4,데이터 처리 부속 약정,5,데이터 처리 부속 계약,new,4,qwen3.8-flash,a69360aaf294915cc0fb364ffe9c3dea2ff19b3fc86e92b4bf4df09abb904a6e,before_after
+eval-085,Travel Alerts,여행 주의보,5,여행 안전 알림,4,여행 안전 알림,archived,4,qwen3.8-flash,eccb24b9f7d47f564b8ddc65a769e08333913408495aec9d5c220b8a1e81bf1c,before_after
+eval-086,Fees,입장료,5,입장료,5,입장료,archived,5,qwen3.8-flash,84ef526dd13f00f6af6943eff3128c17d4761bd513ca5f6e5436ee203c25bc73,before_after
+eval-087,Seasons Calculator,계절 계산기,5,계절 계산기,5,춘분·하지·추분·동지 계산기,new,5,qwen3.8-flash,6de98617ceb92402d3091bb214cbebf859a3714770e8b5ec19e44d5336cd3a57,before_after
+eval-088,Materialism,유물론,5,유물론,5,물질주의,archived,5,qwen3.8-flash,2df6512b3aed194da39908d80b5bf1d71e629e5792b75aed927688d85c9e2d0b,before_after
+eval-089,Institutions,국제기구,5,국제기구 및 국가 그룹,5,국제기구,archived,5,qwen3.8-flash,2e798f9b8ec00dce397ac9a61ff6e012dfab2c3e7a39b254d7c166917bd6a6f7,before_after
+eval-090,SQL Default,SQL 기본값(DEFAULT),5,SQL DEFAULT 제약 조건,5,SQL 기본값,archived,5,qwen3.8-flash,404085117ef80d937cfe5bf2b9fa4f0c8d6e7d192d9bbf37ee89612f0faddf4e,before_after
+eval-091,Snakebite envenoming,뱀 물림에 의한 중독,4,뱀독 중독,4,뱀 물림으로 인한 중독,new,4,qwen3.8-flash,6ee4ce516d45ed1904958ef19ef75710fbbf7c049a9d48887401bbc15d7f8c71,before_after
+eval-092,Staff,편집진,4,편집진,4,편집진,archived,4,qwen3.8-flash,955aa7ce51e59dca6b0a1413bffd7570560df502d01736cd3038ef71a2d7a11e,before_after
+eval-093,Older,이전 설문,5,이전 설문,5,이전 설문,archived,5,qwen3.8-flash,d61ff4bf73036be833ef2b16ef32fde764e786aeb4dd1ed3bf751a5b318c73a6,before_after
+eval-094,licensing,라이선스 안내,5,라이선스 안내,5,라이선스 안내,archived,5,qwen3.8-flash,362ab46b8ed3776c2a41fed1dcbe553cda699d311ff03f4b76d36954d56064bf,before_after
+eval-095,Spellings,영어 철자 지침,5,철자 표기 지침,5,철자 표기 지침,archived,5,qwen3.8-flash,f4826fa9d3ddf9e897a3bc5569c8114da82efd81aac3891de37d35e52d501f8d,before_after
+eval-096,Trade Indexes,무역물가지수,4,무역 물가지수,5,무역물가지수,archived,4,qwen3.8-flash,149f1c20f6fb56f706aad193bf2151658b94a5f313bad9620843e6dac59828af,before_after
+eval-097,HTML Computercode,HTML 컴퓨터 코드,5,HTML 컴퓨터 코드,5,HTML 컴퓨터 코드,archived,5,qwen3.8-flash,2033f7488689099593f3cc229c404afeb75e44ee0160b1eed69c1461c14ed056,before_after
+eval-098,topics,주제,5,주제,5,주제,archived,5,qwen3.8-flash,6689d53b4123df2bf8fb3b18c63889a4331cf29b1a8fdb38bda7c9fcb1e6784d,before_after
+eval-099,Popular Series,인기 시계열,5,인기 시계열,5,인기 데이터 시리즈,new,4,qwen3.8-flash,48006f8a4481fa07d87e9de823203e603ee9a94c5d88f3ccc6a82943dccbdc39,before_after
+eval-100,Turtle Text,터틀로 글자 쓰기,4,터틀로 텍스트 쓰기,5,터틀 텍스트 쓰기,new,3,qwen3.8-flash,43d8066b4c28dae953a81ee7645c2a2ebea1eb7af43d7d79beffa8b93cfcc6a4,before_after

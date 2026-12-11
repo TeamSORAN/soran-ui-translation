@@ -1,0 +1,86 @@
+{
+  "origin": "sites/soran-demo (local authored demo)",
+  "commit": "54b91b69d7cdc541833bb3db3656338bc4ad610e",
+  "files": [
+    {
+      "file": "QA.md",
+      "sha256": "9a3827f9d7c1555c61a70f9903ea3cb543ea0cef3d138865ae89b5102b5331f3"
+    },
+    {
+      "file": "README.md",
+      "sha256": "3afb8dca05b73ef5ca7f4ae97c846a66a14f00690861e1f11814eaf66449096a"
+    },
+    {
+      "file": "build_demo.py",
+      "sha256": "5c12c40ccd4a8a25fe2c9177d1f156006687d0cf7a39a4e631c167b10586de72"
+    },
+    {
+      "file": "dist/app.js",
+      "sha256": "7f5a1502d50a758cab0d00f4703c0c42441a32249b00aaf43d060189772842e5"
+    },
+    {
+      "file": "dist/demo-data.js",
+      "sha256": "3269b60794445b60ffe34d6367b4eb622543721ba0d9ec9772215d832523a2b2"
+    },
+    {
+      "file": "dist/demo-source/locales/en.json",
+      "sha256": "2278db73ddd24fc9c828083b5c0148b3726ac7786554182d04277ee285859249"
+    },
+    {
+      "file": "dist/demo-source/src/availability-view.js",
+      "sha256": "50b351a3ea7e2133c3c5786d1abb529ab76b3bfb370c65f99ebdb91fe0f24f58"
+    },
+    {
+      "file": "dist/demo-source/src/availability.js",
+      "sha256": "6445a03609cb12a81eed4e846e351e56eb250a412e9172f01262e27cfe7a7ae7"
+    },
+    {
+      "file": "dist/demo-source/src/schedule.js",
+      "sha256": "b8152010fbd4d0c2726e4073c0ce1c943f77c1d4539acb7461224df38b33b6bc"
+    },
+    {
+      "file": "dist/demo-source/src/space-card.js",
+      "sha256": "e3c1542941ecf506faf3ca8b0902d9b6a9365e09df4c12a60905d02ad9db0cd5"
+    },
+    {
+      "file": "dist/experience-graph.json",
+      "sha256": "b36810c5bdb1994e5d02884440a4e3a96257606f3ff80cd8713a0b6a8e4322c6"
+    },
+    {
+      "file": "dist/icon.svg",
+      "sha256": "45168b602370f94f83a8cff6844443f3bdb9ecb56c4a9778aeba750c6ced5091"
+    },
+    {
+      "file": "dist/index.html",
+      "sha256": "923156bd145cfc09de93d16fba64dc104553114a4298191aeb0fff00bcf9ed7e"
+    },
+    {
+      "file": "dist/ko.json",
+      "sha256": "f82b58bdc08c473b1cf4cc5a5a6199e7aa5b45a15d45615dac2c753d27f63e5e"
+    },
+    {
+      "file": "dist/offline.html",
+      "sha256": "247e4013fcfe5a7718df33fe358e8192f5c9f367feb65b800fd50cad66f0e017"
+    },
+    {
+      "file": "dist/page-after.html",
+      "sha256": "70a006e0b00d50a2382a876fe89654da19cc3fdc182c13da3370c5473c904c2c"
+    },
+    {
+      "file": "dist/page-before.html",
+      "sha256": "55761fccd65113650470b4a4a665c255830dd021db8b3d39b34aa287d6df3d3e"
+    },
+    {
+      "file": "dist/styles.css",
+      "sha256": "a638bafb9fd6fe68c94b9887b5a8bfea4012c07997b9f1dad7359df1694e7176"
+    },
+    {
+      "file": "graph_demo.py",
+      "sha256": "2a6d06efd380cca7194110657893f10602c4c7c6c38fd0e05a003f9e157d8c37"
+    },
+    {
+      "file": "package_offline.py",
+      "sha256": "ab37576fcb2ea674b06d93eebf8fec9a6a5fe0f2d7033cf2910238356ba90c5d"
+    }
+  ]
+}

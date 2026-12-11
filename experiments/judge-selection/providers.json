@@ -1,0 +1,54 @@
+{
+  "exaone": {
+    "endpoint": "https://api.exaone.ai/v1/chat/completions",
+    "api_key_env": "EXAONE_API_KEY",
+    "parameters": {
+      "temperature": 0.01,
+      "reasoning_effort": "low",
+      "max_tokens": 8192
+    },
+    "models": {
+      "k-exaone_v2.5": "k-exaone_v2.5"
+    }
+  },
+  "openai": {
+    "endpoint": "https://api.openai.com/v1/chat/completions",
+    "api_key_env": "OPENAI_API_KEY",
+    "parameters": {
+      "temperature": 0.01,
+      "max_tokens": 512
+    },
+    "models": {
+      "gpt-4o-mini": "gpt-4o-mini-2024-07-18",
+      "gpt-4o": "gpt-4o-2024-08-06"
+    }
+  },
+  "openai_reasoning": {
+    "endpoint": "https://api.openai.com/v1/chat/completions",
+    "api_key_env": "OPENAI_API_KEY",
+    "parameters": {
+      "reasoning_effort": "low",
+      "max_completion_tokens": 2048
+    },
+    "models": {
+      "gpt-6-luna": "gpt-6-luna",
+      "gpt-6.2-sol": "gpt-6.2-sol"
+    }
+  },
+  "chatkhu": {
+    "endpoint": "https://factchat-cloud.mindlogic.ai/v1/gateway/chat/completions/",
+    "api_key_env": "CHATKHU_API_KEY",
+    "parameters": {
+      "temperature": 0.01,
+      "max_tokens": 2048
+    },
+    "models": {
+      "qwen4-max": "qwen4-max",
+      "qwen3.8-flash": "qwen3.8-flash",
+      "qwen3.8-max": "qwen3.8-max",
+      "gemini-flash": "gemini-3.6-flash",
+      "gemma-27b": "google/gemma-3-27b-it",
+      "gemma-31b": "google/gemma-4-31B-it"
+    }
+  }
+}

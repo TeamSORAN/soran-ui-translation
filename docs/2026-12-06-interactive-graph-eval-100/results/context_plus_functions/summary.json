@@ -1,0 +1,14 @@
+{
+  "n": 100,
+  "context_mean": 4.72,
+  "plus_functions_mean": 4.73,
+  "improved": 6,
+  "tied": 89,
+  "declined": 5,
+  "identical": 70,
+  "score_origin": {
+    "shared": 82,
+    "new": 18
+  },
+  "translation_tokens": 812851
+}

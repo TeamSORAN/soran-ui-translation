@@ -1,0 +1,93 @@
+{
+  "target": {
+    "site": "dpaste",
+    "source": "Slim",
+    "url": "http://127.0.0.1:18749/"
+  },
+  "captured_at": "2026-12-04T03:12:54.376Z",
+  "browser": "158.0.8127.91",
+  "status": "observed_change",
+  "location": {
+    "element_id": "[\"body\",\"a\",\"Slim\"]#1",
+    "selector": "body > ul:nth-of-type(1) > li:nth-of-type(5) > a:nth-of-type(1)",
+    "role": "a",
+    "name": "Slim",
+    "scope": "body",
+    "active": true,
+    "disabled": false,
+    "editable": false,
+    "snapshot": "s0"
+  },
+  "snapshots": {
+    "s0": {
+      "url": "http://127.0.0.1:18749/7oYc",
+      "title": "dpaste/7oYc (Python)"
+    },
+    "s1": {
+      "url": "http://127.0.0.1:18749/7oYc/slim",
+      "title": "dpaste/7oYc (Python)"
+    }
+  },
+  "steps": [
+    {
+      "before": "s0",
+      "action": {
+        "type": "click",
+        "element_id": "[\"body\",\"a\",\"Slim\"]#1"
+      },
+      "after": "s1",
+      "changes": {
+        "added": {
+          "main | span | Example": 1
+        },
+        "removed": {
+          "http://127.0.0.1:18749/7oYc | a | http://127.0.0.1:18749/7oYc": 2,
+          "http://127.0.0.1:18749/7oYc | a | Copy URL to clipboard": 1,
+          "http://127.0.0.1:18749/7oYc | input | ": 1,
+          "http://127.0.0.1:18749/7oYc | input value | http://127.0.0.1:18749/7oYc": 1,
+          "nav | a | About": 2,
+          "nav | a | History": 2,
+          "nav | a | New snippet": 2,
+          "body | li | Expires in: 6 days, 23 hours": 1,
+          "body | strong | Python": 1,
+          "body | a | Delete Now": 2,
+          "body | a | Raw": 2,
+          "body | a | Slim": 2,
+          "body | textarea | Example": 1,
+          "body | textarea | ": 1,
+          "body | textarea value | Example": 1,
+          "body | a | Copy Snippet": 2,
+          "body | a | Edit Snippet": 2,
+          "body | label | Wordwrap": 1,
+          "body | input state | [[\"checked\",false]]": 1,
+          "body | input | Wordwrap": 1,
+          "form | form | Snippet content copied to clipboard.": 1,
+          "5cBihvWoBMPrrrF58EGGVaLBjrcexgJeTPdJKsKvVkugj57D4Db2gfYvTnu5oheZ | form | Are you sure to delete this snippet?": 1,
+          "5cBihvWoBMPrrrF58EGGVaLBjrcexgJeTPdJKsKvVkugj57D4Db2gfYvTnu5oheZ | button | Yes, Delete": 2,
+          "5cBihvWoBMPrrrF58EGGVaLBjrcexgJeTPdJKsKvVkugj57D4Db2gfYvTnu5oheZ | a | No, don't delete": 2,
+          "Edit this Snippet | span | Example": 1
+        },
+        "within_scope": {
+          "added": {},
+          "removed": {
+            "body | li | Expires in: 6 days, 23 hours": 1,
+            "body | strong | Python": 1,
+            "body | a | Delete Now": 2,
+            "body | a | Raw": 2,
+            "body | a | Slim": 2,
+            "body | textarea | Example": 1,
+            "body | textarea | ": 1,
+            "body | textarea value | Example": 1,
+            "body | a | Copy Snippet": 2,
+            "body | a | Edit Snippet": 2,
+            "body | label | Wordwrap": 1,
+            "body | input state | [[\"checked\",false]]": 1,
+            "body | input | Wordwrap": 1
+          }
+        },
+        "url_before": "http://127.0.0.1:18749/7oYc",
+        "url_after": "http://127.0.0.1:18749/7oYc/slim"
+      }
+    }
+  ]
+}
