@@ -145,3 +145,4 @@ python -m unittest discover -s graph_agent/tests
 ## 참고 문헌
 
 - Byunggill Joe, Saim Shin (2026). <i>Overcoming contextless web markup text translation: A parallel and selective Q&A-driven LLM approach</i>. Expert Systems With Applications, 331, 133227. <a href="https://doi.org/10.1016/j.eswa.2026.133227">DOI: 10.1016/j.eswa.2026.133227</a> · <a href="https://github.com/byunggilljoe/contextless-web-translation">공식 저장소</a>
+- Mingxian Yu, Siqi Luo, Xu Chen (2026). <i>GraphPilot: GUI Task Automation with One-Step LLM Reasoning Powered by Knowledge Graph</i>. arXiv preprint arXiv:2601.17418. <a href="https://arxiv.org/abs/2601.17418">arXiv:2601.17418</a>
