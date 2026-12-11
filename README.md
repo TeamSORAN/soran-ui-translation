@@ -73,8 +73,6 @@
 | 정적 주변 HTML 문맥 (Joe & Shin, 2026 / HTML QA) | 4.39 | 4.40 | 4.395 | <code>123 / 52 / 6 / 19</code> | <code>271.99</code> |
 | 원문 단독 번역 | 4.37 | 4.27 | 4.320 | <code>112 / 64 / 0 / 24</code> | <code>69.14</code> |
 
-> 참고: 별도로 진행한 [장문의 규칙 강화 프롬프트 실험](evaluation/eval_ui_100_comparison.py)에서는 평가셋 A에서 4.77점을 기록했으나 홀드아웃 검증셋 B에서는 4.56–4.60점으로 하락해 과적합이 확인되었습니다. 반면 <b>추가 규칙 없이 기본 1줄 지시문과 정제된 경량 그래프만 제공한 제안 방식</b>이 가장 높은 일반화 성능(통합 4.710)을 보였습니다.
-
 #### 대표 개선 사례 (실제 스냅샷 기준 Worst vs Best 비교)
 
 > 아래 이미지는 200문항 실험에서 실제 수집한 클릭 전·후 스냅샷과 블라인드 평가(<code>qwen3.8-flash</code>) 결과를 그대로 비교한 사례입니다.
@@ -94,7 +92,6 @@ soran-ui-translation/
 ├── evaluation/                          # 핵심 평가 파이프라인, 제안 경량 그래프, 절제 실험 & 결과
 │   ├── eval_200_pure_context.py         # 제안 결정론적 경량 UI 그래프 + 200문항 평가 스크립트
 │   ├── eval_200_preserved_and_compact.py# DOM 보존 그래프 및 간선별 조건부 분기 200문항 대조
-│   ├── eval_ui_100_comparison.py        # 홀드아웃 100문항 추가 대조 실험
 │   ├── context_control.py               # 클릭 전후 원시 HTML 맥락 기준선 실험
 │   ├── context_plus_functions.py        # 화면·요소 요약 추가 절제 실험
 │   ├── context_split_functions.py       # 화면/요소 요약 분리 절제 실험

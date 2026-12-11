@@ -8,6 +8,7 @@ from contextlib import closing
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 import sqlite3
 from statistics import mean
 
@@ -24,11 +25,6 @@ from evaluation.context_plus_structural_graph import (
     extract_preclick_hierarchy,
 )
 from evaluation.dom_context import _conditional_click, build_observed_changes
-from evaluation.eval_ui_100_comparison import (
-    compute_source_vs_destination_relation,
-    extract_tight_siblings,
-    prepend_graph_header,
-)
 from evaluation.fresh_translation import paper, paper_sample
 from evaluation.openai_batch import BatchQueue, MAX_REQUESTS
 from evaluation.openai_client import resolve_openai_api_key
@@ -39,6 +35,102 @@ NEW_METHODS = ("prepended_clean_graph", "compact_clean_graph")
 ALL_METHODS = ("source_only", "html_qa", "graph_agent", "judge_context_only", *NEW_METHODS)
 CACHE = control.RUNS / "combined-200-pure-context"
 OUT = p.HERE / "results" / "combined-200-pure-context"
+
+
+def extract_tight_siblings(target_el: Tag) -> list[str]:
+    """Prefer immediate tight list/group (2-25 interactive children) before falling back to section/footer."""
+    candidates_containers = []
+    li_parent = target_el.find_parent("li")
+    if li_parent and isinstance(li_parent.parent, Tag):
+        candidates_containers.append(li_parent.parent)
+    if isinstance(target_el.parent, Tag):
+        candidates_containers.append(target_el.parent)
+    for tag_name in ("ul", "ol", "fieldset", "nav", "tr"):
+        p_el = target_el.find_parent(tag_name)
+        if p_el is not None:
+            candidates_containers.append(p_el)
+
+    chosen = None
+    for cont in candidates_containers:
+        if cont.name == "body":
+            continue
+        elems = cont.find_all(attrs={"data-element": True})
+        if 2 <= len(elems) <= 25:
+            chosen = cont
+            break
+        if chosen is None and len(elems) >= 2:
+            chosen = cont
+
+    if chosen is None:
+        chosen = (
+            target_el.find_parent(["ul", "ol", "fieldset", "nav", "tr"])
+            or target_el.find_parent(["section", "article", "footer", "header", "aside"])
+            or target_el.parent
+        )
+    if not isinstance(chosen, Tag):
+        return []
+
+    sibs, seen = [], set()
+    for child in chosen.find_all(attrs={"data-element": True}):
+        lbl = _control_label(child)
+        if not lbl or len(lbl) > 80:
+            continue
+        mark = f"[TARGET] {lbl}" if child is target_el else lbl
+        if mark not in seen:
+            seen.add(mark)
+            sibs.append(mark)
+    if len(sibs) > 15:
+        t_idx = next((i for i, s in enumerate(sibs) if s.startswith("[TARGET]")), 0)
+        start = max(0, t_idx - 7)
+        sibs = sibs[start:min(len(sibs), start + 15)]
+    return sibs
+
+
+def _content_tokens(text: str) -> list[str]:
+    stop = {"the", "a", "an", "of", "for", "and", "or", "in", "on", "to", "with", "at", "by", "from"}
+    toks = re.findall(r"[a-z0-9]+", (text or "").lower())
+    return [t for t in toks if t not in stop]
+
+
+def compute_source_vs_destination_relation(source: str, post_outline: dict | None) -> str:
+    if post_outline is None:
+        return "no_destination_change"
+    src_low = _norm(source).lower()
+    h1s = [_norm(h).rstrip("¶").strip().lower() for h in (post_outline.get("primary_headings_h1") or [])]
+    title_after = _norm(post_outline.get("title_after") or "").lower()
+    title_head = re.split(r"\s*[|\-–—:]\s*", title_after)[0].strip() if title_after else ""
+
+    if src_low in h1s or (title_head and src_low == title_head):
+        return "exact_heading_match"
+
+    src_toks = _content_tokens(source)
+    if not src_toks:
+        return "destination_heading_paraphrased_or_redirected"
+
+    for cand in [*h1s, title_after]:
+        cand_toks = set(_content_tokens(cand))
+        if not cand_toks:
+            continue
+        matched = all(any(ct.startswith(st[:5]) or st.startswith(ct[:5]) for ct in cand_toks) for st in src_toks)
+        if matched:
+            if len(cand_toks) <= len(src_toks) and len(src_toks) >= 2:
+                return "exact_heading_match"
+            return "expanded_in_destination_heading"
+    return "destination_heading_paraphrased_or_redirected"
+
+
+def prepend_graph_header(orig_user: str, header: dict) -> str:
+    marker = "\n\n== Fragment of a webpage"
+    head_part, sep, dom_part = orig_user.partition(marker)
+    if not sep:
+        raise ValueError("Expected webpage fragment marker in control prompt")
+    return (
+        head_part
+        + "\n\n== UI Interaction Graph Structure (Role, Hierarchy & Sibling Controls) ==\n"
+        + json.dumps(header, ensure_ascii=False, indent=2)
+        + sep
+        + dom_part
+    )
 
 
 def detect_ui_placement(target_el: Tag | None, source: str) -> tuple[str, str | None]:
