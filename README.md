@@ -1,4 +1,4 @@
-![SORAN: 결정론적 경량 구조화 UI 그래프 기반 웹 UI 번역](docs/assets/soran-hero-banner.png)
+![SORAN: 결정론적 경량 구조화 UI 그래프 기반 웹 UI 번역](docs/assets/hero-banner.png)
 
 경희대학교 2026-2 데이터분석캡스톤디자인 <b>Team SORAN(소란)</b>의 웹 UI 번역 연구·평가·시연 통합 저장소입니다.
 
