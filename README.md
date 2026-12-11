@@ -2,16 +2,18 @@
 
 경희대학교 2026-2 데이터분석캡스톤디자인 <b>Team SORAN(소란)</b>의 웹 UI 번역 연구·평가·시연 통합 저장소입니다.
 
-웹 UI의 버튼·메뉴·링크는 대부분 1–2단어로 짧아 원문 텍스트만으로는 정확한 의미를 파악하기 어렵습니다. 본 연구는 기존 LLM 에이전트 기반 그래프(GraphPilot)가 문항당 약 10.8만 토큰에 달하는 높은 탐색 비용과 LLM 요약에 의한 해석 편향 문제를 안고 있음을 절제 실험으로 규명했습니다. 이를 해결하기 위해 <b>LLM 호출 없이 100% 결정론적 DOM 파싱으로 클릭 전·후 핵심 사실만 압축하는 경량 구조화 UI 그래프</b>를 제안하고 검증했습니다.
+웹 UI의 버튼·메뉴·링크는 대부분 1–2단어로 짧아 원문 텍스트만으로는 정확한 의미를 파악하기 어렵습니다. 이를 해결하기 위한 선행연구인 <b>Joe & Shin(2026)</b>은 클릭 전 정적 HTML의 주변 문맥을 활용한 선택적 Q&A 번역(<code>HTML QA</code>)을 제안했습니다. 그러나 정적 화면 텍스트만으로는 실제로 클릭했을 때 어떤 화면으로 이동하거나 어떤 상태 변화가 일어나는지 알 수 없어, 상호작용이 수반되는 웹 UI 요소를 정확히 번역하는 데 한계가 있습니다.
+
+본 연구는 선행연구의 정적 주변 문맥을 <b>클릭 전·후 상호작용을 포착하는 UI 그래프 구조</b>로 확장하는 것을 목표로 합니다. 먼저 클릭 전후 상호작용을 탐색하는 기존 LLM 에이전트 기반 그래프(GraphPilot)를 검증했으나, 문항당 약 10.8만 토큰의 막대한 탐색 비용과 LLM 요약에 의한 해석 편향으로 인해 객관적 전후 원시 HTML 맥락보다 오히려 성능이 떨어지는 한계를 발견했습니다. 이에 본 연구는 <b>LLM 호출 없이 100% 결정론적 DOM 파싱만으로 클릭 전·후 핵심 구조와 전이 관계를 압축하는 경량 구조화 UI 그래프</b>를 제안하고 검증했습니다.
 
 ---
 
 ## 핵심 요약
 
-- <b>자동 평가 LLM 선정</b>: 사람 평가(30문항 · 11명 · 1,012건 응답) 대비 MAE가 가장 낮은 <code>qwen3.8-flash</code>(<b><code>0.632727</code></b>, 15개 후보 모델 중 1위)를 블라인드 평가 모델로 선정했습니다.
-- <b>기존 그래프 방식의 한계 규명</b>: 200문항 기준 기존 그래프 에이전트(GraphPilot)는 <code>4.555</code>점(<code>108,266.04</code> tok/건)에 머물러, 클릭 전후 원시 HTML·DOM 맥락만 그대로 제공한 기준선(<code>4.685</code>점, <code>7,982.07</code> tok/건)보다 오히려 성능이 낮았습니다.
+- <b>자동 평가 LLM 선정</b>: 선행연구(Joe & Shin, 2026)의 5점 평가 척도와 하이브리드 인간–LLM 평가자 선정 방식을 적용하여, 사람 평가(30문항 · 11명 · 1,012건 응답) 대비 MAE가 가장 낮은 <code>qwen3.8-flash</code>(<b><code>0.632727</code></b>, 15개 후보 모델 중 1위)를 블라인드 평가 모델로 선정했습니다.
+- <b>정적 문맥 및 기존 그래프 방식의 한계 규명</b>: 200문항 인터랙티브 UI 평가에서 정적 주변 HTML 문맥(Joe & Shin, 2026 / <code>HTML QA</code>)은 <code>4.395</code>점에 머물러 클릭 후 상호작용 정보의 필요성을 확인했습니다. 이어 검증한 기존 그래프 에이전트(GraphPilot) 역시 <code>4.555</code>점(<code>108,266.04</code> tok/건)으로, 클릭 전후 원시 HTML 맥락만 그대로 제공한 기준선(<code>4.685</code>점, <code>7,982.07</code> tok/건)보다 오히려 성능이 낮았습니다.
 - <b>제안 경량 UI 그래프 성과 (200문항 통합)</b>:
-  - 전체 평균 <b><code>4.710 / 5.0</code> (전체 대조 방식 중 1위)</b>, 홀드아웃 검증셋(100문항) 치명적 오역(2점) <b>0건</b>
+  - 전체 평균 <b><code>4.710 / 5.0</code> (전체 대조 방식 중 1위)</b>, 선행연구 <code>HTML QA</code>(<code>4.395</code>) 대비 <b><code>+0.315</code>점</b> 향상, 홀드아웃 검증셋(100문항) 치명적 오역(2점) <b>0건</b>
   - 문항당 평균 <b><code>1,187.95</code> 토큰</b>으로 기존 GraphPilot 대비 <b>약 91배</b>, 클릭 전후 원시 HTML 맥락 대비 <b>약 6.7배</b> 절감
   - 문장 내 인라인 링크 자동 판별 19건 중 <b>17건 만점(5점)</b>, <b>2점 0건</b>
 
@@ -68,7 +70,7 @@
 | DOM 구조 보존 그래프 (대안 그래프) | 4.65 | 4.64 | 4.645 | <code>147 / 39 / 10 / 4</code> | <code>5,091.11</code> |
 | 원시 HTML + 제안 그래프 병행 | 4.62 | 4.58 | 4.600 | <code>139 / 47 / 9 / 5</code> | <code>8,317.98</code> |
 | 기존 그래프 에이전트 (GraphPilot) | 4.53 | 4.58 | 4.555 | <code>142 / 37 / 11 / 10</code> | <code>108,266.04</code> |
-| 주변 HTML 문맥 (HTML QA) | 4.39 | 4.40 | 4.395 | <code>123 / 52 / 6 / 19</code> | <code>271.99</code> |
+| 정적 주변 HTML 문맥 (Joe & Shin, 2026 / HTML QA) | 4.39 | 4.40 | 4.395 | <code>123 / 52 / 6 / 19</code> | <code>271.99</code> |
 | 원문 단독 번역 | 4.37 | 4.27 | 4.320 | <code>112 / 64 / 0 / 24</code> | <code>69.14</code> |
 
 > 참고: 별도로 진행한 장문의 규칙 강화 프롬프트 실험(<code>evaluation/eval_ui_100_comparison.py</code>)에서는 평가셋 A에서 4.77점을 기록했으나 홀드아웃 검증셋 B에서는 4.56–4.60점으로 하락해 과적합이 확인되었습니다. 반면 <b>추가 규칙 없이 기본 1줄 지시문과 정제된 경량 그래프만 제공한 제안 방식</b>이 가장 높은 일반화 성능(통합 4.710)을 보였습니다.
@@ -107,7 +109,7 @@ soran-ui-translation/
 ├── judge-results/                       # 15개 후보 Judge 모델 MAE 평가 결과 아카이브
 ├── docs/                                # Judge 선정 보고서, 100문항 절제 문서, README 시각 자료
 ├── demos/soran/                         # SORAN UI 번역 정적 시연 데모 (오프라인 HTML 포함)
-└── contextless-web-translation/         # 선행연구(HTML QA) 기준선 서브모듈
+└── contextless-web-translation/         # 선행연구(Joe & Shin, 2026 / HTML QA) 기준선 서브모듈
 ```
 
 ---
@@ -140,3 +142,9 @@ python -m unittest discover -s graph_agent/tests
 ### 4. 정적 UI 번역 시연 데모
 
 [`demos/soran/`](demos/soran/README.md)의 <code>dist/offline.html</code>을 브라우저로 열거나 로컬 HTTP 서버로 시연 화면을 바로 확인할 수 있습니다.
+
+---
+
+## 참고 문헌
+
+- Byunggill Joe, Saim Shin (2026). <i>Overcoming contextless web markup text translation: A parallel and selective Q&A-driven LLM approach</i>. Expert Systems With Applications, 331, 133227. <a href="https://doi.org/10.1016/j.eswa.2026.133227">DOI: 10.1016/j.eswa.2026.133227</a> · <a href="https://github.com/byunggilljoe/contextless-web-translation">공식 저장소</a>
