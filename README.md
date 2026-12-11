@@ -1,8 +1,8 @@
-![SORAN — 결정론적 경량 구조화 UI 그래프 기반 웹 UI 번역](docs/assets/soran-hero-banner.png)
+![SORAN: 결정론적 경량 구조화 UI 그래프 기반 웹 UI 번역](docs/assets/soran-hero-banner.png)
 
 경희대학교 2026-2 데이터분석캡스톤디자인 <b>Team SORAN(소란)</b>의 웹 UI 번역 연구·평가·시연 통합 저장소입니다.
 
-웹 UI의 버튼·메뉴·링크는 대부분 1–2단어로 짧아 원문만으로는 다의성 해소가 어렵습니다(예: <code>Press</code> → <code>누르기</code> vs <code>뉴스룸</code>). 본 연구는 기존 LLM 에이전트 기반 그래프(GraphPilot)의 한계—높은 탐색 비용(문항당 약 10.8만 토큰)과 LLM 요약에 의한 해석 편향—를 절제 실험으로 규명하고, <b>LLM 호출 없이 100% 결정론적 DOM 파싱으로 클릭 전·후 핵심 사실만 압축하는 경량 구조화 UI 그래프</b>를 제안·검증했습니다.
+웹 UI의 버튼·메뉴·링크는 대부분 1–2단어로 짧아 원문 텍스트만으로는 정확한 의미를 파악하기 어렵습니다. 본 연구는 기존 LLM 에이전트 기반 그래프(GraphPilot)가 문항당 약 10.8만 토큰에 달하는 높은 탐색 비용과 LLM 요약에 의한 해석 편향 문제를 안고 있음을 절제 실험으로 규명했습니다. 이를 해결하기 위해 <b>LLM 호출 없이 100% 결정론적 DOM 파싱으로 클릭 전·후 핵심 사실만 압축하는 경량 구조화 UI 그래프</b>를 제안하고 검증했습니다.
 
 ---
 
@@ -24,7 +24,7 @@
 ![결정론적 경량 구조화 UI 그래프 구조도](docs/assets/ui-graph-architecture.png)
 
 1. <b>클릭 전 UI 구조 노드</b>: URL·제목, <b>배치 유형 자동 판별</b>(단독 UI 컨트롤 181건 vs 문장 내 인라인 링크 19건 + 포함 문장 추출), 요소 역할·속성(<code>href</code>, <code>aria-label</code> 등), 조상 랜드마크·상위 제목, 병렬 형제 라벨(<code>[TARGET]</code> 표기), ±256자 국소 HTML 조각
-2. <b>상호작용 전이 간선</b>: URL·DOM 차분 비교로 <b>5가지 전이 유형</b> 자동 분류(<code>페이지 이동</code> 165건 · <code>페이지 내 UI 상태 변화</code> 18건 · <code>필터·앵커 변경</code> 11건 · <code>변화 없음</code> 4건 · <code>보안 검증 차단</code> 2건 — 봇 차단 화면 감지 시 도착 노드 자동 격리) 및 원문–도착지 제목 관계 4종
+2. <b>상호작용 전이 간선</b>: URL·DOM 차분 비교로 <b>5가지 전이 유형</b> 자동 분류(<code>페이지 이동</code> 165건 · <code>페이지 내 UI 상태 변화</code> 18건 · <code>필터·앵커 변경</code> 11건 · <code>변화 없음</code> 4건 · <code>보안 검증 차단</code> 2건, 봇 차단 화면 감지 시 도착 노드 자동 격리) 및 원문–도착지 제목 관계 4종
 3. <b>클릭 후 화면 구조 노드</b>: 도착 페이지 제목, <code>h1</code> 대제목(최대 2개), <code>h2</code>/<code>h3</code> 섹션 목차(최대 10개), 활성 상태 컨트롤, 본문 주요 컨트롤 샘플(최대 12개), 본문 핵심 도입 문장(최대 5개)
 
 ---
@@ -77,9 +77,9 @@
 
 > 아래 이미지는 200문항 실험에서 실제 수집한 클릭 전·후 스냅샷(<code>before.png</code> / <code>after.png</code>)과 블라인드 평가(<code>qwen3.8-flash</code>) 결과를 그대로 비교한 사례입니다.
 
-![사례 1 — mathoverflow.net 푸터 Press 번역 비교 (Worst vs Best)](docs/assets/case-press-comparison.png)
+![사례 1: mathoverflow.net 푸터 Press 번역 비교 (Worst vs Best)](docs/assets/case-press-comparison.png)
 
-![사례 2 — nps.gov 메인 카드 Natural Highs 번역 비교 (Worst vs Best)](docs/assets/case-natural-highs-comparison.png)
+![사례 2: nps.gov 메인 카드 Natural Highs 번역 비교 (Worst vs Best)](docs/assets/case-natural-highs-comparison.png)
 
 - <b>문장 내 인라인 링크 자동 판별 사례 (<code>debian.org</code> 본문의 <code>"available"</code>)</b>: 원문 단독 <code>사용 가능</code>(4점) → 문장 내 인라인 링크 자동 탐지 + 포함 문장(<code>"Web site source code is available."</code>) + 도착지 GitLab 저장소 결합으로 <b>제안 경량 UI 그래프 <code>공개되어 있습니다</code>(5점, <code>971</code> tok)</b> 달성 (전체 인라인 링크 19건 중 17건 5점 만점 · 2점 0건).
 
