@@ -21,7 +21,7 @@
 
 ## 제안 아키텍처: 결정론적 경량 구조화 UI 그래프
 
-별도의 LLM 요약이나 탐색 에이전트 없이, 클릭 전·후 DOM 스냅샷에서 규칙 기반 파서(<code>evaluation/eval_200_pure_context.py</code>)가 두 개의 노드와 하나의 전이 간선으로 구성된 JSON을 결정론적으로 생성하고 기본 1줄 번역 지시문과 함께 전달합니다.
+별도의 LLM 요약이나 탐색 에이전트 없이, 클릭 전·후 DOM 스냅샷에서 [규칙 기반 파서](evaluation/eval_200_pure_context.py)가 두 개의 노드와 하나의 전이 간선으로 구성된 JSON을 결정론적으로 생성하고 기본 1줄 번역 지시문과 함께 전달합니다.
 
 ![결정론적 경량 구조화 UI 그래프 구조도](docs/assets/ui-graph-architecture.png)
 
@@ -43,7 +43,7 @@
 | 4 | <code>gpt-6-luna</code> | <code>0.666061</code> | 12 / 0.707071 | 1 / 0.604545 |
 | 5 | <code>qwen4-max</code> | <code>0.671515</code> | 1 / 0.618182 | 13 / 0.751515 |
 
-> 전체 15개 모델 상세 비교 및 방법론은 [`docs/llm-judge-selection.md`](docs/llm-judge-selection.md)와 [`judge-results/`](judge-results/)에서 확인할 수 있습니다.
+> 전체 15개 모델 상세 비교 및 방법론은 [자동 평가 모델 선정 보고서](docs/llm-judge-selection.md)와 [전체 평가 결과 아카이브](judge-results/)에서 확인할 수 있습니다.
 
 ### 2. 기존 GraphPilot 한계 규명 절제 실험 (`interactive-graph-eval-100`, 100문항)
 
@@ -56,7 +56,7 @@
 | 기존 GraphPilot − 주변 HTML | 4.61 | vs 기존 GraphPilot: 9 / 86 / 5 | 최종 호출 <code>2,392.31</code> tok (기존 <code>2,529.80</code> tok) |
 | 기존 GraphPilot − 조작·변화 | 4.51 | vs 기존 GraphPilot: 8 / 81 / 11 | 클릭 후 관찰 제거 시 성능 하락 |
 
-> 상세 사례 및 검증 해시는 [`docs/2026-12-06-interactive-graph-eval-100/README.md`](docs/2026-12-06-interactive-graph-eval-100/README.md)에 정리되어 있습니다.
+> 상세 사례 및 검증 해시는 [100문항 절제 실험 상세 보고서](docs/2026-12-06-interactive-graph-eval-100/README.md)에 정리되어 있습니다.
 
 ### 3. 200문항 종합 대조 실험 리더보드
 
@@ -73,11 +73,11 @@
 | 정적 주변 HTML 문맥 (Joe & Shin, 2026 / HTML QA) | 4.39 | 4.40 | 4.395 | <code>123 / 52 / 6 / 19</code> | <code>271.99</code> |
 | 원문 단독 번역 | 4.37 | 4.27 | 4.320 | <code>112 / 64 / 0 / 24</code> | <code>69.14</code> |
 
-> 참고: 별도로 진행한 장문의 규칙 강화 프롬프트 실험(<code>evaluation/eval_ui_100_comparison.py</code>)에서는 평가셋 A에서 4.77점을 기록했으나 홀드아웃 검증셋 B에서는 4.56–4.60점으로 하락해 과적합이 확인되었습니다. 반면 <b>추가 규칙 없이 기본 1줄 지시문과 정제된 경량 그래프만 제공한 제안 방식</b>이 가장 높은 일반화 성능(통합 4.710)을 보였습니다.
+> 참고: 별도로 진행한 [장문의 규칙 강화 프롬프트 실험](evaluation/eval_ui_100_comparison.py)에서는 평가셋 A에서 4.77점을 기록했으나 홀드아웃 검증셋 B에서는 4.56–4.60점으로 하락해 과적합이 확인되었습니다. 반면 <b>추가 규칙 없이 기본 1줄 지시문과 정제된 경량 그래프만 제공한 제안 방식</b>이 가장 높은 일반화 성능(통합 4.710)을 보였습니다.
 
 #### 대표 개선 사례 (실제 스냅샷 기준 Worst vs Best 비교)
 
-> 아래 이미지는 200문항 실험에서 실제 수집한 클릭 전·후 스냅샷(<code>before.png</code> / <code>after.png</code>)과 블라인드 평가(<code>qwen3.8-flash</code>) 결과를 그대로 비교한 사례입니다.
+> 아래 이미지는 200문항 실험에서 실제 수집한 클릭 전·후 스냅샷과 블라인드 평가(<code>qwen3.8-flash</code>) 결과를 그대로 비교한 사례입니다.
 
 ![사례 1: mathoverflow.net 푸터 Press 번역 비교 (Worst vs Best)](docs/assets/case-press-comparison.png)
 
@@ -136,12 +136,12 @@ python -m unittest discover -s graph_agent/tests
 
 ### 3. 라이브 수집·평가 실행 (선택)
 
-1. <code>.env.example</code>을 <code>.env</code>로 복사한 뒤 <code>OPENAI_API_KEY</code>와 <code>BAZE_API_KEY</code>를 입력합니다.
-2. Chromium을 설치하고(<code>python -m playwright install chromium</code>) 평가 파이프라인을 실행합니다. 자세한 단계별 명령은 [`evaluation/README.md`](evaluation/README.md)를 참고하세요.
+1. [<code>.env.example</code>](.env.example)을 <code>.env</code>로 복사한 뒤 <code>OPENAI_API_KEY</code>와 <code>BAZE_API_KEY</code>를 입력합니다.
+2. Chromium을 설치하고(<code>python -m playwright install chromium</code>) 평가 파이프라인을 실행합니다. 자세한 단계별 명령은 [평가 파이프라인 실행 가이드](evaluation/README.md)를 참고하세요.
 
 ### 4. 정적 UI 번역 시연 데모
 
-[`demos/soran/`](demos/soran/README.md)의 <code>dist/offline.html</code>을 브라우저로 열거나 로컬 HTTP 서버로 시연 화면을 바로 확인할 수 있습니다.
+[정적 시연 데모 안내](demos/soran/README.md)를 참고하여 [오프라인 데모 페이지](demos/soran/dist/offline.html)를 브라우저로 열거나 로컬 HTTP 서버로 시연 화면을 바로 확인할 수 있습니다.
 
 ---
 
