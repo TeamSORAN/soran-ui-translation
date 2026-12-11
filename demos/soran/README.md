@@ -26,17 +26,19 @@ python3 -m http.server 4173 --directory dist --bind 127.0.0.1
 
 브라우저에서 http://127.0.0.1:4173 을 여세요. 설치·API 키가 필요하지 않습니다.
 
-`dist/index.html`을 브라우저로 직접 열어도 작동합니다. 별도로 제공한 `outputs/soran-service-demo/SORAN-시연.html`은 CSS, 스크립트, 미리보기 페이지가 모두 들어 있는 단일 파일입니다.
+`dist/index.html`을 브라우저로 직접 열어도 작동합니다. 함께 제공되는 `dist/offline.html`은 CSS, 스크립트, 미리보기 페이지가 모두 들어 있는 단일 오프라인 파일입니다.
 
 ## 구조
 
 - `dist/index.html`, `styles.css`, `app.js`: Codex 스타일 채팅과 시연 재생
+- `dist/offline.html`: 외부 리소스 없이 바로 열 수 있는 단일 오프라인 HTML 번들
 - `build_demo.py`: 가상 Gather 페이지와 34개 번역 키 생성
+- `package_offline.py`: `dist/offline.html` 단일 오프라인 번들 생성 스크립트
 - `dist/demo-data.js`: 영어/한국어 페이지와 번역 데이터
 - `dist/page-before.html`, `page-after.html`: 전후 정적 페이지
 - `dist/ko.json`: 한국어 리소스
 
-변경 후 `python3 build_demo.py`로 페이지와 번역 데이터 파일을 다시 생성할 수 있습니다.
+변경 후 `python3 build_demo.py`로 페이지와 번역 데이터 파일을 다시 생성하고, `python3 package_offline.py`로 단일 오프라인 HTML을 다시 묶을 수 있습니다.
 
 ## 그래프와 시연용 코드
 

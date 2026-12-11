@@ -174,7 +174,7 @@ def main():
         "- Traffic은 사이드바 분류명과 대시보드 카드 제목이 동시에 일치했다. CSV의 세 입력 필드로 원래 의도한 위치를 특정할 수 없었다.",
         "- 각 번호의 result.json에는 선택한 결과뿐 아니라 시도별 종료 이유와 토큰도 있다. API 반환 문구를 그대로 표시하며 원문과 동일한 출력은 별도로 표기했다.",
     ]
-    (OUT / "README.md").write_text("\n".join(md) + "\n")
+    (OUT / "README.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print(totals)
 
 

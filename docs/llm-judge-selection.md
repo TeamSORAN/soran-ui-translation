@@ -14,7 +14,7 @@ Joe와 Shin(2026)은 같은 번역에 대해 사람들의 평균 점수와 각 �
 | 참가자별 실제 응답 | 1,012건 | 후보마다 같은 11명의 평점을 평균해 사람 기준값 산출 |
 | 문항 × 번역 방식 | 150행 | 후보 점수를 해당 방식에 연결해 최종 MAE 산출 |
 
-사람 평균은 실제 응답에서 계산한다. 문항별 평점 파일은 같은 응답을 150행으로 요약한 자료다. [실제 응답](../experiments/data/survey-11/responses.csv) · [문항별 평점](../experiments/data/survey-11/item-ratings.csv) · [계산된 사람 평균](../judge-results/conditional/human_means.csv)
+사람 평균은 11명의 설문 응답(1,012건)에서 계산하며, 문항별 평점(150행)으로 집계한다. [계산된 사람 평균](../judge-results/conditional/human_means.csv)
 
 ## 2. 블라인드 채점과 맥락 선택
 
@@ -71,5 +71,5 @@ python experiments/select_translation_judge.py --context conditional --show-prom
 ```
 
 - **저장된 점수 확인.** `ratings-*.csv`에는 모델별 고유 후보 92개의 점수·원문 응답이, `comparisons-*.csv`에는 150개 문항·방식별 비교 행이 있다. 후자의 `absolute_error` 열 평균이 전체 MAE다. 조건별 MAE는 `question`으로 `context-audit.csv`의 `mode`를 연결하고 `before_after`와 `before_only`별로 같은 열을 평균한다. [Qwen 후보별 응답](../judge-results/conditional/ratings-baze_qwen3.8-flash.csv) · [Qwen 150행 비교표](../judge-results/conditional/comparisons-baze_qwen3.8-flash.csv) · [문항별 맥락](../judge-results/conditional/context-audit.csv)
-- **채점 실행.** BAZE 모델은 `--baze-models`와 `BAZE_API_KEY`, EXAONE은 `--models k-exaone_v2.5`와 `EXAONE_API_KEY`를 사용한다. Gemini는 `GEMINI_API_KEY`로 모델별 배치를 제출하고 결과를 수집한다. [실행 예시](../experiments/README.md) · [제공자 설정](../experiments/judge-selection/providers.json) · [Gemini Batch 실행기](../experiments/gemini_batch_judge.py)
-- **별도 100문항에 적용.** `evaluation/run_eval.py judge`의 기본 모드도 대상 클릭의 변화 유무에 따라 맥락을 선택한다. 이 데이터셋은 100문항 모두에서 변화가 확인돼 두 번역 후보씩 200개 입력이 DOM 조건에 해당한다. 이 단계에서는 두 번역 방식의 점수를 비교하며, 위 평가자 선정에는 11명 설문의 30문항을 사용한다. [평가 실행 방법](../evaluation/README.md) · [100문항 데이터셋](../datasets/interactive-graph-eval-100/README.md)
+- **채점 실행.** BAZE 모델은 `--baze-models`와 `BAZE_API_KEY`, EXAONE은 `--models k-exaone_v2.5`와 `EXAONE_API_KEY`를 사용한다. Gemini는 `GEMINI_API_KEY`로 모델별 배치를 제출하고 결과를 수집한다. [평가자 선정 스크립트](../experiments/select_translation_judge.py) · [제공자 설정](../experiments/judge-selection/providers.json) · [Gemini Batch 실행기](../experiments/gemini_batch_judge.py)
+- **별도 100문항에 적용.** `evaluation/run_eval.py judge`의 기본 모드도 대상 클릭의 변화 유무에 따라 맥락을 선택한다. 이 데이터셋은 100문항 모두에서 변화가 확인돼 두 번역 후보씩 200개 입력이 DOM 조건에 해당한다. 이 단계에서는 두 번역 방식의 점수를 비교하며, 위 평가자 선정에는 11명 설문의 30문항을 사용한다. [평가 실행 방법](../evaluation/README.md) · [100문항 타깃 명세](../evaluation/datasets/interactive-graph-eval-100/targets.jsonl)

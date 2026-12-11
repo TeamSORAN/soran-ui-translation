@@ -97,6 +97,6 @@ function renderAvailableSlots(spaceId, slots) {
     ]
     graph={'demo':True,'title':'Gather 사용자 경험 그래프','goal':'원하는 공간에서 예약 가능한 시간을 확인한다','scope':'가상 Gather의 시연용 코드 5개. 자동 코드 분석 및 실제 사용자 로그 기반 그래프가 아닌 고정 예시입니다.','sources':[{'file':p,'line_count':len(c.splitlines()),'content':c} for p,c in sources.items()],'nodes':nodes,'edges':edges,'evidence':proofs,'translation':{'key':'room.availability','source':'Check availability','contextual':'예약 가능한 시간 확인하기','final':'예약 가능 시간','evidence':['E1','E2','E3','E4','E5'],'function':'openAvailability(spaceId)','meaning':'선택한 공간과 날짜에 대해 예약 가능한 시간 목록을 확인한다'}}
     for p,c in sources.items():
-      dest=output/'demo-source'/p;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(c)
-    (output/'experience-graph.json').write_text(json.dumps(graph,ensure_ascii=False,indent=2)+'\n')
+      dest=output/'demo-source'/p;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(c, encoding='utf-8')
+    (output/'experience-graph.json').write_text(json.dumps(graph,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
     return graph

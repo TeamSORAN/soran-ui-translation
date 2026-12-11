@@ -84,11 +84,11 @@
 | 원문 단독 | 4.285 | 69.30 | 19,196 |
 | 블라인드 채점 | — | 25,165.14 | 6,970,744 |
 
-그래프 기반에는 탐색과 기능 해석이 포함된다. 번역 831건에서 문항별 고유 후보 694개를 채점했다. 새 화면을 수집한 문항은 271개, 데이터셋에 저장된 화면을 사용한 문항은 6개다. [초기 200문항 결과](runs/ui-200-results/) · [추가 77문항 및 누적 177문항 결과](runs/ui-177-results/) · [누적 표본의 문항별 토큰](runs/ui-177-results/tokens-by-item.csv)
+그래프 기반에는 탐색과 기능 해석이 포함된다. 번역 831건에서 문항별 고유 후보 694개를 채점했다. 새 화면을 수집한 문항은 271개, 데이터셋에 저장된 화면을 사용한 문항은 6개다. (로컬 실행 시 상세 결과는 `evaluation/runs/ui-200-results/` 및 `evaluation/runs/ui-177-results/`에 생성된다.)
 
 ## 200문항 신규 수집 및 평가
 
-[`evaluation.pipeline`](pipeline.py)는 [첫 번째 100건](datasets/interactive-graph-eval-100/targets.jsonl)과 [두 번째 100건](datasets/interactive-graph-ui-100-20261203/targets.jsonl)의 **진입 URL**에서 Chromium을 열어 각 요소를 다시 찾는다. 두 입력 파일에는 원본 문항 ID, 사이트, 도메인, 분야, 진입 URL, 영어 원문, 요소 역할만 담았다. 출처는 각각 [기존 데이터셋](../datasets/interactive-graph-eval-100/dataset.csv)과 [누적 검증표본](../experiments/data/interactive-graph-ui/누적_검증표본.csv)의 1차 수집분이다. 두 표본 모두 과거 번역 간 의미 차이가 관찰된 사례로 선별되어 결과 평균의 해석 범위도 이 표본이다.
+[`evaluation.pipeline`](pipeline.py)는 [첫 번째 100건](datasets/interactive-graph-eval-100/targets.jsonl)과 [두 번째 100건](datasets/interactive-graph-ui-100-20261203/targets.jsonl)의 **진입 URL**에서 Chromium을 열어 각 요소를 다시 찾는다. 두 입력 파일에는 원본 문항 ID, 사이트, 도메인, 분야, 진입 URL, 영어 원문, 요소 역할만 담았다. 두 표본 모두 과거 번역 간 의미 차이가 관찰된 사례로 선별되어 결과 평균의 해석 범위도 이 표본이다.
 
 저장소 루트에서 Python 3.11 이상으로 실행한다. 먼저 입력과 실험 규모를 확인할 수 있다.
 
@@ -108,7 +108,7 @@ python -m evaluation.pipeline run
 | 번역 방식 | GPT-6.2 Sol에 주는 입력 |
 | --- | --- |
 | `graph_agent` | [graph_agent](../graph_agent/)가 탐색한 화면, 요소 기능, 실제 전후 변화, 대상 표시 HTML로 구성한 원래 번역 프롬프트 |
-| `html_qa` | [선행연구 실행기](../contextless-web-translation/run.py)의 `fragment(window=128)`, `qa_messages`, `parse_translation`. 대상 조작 직전 HTML에서 표시한 원문 양옆 각 128자 |
+| `html_qa` | 선행연구 서브모듈(`contextless-web-translation/run.py`)의 `fragment(window=128)`, `qa_messages`, `parse_translation`. 대상 조작 직전 HTML에서 표시한 원문 양옆 각 128자 |
 | `source_only` | 그래프 번역과 같은 시스템 지침 중 간결하고 자연스러운 한국어 UI 문구 하나를 요구하는 문장과 영어 원문만 제공 |
 
 탐색 결정, 그래프 기능 해석, 세 번역 조건은 모두 OpenAI Batch API에서 `/v1/responses`로 처리한다. 모델은 `gpt-6.2-sol`, 추론 강도는 `low`다. 같은 입력·출력 토큰량 기준으로 동기 API 대비 비용이 50% 낮다. 24시간 처리 창은 제출한 배치 하나에 적용된다. [OpenAI Batch 안내](https://developers.openai.com/api/docs/guides/batch)
@@ -134,69 +134,67 @@ python -m evaluation.pipeline report
 
 ## 기존 100문항 저장 스냅샷 평가 (`run_eval.py`)
 
-`capstone-ui-translation` 저장소 내부만으로 독립 실행되는 OpenAI API 평가 도구입니다.  
-외부 경로 의존 없이 저장소 내부의 벤더 HTML 정제기([`graph_agent/vendor/joe_shin/process_html.py`](../graph_agent/vendor/joe_shin/process_html.py))와 100개 평가 데이터셋([`datasets/interactive-graph-eval-100`](../datasets/interactive-graph-eval-100))의 저장된 스냅샷을 사용합니다.
+`soran-ui-translation` 저장소 내부만으로 독립 실행되는 OpenAI API 평가 도구다.
+외부 경로 의존 없이 저장소 내부의 벤더 HTML 정제기([`graph_agent/vendor/joe_shin/process_html.py`](../graph_agent/vendor/joe_shin/process_html.py))와 로컬 저장 스냅샷(`--dataset` 옵션으로 지정)을 사용한다.
 
-## 1. API 키 설정 (`.env`)
+### 1. API 키 설정 (`.env`)
 
-아래 우선순위로 `OPENAI_API_KEY`를 자동 탐색합니다(직접 `--env-file` 지정 시 최우선).
+아래 우선순위로 `OPENAI_API_KEY`를 자동 탐색한다(직접 `--env-file` 지정 시 최우선).
 
 1. `evaluation/.env`
-2. `capstone-ui-translation/.env` (저장소 루트)
+2. `soran-ui-translation/.env` (저장소 루트)
 3. `graph_agent/.env`
 4. 프로세스 환경 변수 `OPENAI_API_KEY`
 
 예시 설정:
 ```bash
-cp evaluation/.env.example .env
+cp .env.example .env
 # .env 파일에 OPENAI_API_KEY=sk-... 입력
 ```
 
-## 2. 문항별 심사 맥락
+### 2. 문항별 심사 맥락
 
-- 기본값인 **`--mode conditional`**은 두 번역 후보에 같은 근거를 제공합니다. 대상 요소의 클릭으로 URL 또는 DOM 변화가 확인된 문항은 아래 DOM 입력을 사용합니다. 변화가 없거나 비활성 정적 요소로 확인된 문항은 클릭 전 HTML만 사용합니다. 준비 클릭이 있으면 실제 대상 클릭 직전·직후 스냅샷을 선택합니다. 대상 식별이나 변화 근거가 불분명한 기록은 오류로 표시합니다.
+- 기본값인 **`--mode conditional`**은 두 번역 후보에 같은 근거를 제공한다. 대상 요소의 클릭으로 URL 또는 DOM 변화가 확인된 문항은 아래 DOM 입력을 사용한다. 변화가 없거나 비활성 정적 요소로 확인된 문항은 클릭 전 HTML만 사용한다. 준비 클릭이 있으면 실제 대상 클릭 직전·직후 스냅샷을 선택한다. 대상 식별이나 변화 근거가 불분명한 기록은 오류로 표시한다.
 - **`--mode dom` (모든 문항에 전후 DOM 제공)**
   1. **클릭 전 HTML (`±512자`)**: `s0.raw.html`에 선행연구 정제(`clean`) 및 `<TRAN_0>` 마킹 적용
   2. **클릭 후 객관적 변화 (`history.json`)**: `url_before → url_after`, 제목 변화, DOM 추가/삭제 팩트
   3. **클릭 후 가시 DOM (`s1.view.html`)**: 상호작용 직후 실제 화면 DOM(최대 32,000자)
-  - 자기 해석 편향(circularity bias)을 막기 위해 `graph_agent`가 생성한 `interpreted_page_functions` / `interpreted_element_functions`는 제외합니다.
+  - 자기 해석 편향(circularity bias)을 막기 위해 `graph_agent`가 생성한 `interpreted_page_functions` / `interpreted_element_functions`는 제외한다.
 - **`--mode static` (선행연구 방식 대조군)**: 클릭 전 `±512자` 정제 HTML만 제공
 
-세 모드 모두 번역 출처를 숨긴 **블라인드 단독 채점(1~5점)** 으로 실행됩니다. 각 결과의 `context_mode`에 실제 제공한 맥락(`dom` 또는 `static`)을, 요약의 `items_by_context_mode`에 문항 수를 기록합니다. 기본 출력 파일명은 실행 모드별로 구분합니다.
-자세한 입력 맥락, 전체 프롬프트 원문, 실제 입력 예시는 [JUDGE_PROMPT.md](./JUDGE_PROMPT.md)를 참고하세요.
+세 모드 모두 번역 출처를 숨긴 **블라인드 단독 채점(1~5점)** 으로 실행된다. 각 결과의 `context_mode`에 실제 제공한 맥락(`dom` 또는 `static`)을, 요약의 `items_by_context_mode`에 문항 수를 기록한다. 기본 출력 파일명은 실행 모드별로 구분한다.
+자세한 입력 맥락 및 채점 프롬프트 원문은 [`dom_context.py`](dom_context.py)를 참고한다.
 
-## 3. 실행 예시
+### 3. 실행 예시
 
-`graph_agent/.venv/bin/python` (또는 `evaluation/requirements.txt`가 설치된 Python)으로 실행하세요.
+저장소 루트에서 `evaluation/requirements.txt`가 설치된 Python으로 실행한다.
 
 ```bash
-cd /home/ubuntu/projects/capstone/capstone-ui-translation
-
 # 1) 객관적 상호작용 전후 DOM 맥락 JSONL 내보내기 (API 호출 없음)
-graph_agent/.venv/bin/python evaluation/run_eval.py export-contexts \
+python evaluation/run_eval.py export-contexts \
   --output evaluation/outputs/dom_contexts.jsonl
 
 # 2) 대상 클릭의 변화 유무에 따라 맥락을 선택하는 블라인드 채점
-graph_agent/.venv/bin/python evaluation/run_eval.py judge \
+python evaluation/run_eval.py judge \
   --mode conditional \
   --model gpt-6.2-sol \
   --workers 8
 
 # 3) 선행연구 정적 ±512 HTML Judge 대조 실험
-graph_agent/.venv/bin/python evaluation/run_eval.py judge \
+python evaluation/run_eval.py judge \
   --mode static \
   --model gpt-6.2-sol \
   --output evaluation/outputs/static_judge_results.jsonl \
   --summary evaluation/outputs/static_judge_summary.json
 
 # 4) 다른 OpenAI 모델(예: gpt-5.4-nano / gpt-4o)로 양측 번역 재실행 후 블라인드 채점
-graph_agent/.venv/bin/python evaluation/run_eval.py translate-prior \
+python evaluation/run_eval.py translate-prior \
   --model gpt-5.4-nano --output evaluation/outputs/prior_54nano.jsonl
 
-graph_agent/.venv/bin/python evaluation/run_eval.py translate-graph \
+python evaluation/run_eval.py translate-graph \
   --model gpt-5.4-nano --output evaluation/outputs/graph_54nano.jsonl
 
-graph_agent/.venv/bin/python evaluation/run_eval.py judge \
+python evaluation/run_eval.py judge \
   --mode conditional --model gpt-6.2-sol \
   --prior-predictions evaluation/outputs/prior_54nano.jsonl \
   --graph-predictions evaluation/outputs/graph_54nano.jsonl

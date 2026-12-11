@@ -134,7 +134,7 @@ def run_key(args, output, target):
             raise ValueError(history.get("error", history["status"]))
 
         def html(ref):
-            return (archive / "snapshots" / f"{ref}.view.html").read_text()
+            return (archive / "snapshots" / f"{ref}.view.html").read_text(encoding="utf-8")
 
         graph = build(history, html, ask, cache, model=active_model)
         save(output / "graph.json", graph)

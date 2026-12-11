@@ -92,6 +92,7 @@ soran-ui-translation/
 ├── evaluation/                          # 핵심 평가 파이프라인, 제안 경량 그래프, 절제 실험 & 결과
 │   ├── eval_200_pure_context.py         # 제안 결정론적 경량 UI 그래프 + 200문항 평가 스크립트
 │   ├── eval_200_preserved_and_compact.py# DOM 보존 그래프 및 간선별 조건부 분기 200문항 대조
+│   ├── context_plus_structural_graph.py # 클릭 전·후 UI 계층 및 전이 간선 추출 핵심 모듈
 │   ├── context_control.py               # 클릭 전후 원시 HTML 맥락 기준선 실험
 │   ├── context_plus_functions.py        # 화면·요소 요약 추가 절제 실험
 │   ├── context_split_functions.py       # 화면/요소 요약 분리 절제 실험
@@ -127,9 +128,11 @@ python -m pip install -r evaluation/requirements.txt
 # 200문항 타깃 및 파이프라인 구성 확인
 python -m evaluation.pipeline plan
 
-# GraphPilot 핵심 모듈 단위 테스트
-python -m unittest discover -s graph_agent/tests
+# GraphPilot 핵심 모듈 오프라인 단위 테스트 (브라우저 불필요)
+python -m unittest graph_agent/tests/test_graph.py graph_agent/tests/test_translation_html.py
 ```
+
+> 브라우저 기반 테스트(`test_browser.py`, `test_batch.py`)까지 포함한 전체 `graph_agent/tests`는 아래 3단계에서 Chromium을 설치한 뒤 `python -m unittest discover -s graph_agent/tests`로 실행할 수 있습니다.
 
 ### 3. 라이브 수집·평가 실행 (선택)
 
@@ -146,3 +149,12 @@ python -m unittest discover -s graph_agent/tests
 
 - Byunggill Joe, Saim Shin (2026). <i>Overcoming contextless web markup text translation: A parallel and selective Q&A-driven LLM approach</i>. Expert Systems With Applications, 331, 133227. <a href="https://doi.org/10.1016/j.eswa.2026.133227">DOI: 10.1016/j.eswa.2026.133227</a> · <a href="https://github.com/byunggilljoe/contextless-web-translation">공식 저장소</a>
 - Mingxian Yu, Siqi Luo, Xu Chen (2026). <i>GraphPilot: GUI Task Automation with One-Step LLM Reasoning Powered by Knowledge Graph</i>. arXiv preprint arXiv:2601.17418. <a href="https://arxiv.org/abs/2601.17418">arXiv:2601.17418</a>
+
+---
+
+## 팀 구성 (Team SORAN)
+
+| 역할 | 이름 | 소속 | 이메일 | GitHub |
+| :---: | :---: | --- | --- | --- |
+| 팀장 | 김연길 | 경희대학교 소프트웨어융합학과 | `mcladinz@khu.ac.kr` | [@ladinzgit](https://github.com/ladinzgit) |
+| 팀원 | 황성훈 | 경희대학교 소프트웨어융합학과 | `hwang5672@naver.com` | [@HwangSunghoon](https://github.com/HwangSunghoon) |

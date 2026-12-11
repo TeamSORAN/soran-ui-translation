@@ -1,10 +1,8 @@
 # 웹 UI 번역 그래프 에이전트
 
-30개 항목의 실제 실행 결과, 실패 사유, 키별 그래프·번역 입력과 API 사용량은 [전체 실행 보고](batch30/README.md)와 [CSV](batch30/results.csv)에서 확인할 수 있다.
+GraphPilot(Yu et al., 2026)의 Algorithm 1을 웹 UI 번역 맥락 수집에 적용한 기준선 에이전트 구현이다. Chromium으로 대상 UI 요소를 탐색·클릭하고 페이지/요소 기능 설명과 상태 전이를 그래프로 구축한 뒤 번역한다.
 
-2026년 11월 23일 CSV 일괄 실행기로 OpenResume 한 행을 다시 테스트했다. Chromium에서 `Add Job`을 클릭한 뒤 `gpt-6.2-sol`이 **경력 추가**를 반환했다. API 호출 4회에 총 28,582토큰을 사용했다. [입력 CSV](examples/openresume-csv/input.csv) · [결과 CSV](examples/openresume-csv/result/results.csv) · [API 사용량](examples/openresume-csv/result/summary.json)
-
-OpenResume의 **Add Job → 경력 추가**를 실제 Chromium과 GPT-6.2 Sol로 확인했다. 브라우저에서 `WORK EXPERIENCE`의 버튼을 누르자 회사·직책·기간·업무 설명 입력 묶음이 1개에서 2개로 늘었다. 같은 URL에 있는 두 상태를 그래프의 서로 다른 페이지로 등록했다. [클릭 전](examples/openresume/snapshots/before.png) · [클릭 후](examples/openresume/snapshots/after.png) · [번역 입력 전문](examples/openresume/translation-input.json) · [한국어 결과](examples/openresume/translation.json)
+초기 검증(2026-11-22 ~ 11-23)에서 OpenResume의 **Add Job → 경력 추가** 사례를 실제 Chromium과 `gpt-6.2-sol`로 확인했다. `WORK EXPERIENCE` 영역의 버튼을 누르자 회사·직책·기간·업무 설명 입력 묶음이 1개에서 2개로 늘었으며, 같은 URL의 두 상태를 그래프의 서로 다른 페이지 노드로 등록해 API 호출 4회(총 28,582토큰)로 **경력 추가**를 반환했다.
 
 ## 실행
 
@@ -32,7 +30,7 @@ poetry run python run.py "내 데이터.csv"
 아래 명령은 저장한 실제 HTML과 이력을 시간순으로 읽고 당시 프롬프트와 정확히 일치하는 기록 응답을 사용한다. Python 표준 라이브러리만 필요하다. `--recorded`를 생략하면 저장 이력에 대해 실제 Sol과 로컬 기능 캐시를 사용한다.
 
 ```bash
-poetry run python run.py --history examples/openresume/history.json --recorded examples/openresume/calls.json
+poetry run python run.py --history <실행폴더>/history.json --recorded <실행폴더>/calls.json
 ```
 
 아래 파일은 각 항목의 결과 폴더에서 확인한다. `--output`으로 실행 결과를 저장할 새 폴더를 지정할 수 있다.
@@ -66,14 +64,14 @@ poetry run python run.py --history examples/openresume/history.json --recorded e
 - **페이지 ID**는 정규화한 경로·쿼리·프래그먼트와 보이는 영역·제목·컨트롤의 순서, 역할, 이름, 선택·펼침 상태 등을 직렬화해 해시한다. 같은 URL에서 폼이 하나 늘거나 탭·모달이 바뀌면 새 ID가 될 수 있다. DOM ID, CSS 클래스, 좌표는 제외하고 시각 형식은 정규화한다. 메인 프레임의 DOM이 관찰 범위이며, 현재 휴리스틱은 비동기 콘텐츠 로딩으로도 화면을 나눌 수 있다.
 - **요소 ID**는 영역 이름·역할·표시 이름과 동일 조합의 출현 순번이다. 실제 조작용 CSS 경로는 별도로 저장한다. 같은 이름·역할의 요소가 재정렬되는 화면에서는 순번이 바뀔 수 있다.
 - **캐시**는 SQLite에 사이트·오리진·모델·식별 정책 버전·프롬프트·페이지·요소별 기능을 보관한다. 그래프는 키마다 새로 만들고, 캐시가 적중해도 해당 그래프의 요소와 이번에 관찰한 도착 상태를 함께 등록한다.
-- **번역 HTML**은 Joe & Shin의 공개 QA 기본 설정을 따른다. 번역 대상이 보였던 스냅샷을 정제하고 첫 일치 문구를 `<TRAN_0>`로 표시해 양옆 128문자씩 추출한다. 첫 일치가 선택한 요소와 다르거나 정제 후 문구를 찾을 수 없으면 사유를 기록한다. [저자들의 QA 실행 코드](https://github.com/byunggilljoe/contextful-web-translation/blob/62cdb7fe3bb6dd3ec07dbeca065c6e6e8c2a352a/run.py#L58) · [사용한 원본 함수](vendor/joe_shin/process_html.py)
+- **번역 HTML**은 Joe & Shin의 공개 QA 기본 설정을 따른다. 번역 대상이 보였던 스냅샷을 정제하고 첫 일치 문구를 `<TRAN_0>`로 표시해 양옆 128문자씩 추출한다. 첫 일치가 선택한 요소와 다르거나 정제 후 문구를 찾을 수 없으면 사유를 기록한다. [저자들의 QA 실행 코드](https://github.com/byunggilljoe/contextless-web-translation) · [사용한 원본 함수](vendor/joe_shin/process_html.py)
 - 비교에 사용할 파일은 이력의 `translation_html.source_snapshot`에 기록한다. 공개 웹은 원본 DOM을 사용하고, 로컬 앱은 승인된 UI만 담은 `.view.html`을 `<html><body>…</body></html>`로 감싸 사용한다. 구형 이력의 새 API 번역에도 같은 규칙을 적용하며 필요한 스냅샷이 없으면 실패한다. `--recorded`는 당시 입력을 그대로 재생한다.
 
 ## 실제 실행 및 사후 검수
 
-2026년 11월 22일 Chromium에서 보이는 `Add Job` 버튼은 하나였다. 클릭 전 상태 `p-5fb506bcd287c8ba`에서 `WORK EXPERIENCE / button / Add Job / 1`을 누르자 `p-13f3579c2b044f0c`가 됐다. 회사·직책·날짜·업무 설명의 두 번째 묶음이 생겼다. 그래프에는 페이지 2개, 요소 1개, 전이 1개가 들어갔다. 모델은 해당 요소를 “두 번째 빈 경력 항목을 추가”하는 기능으로 해석했고 **경력 추가**를 반환했다. [이력](examples/openresume/history.json) · [그래프](examples/openresume/graph.json)
+2026년 11월 22일 Chromium에서 보이는 `Add Job` 버튼은 하나였다. 클릭 전 상태 `p-5fb506bcd287c8ba`에서 `WORK EXPERIENCE / button / Add Job / 1`을 누르자 `p-13f3579c2b044f0c`가 됐다. 회사·직책·날짜·업무 설명의 두 번째 묶음이 생겼다. 그래프에는 페이지 2개, 요소 1개, 전이 1개가 들어갔다. 모델은 해당 요소를 “두 번째 빈 경력 항목을 추가”하는 기능으로 해석했고 **경력 추가**를 반환했다.
 
-번역이 끝난 뒤 원본 CSV의 29행과 대조했다. 사람이 기술한 “이전에 일한 직장과 업무 내용을 한 건 더 입력”하는 용도와 관찰이 일치한다. 원문만 제공한 기존 후보는 **채용 공고 추가**, HTML을 제공한 기존 후보는 **경력 추가**였다. 이 사례에서는 HTML 기준선과 그래프 번역이 같은 결과를 냈다. [프로젝트 연구 메모](https://app.notion.com/p/41e9ebc95d96802b873de477b2873adf) · [Joe & Shin 기준선 코드·데이터](https://github.com/byunggilljoe/contextful-web-translation)
+번역이 끝난 뒤 원본 CSV의 29행과 대조했다. 사람이 기술한 “이전에 일한 직장과 업무 내용을 한 건 더 입력”하는 용도와 관찰이 일치한다. 원문만 제공한 기존 후보는 **채용 공고 추가**, HTML을 제공한 기존 후보는 **경력 추가**였다. 이 사례에서는 HTML 기준선과 그래프 번역이 같은 결과를 냈다. [Joe & Shin 기준선 코드·데이터](https://github.com/byunggilljoe/contextless-web-translation)
 
 | 실행 | LLM 호출 | 기능 캐시 적중 | 입력 토큰 | 출력 토큰 | 총 토큰 | 소요 시간 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -82,7 +80,7 @@ poetry run python run.py --history examples/openresume/history.json --recorded e
 | 최종 기록 응답 4개로 재생 | 0 | 0 | 0 | 0 | 0 | 0.007초 |
 | **구축 중 에이전트 API 사용 합계** | **8** | **0** | **41,725** | **202** | **41,927** | |
 
-최종 실행의 실제 응답 모델은 네 번 모두 `gpt-6.2-sol`이었다. 페이지 분석 2회, 요소 분석 1회, 번역 1회였다. 고유 버튼을 바로 찾았으므로 탐색 판단 호출은 0회였다. 기록 응답을 사용하는 재생에서 그래프와 번역 입력이 실제 실행본과 바이트 단위로 같았다. [실제 실행 집계](examples/openresume/summary.json) · [기록 재생 집계](examples/openresume-replay/summary.json)
+최종 실행의 실제 응답 모델은 네 번 모두 `gpt-6.2-sol`이었다. 페이지 분석 2회, 요소 분석 1회, 번역 1회였다. 고유 버튼을 바로 찾았으므로 탐색 판단 호출은 0회였다. 기록 응답을 사용하는 재생에서 그래프와 번역 입력이 실제 실행본과 바이트 단위로 같았다.
 
 ## 테스트
 

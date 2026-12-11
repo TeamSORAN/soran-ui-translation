@@ -1,4 +1,4 @@
-"""Unified CLI for OpenAI API evaluation & context export under capstone-ui-translation."""
+"""Unified CLI for OpenAI API evaluation & context export under soran-ui-translation."""
 
 from __future__ import annotations
 
@@ -66,7 +66,7 @@ def _load_dataset_rows(dataset_path: Path, limit: int | None = None) -> tuple[Pa
 def _parse_effort(raw: str | None) -> str | None:
     val = (raw or "").strip().lower()
     if val in ("none", "off", "null", ""):
-        return None if val in ("none", "off", "null") else None
+        return None
     return val
 
 

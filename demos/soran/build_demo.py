@@ -22,8 +22,8 @@ data={'translations':ko,'source':en,'pages':{'en':page('en'),'ko':page('ko')},'c
 data['graph'] = build_graph_fixture(D)
 data['correction']['context'] = '그래프의 E1(버튼 클릭과 openAvailability 연결), E2(날짜 상태 분기), E3(예약 가능 시간 조회·표시)를 근거로 openAvailability(spaceId)의 문맥을 가져왔습니다. 선택 날짜가 없으면 날짜 선택을 요청하고, 날짜가 정해지면 해당 공간의 예약 가능한 시간을 조회해 표시하는 함수입니다. 따라서 버튼은 사용자가 예약 가능한 시간을 확인하도록 하는 역할로 추정됩니다.'
 data['correction']['context_translation'] = '그래프에서 추출한 공간 대상, 날짜 조건, 시간 목록 표시 결과를 반영하여 Check availability를 예약 가능한 시간 확인하기로 번역했습니다.'
-(D/'demo-data.js').write_text('const DEMO = '+json.dumps(data,ensure_ascii=False).replace('</',r'<\/')+';\n')
-(D/'page-before.html').write_text(data['pages']['en'])
-(D/'page-after.html').write_text(data['pages']['ko'])
-(D/'ko.json').write_text(json.dumps(ko,ensure_ascii=False,indent=2)+'\n')
+(D/'demo-data.js').write_text('const DEMO = '+json.dumps(data,ensure_ascii=False).replace('</',r'<\/')+';\n', encoding='utf-8')
+(D/'page-before.html').write_text(data['pages']['en'], encoding='utf-8')
+(D/'page-after.html').write_text(data['pages']['ko'], encoding='utf-8')
+(D/'ko.json').write_text(json.dumps(ko,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
 print(f'Built fictional Gather page × 2 languages, {len(ko)} locale keys.')
