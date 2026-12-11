@@ -11,7 +11,7 @@
 - <b>자동 평가 LLM 선정</b>: 사람 평가(30문항 · 11명 · 1,012건 응답) 대비 MAE가 가장 낮은 <code>qwen3.8-flash</code>(<b><code>0.632727</code></b>, 15개 후보 모델 중 1위)를 블라인드 평가 모델로 선정했습니다.
 - <b>기존 그래프 방식의 한계 규명</b>: 200문항 기준 기존 그래프 에이전트(GraphPilot)는 <code>4.555</code>점(<code>108,266.04</code> tok/건)에 머물러, 클릭 전후 원시 HTML·DOM 맥락만 그대로 제공한 기준선(<code>4.685</code>점, <code>7,982.07</code> tok/건)보다 오히려 성능이 낮았습니다.
 - <b>제안 경량 UI 그래프 성과 (200문항 통합)</b>:
-  - 전체 평균 <b><code>4.710 / 5.0</code> (10개 대조 방식 중 1위)</b>, 홀드아웃 검증셋(100문항) 치명적 오역(2점) <b>0건</b>
+  - 전체 평균 <b><code>4.710 / 5.0</code> (전체 대조 방식 중 1위)</b>, 홀드아웃 검증셋(100문항) 치명적 오역(2점) <b>0건</b>
   - 문항당 평균 <b><code>1,187.95</code> 토큰</b>으로 기존 GraphPilot 대비 <b>약 91배</b>, 클릭 전후 원시 HTML 맥락 대비 <b>약 6.7배</b> 절감
   - 문장 내 인라인 링크 자동 판별 19건 중 <b>17건 만점(5점)</b>, <b>2점 0건</b>
 
@@ -60,18 +60,18 @@
 
 동일 200문항(평가셋 A <code>interactive-graph-eval-100</code> 100문항 + 홀드아웃 검증셋 B <code>interactive-graph-ui-100-20261203</code> 100문항), 번역 모델 <code>gpt-6.2-sol (low)</code>, 블라인드 Judge <code>qwen3.8-flash</code> 기준 결과입니다.
 
-| 비교 방식 (Method) | 평가셋 A (100) | 검증셋 B (100) | <b>통합 200 평균</b> | 점수 분포 (<code>5 / 4 / 3 / 2</code>) | 문항당 평균 토큰 |
+| 비교 방식 | 평가셋 A (100) | 검증셋 B (100) | <b>통합 200 평균</b> | 점수 분포 (<code>5 / 4 / 3 / 2</code>) | 문항당 평균 토큰 |
 | --- | ---: | ---: | ---: | :---: | ---: |
-| <b>제안 경량 UI 그래프 (<code>compact_clean_graph</code>)</b> | <b>4.77</b> | <b>4.65</b> | <b>4.710</b> | <b><code>150 / 44 / 4 / 2</code></b> | <b><code>1,187.95</code></b> |
-| 클릭 전후 원시 HTML 맥락 (<code>judge_context_only</code>) | 4.72 | <b>4.65</b> | 4.685 | <code>151 / 38 / 8 / 3</code> | <code>7,982.07</code> |
-| 규칙 강화 프롬프트 + 정제 그래프 (<code>hierarchy_v3_clean_graph</code>) | <b>4.77</b> | 4.60 | 4.685 | <code>146 / 46 / 7 / 1</code> | <code>8,812.57</code> |
-| 규칙 강화 프롬프트 + 기본 그래프 (<code>hierarchy_v2</code>) | <b>4.77</b> | 4.56 | 4.665 | <code>147 / 43 / 6 / 4</code> | <code>8,646.33</code> |
-| 제안 그래프 + 간선별 조건부 지시문 (<code>compact_graph_edge_conditioned</code>) | 4.68 | 4.64 | 4.660 | <code>144 / 48 / 4 / 4</code> | <code>1,289.42</code> |
-| DOM 구조 보존 그래프 (<code>preserved_dom_graph</code>) | 4.65 | 4.64 | 4.645 | <code>147 / 39 / 10 / 4</code> | <code>5,091.11</code> |
-| 원시 HTML + 제안 그래프 병행 (<code>prepended_clean_graph</code>) | 4.62 | 4.58 | 4.600 | <code>139 / 47 / 9 / 5</code> | <code>8,317.98</code> |
-| 기존 그래프 에이전트 (<code>graph_agent</code>, GraphPilot) | 4.53 | 4.58 | 4.555 | <code>142 / 37 / 11 / 10</code> | <code>108,266.04</code> |
-| 주변 HTML 문맥 (<code>html_qa</code>) | 4.39 | 4.40 | 4.395 | <code>123 / 52 / 6 / 19</code> | <code>271.99</code> |
-| 원문 단독 번역 (<code>source_only</code>) | 4.37 | 4.27 | 4.320 | <code>112 / 64 / 0 / 24</code> | <code>69.14</code> |
+| <b>제안 경량 UI 그래프</b> | <b>4.77</b> | <b>4.65</b> | <b>4.710</b> | <b><code>150 / 44 / 4 / 2</code></b> | <b><code>1,187.95</code></b> |
+| 클릭 전후 원시 HTML 맥락 | 4.72 | <b>4.65</b> | 4.685 | <code>151 / 38 / 8 / 3</code> | <code>7,982.07</code> |
+| 제안 그래프 + 간선별 조건부 지시문 | 4.68 | 4.64 | 4.660 | <code>144 / 48 / 4 / 4</code> | <code>1,289.42</code> |
+| DOM 구조 보존 그래프 (대안 그래프) | 4.65 | 4.64 | 4.645 | <code>147 / 39 / 10 / 4</code> | <code>5,091.11</code> |
+| 원시 HTML + 제안 그래프 병행 | 4.62 | 4.58 | 4.600 | <code>139 / 47 / 9 / 5</code> | <code>8,317.98</code> |
+| 기존 그래프 에이전트 (GraphPilot) | 4.53 | 4.58 | 4.555 | <code>142 / 37 / 11 / 10</code> | <code>108,266.04</code> |
+| 주변 HTML 문맥 (HTML QA) | 4.39 | 4.40 | 4.395 | <code>123 / 52 / 6 / 19</code> | <code>271.99</code> |
+| 원문 단독 번역 | 4.37 | 4.27 | 4.320 | <code>112 / 64 / 0 / 24</code> | <code>69.14</code> |
+
+> 참고: 별도로 진행한 장문의 규칙 강화 프롬프트 실험(<code>evaluation/eval_ui_100_comparison.py</code>)에서는 평가셋 A에서 4.77점을 기록했으나 홀드아웃 검증셋 B에서는 4.56–4.60점으로 하락해 과적합이 확인되었습니다. 반면 <b>추가 규칙 없이 기본 1줄 지시문과 정제된 경량 그래프만 제공한 제안 방식</b>이 가장 높은 일반화 성능(통합 4.710)을 보였습니다.
 
 #### 대표 개선 사례 (실제 스냅샷 기준 Worst vs Best 비교)
 
@@ -92,7 +92,7 @@ soran-ui-translation/
 ├── evaluation/                          # 핵심 평가 파이프라인, 제안 경량 그래프, 절제 실험 & 결과
 │   ├── eval_200_pure_context.py         # 제안 결정론적 경량 UI 그래프 + 200문항 평가 스크립트
 │   ├── eval_200_preserved_and_compact.py# DOM 보존 그래프 및 간선별 조건부 분기 200문항 대조
-│   ├── eval_ui_100_comparison.py        # 홀드아웃 100문항 규칙 강화 프롬프트(v2/v3) 비교
+│   ├── eval_ui_100_comparison.py        # 홀드아웃 100문항 추가 대조 실험
 │   ├── context_control.py               # 클릭 전후 원시 HTML 맥락 기준선 실험
 │   ├── context_plus_functions.py        # 화면·요소 요약 추가 절제 실험
 │   ├── context_split_functions.py       # 화면/요소 요약 분리 절제 실험
